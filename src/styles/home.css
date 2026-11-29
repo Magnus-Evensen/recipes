@@ -69,7 +69,7 @@
 .ha-mode button { border:0; background:none; padding:6px 0; color:inherit; }
 .ha-mode button[aria-pressed=true] { color:var(--color-oxblood); border-bottom:1px solid currentColor; }
 .ha-heading-controls { display:flex; align-items:center; gap:28px; }
-.ha-globe { outline-offset:-4px; }
+.ha-globe { outline:none; }
 .ha-globe .ha-ocean,.ha-globe .ha-land { touch-action:none; cursor:grab; }
 .ha-globe:active .ha-ocean,.ha-globe:active .ha-land { cursor:grabbing; }
 .ha-globe .ha-live { cursor:pointer; }
