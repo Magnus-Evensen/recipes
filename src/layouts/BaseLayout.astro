@@ -92,6 +92,7 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 
     <main><slot /></main>
 
+    <slot name="footer">
     <footer class="container footer">
       <nav class="footer-links">
         <span>Magnus & Tessern's Recipes</span>
@@ -103,6 +104,7 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
         <span class="onum">© {new Date().getFullYear()}</span>
       </nav>
     </footer>
+    </slot>
 
     <div class="scroll-rail" aria-hidden="true"><div class="scroll-rail-fill"></div></div>
 

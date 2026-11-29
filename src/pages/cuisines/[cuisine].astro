@@ -1,4 +1,5 @@
 ---
+import { ArrowLeft } from "lucide-react";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection, getEntry } from "astro:content";
 import { displayFromSlug } from "../../utils/displayFromSlug";
@@ -134,7 +135,7 @@ const regionPlate = plateLeaves.some((l) => l.count > 0) ? plate : undefined;
     )}
 
     <div class="cuisine-frame">
-      <a class="back-to-map" href={withBase("/#map")}>← Back to the map</a>
+      <a class="back-to-map" href={withBase("/#map")}><ArrowLeft className="site-arrow" size={13} aria-hidden="true"/><span data-back-label>Back to the map</span></a>
 
       <!-- Chapter opener: tick → eyebrow → title → count → (the land) → grid -->
       <div class="section-tick"></div>
@@ -216,7 +217,8 @@ const regionPlate = plateLeaves.some((l) => l.count > 0) ? plate : undefined;
       const back = document.querySelector("a.back-to-map");
       if (back && href && href !== location.pathname) {
         back.setAttribute("href", href);
-        back.textContent = `← Back to ${label}`;
+        const text = back.querySelector("[data-back-label]");
+        if (text) text.textContent = `Back to ${label}`;
       }
     } catch { /* corrupt marker: keep the map link */ }
   };
@@ -304,7 +306,9 @@ const regionPlate = plateLeaves.some((l) => l.count > 0) ? plate : undefined;
   }
 
   .back-to-map {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     font-family: var(--font-family-serif);
     font-size: var(--text-meta);
     color: var(--color-ink-muted);

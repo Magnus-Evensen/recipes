@@ -1,3 +1,4 @@
+import { recipeImageUrl } from '../lib/recipeImages.mjs';
 import { useState, useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight, Plus, X } from 'lucide-react';
 import {
@@ -339,7 +340,7 @@ export function PlannerDrawer({ recipes, basePath, currentRecipe = null }: Props
                         >
                           {meal.image && (
                             <img
-                              src={`${basePath}${meal.image}`}
+                              src={recipeImageUrl(meal.image,basePath)}
                               alt={meal.title}
                               style={{ width: '22px', height: '22px', borderRadius: 'var(--radius-sm)', objectFit: 'cover', flexShrink: 0 }}
                             />

@@ -1,87 +1,51 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
-import { getCollection, getEntry } from "astro:content";
-import { WorldMap } from "../components/WorldMap";
-import { CollectionPlannerIsland } from "../components/CollectionPlannerIsland";
-import { silhouetteFor } from "../utils/silhouettes";
-import { deriveTotalTime } from "../lib/recipeTime.mjs";
-import Splash from "../components/Splash.astro";
-
-const recipes = await getCollection("recipes");
-// Newest-first for the home preview (the top changes when a recipe lands);
-// undated recipes fall to the back, ties broken by title.
-const added = (r: (typeof recipes)[number]) => r.data.date?.valueOf() ?? 0;
-recipes.sort((a, b) => added(b) - added(a) || a.data.title.localeCompare(b.data.title));
-
-
-const allRecipes = recipes.map((r) => ({
-  id: r.slug,
-  title: r.data.title,
-  cuisine: r.data.cuisine,
-  image: r.data.image ?? null,
-  totalTimeMinutes: deriveTotalTime(r.data),
-  servings: r.data.servings ?? null,
-  ingredients: r.data.ingredients ?? [],
-  silhouette: silhouetteFor(r.data.cuisine),
-}));
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { feature, merge } from 'topojson-client';
+import topology from '../../public/geo/countries-110m.json';
+import mapping from '../content/meta/country-regions.json';
+import cuisines from '../content/meta/cuisines.json';
+import { slugForFeature, regionOf } from '../lib/regionGeometry.mjs';
+import { deriveTotalTime } from '../lib/recipeTime.mjs';
+import originalPot from '../assets/cookbook-pot.svg?raw';
+import { calendarInOslo } from '../lib/homeRecommendations.mjs';
+import { HomePage } from '../components/HomePage';
+import '../styles/home.css';
 
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+const entries = await getCollection('recipes');
+const recipes = entries.map(r => ({
+  id: r.slug, title: r.data.title, cuisine: r.data.cuisine,
+  image: r.data.image ?? null,
+  minutes: deriveTotalTime(r.data), servings: r.data.servings ?? null,
+  date: r.data.date?.toISOString() ?? '',
+  intro: r.data.intro ?? '', ingredients: r.data.ingredients ?? [],
+  foodType: r.data.foodType ?? '', tags: r.data.tags ?? [], season: r.data.season ?? '',
+  marinade: r.data.marinadeTimeMinutes ?? 0,
+})).sort((a,b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 
-// Load cuisines tree for the WorldMap (narrow the meta-collection union)
-const cuisinesEntry = await getEntry('meta', 'cuisines');
-const cuisinesData =
-  cuisinesEntry && 'cuisines' in cuisinesEntry.data ? cuisinesEntry.data.cuisines : [];
+// Build once: the atlas needs neither a geography request nor client-side merging.
+const countries = (feature(topology as any, topology.objects.countries as any) as any).features
+  .map((f: any) => ({ ...f, properties: {
+    name: f.properties.name,
+    slug: slugForFeature(mapping.countries, f),
+  }}));
+const groups = new Map<string, any[]>();
+for (const geometry of topology.objects.countries.geometries) {
+  const slug = slugForFeature(mapping.countries, geometry);
+  const region = slug ? regionOf(cuisines.cuisines, slug) : `inert-${geometry.id}`;
+  if (!groups.has(region)) groups.set(region, []);
+  groups.get(region)!.push(geometry);
+}
+const regions = [...groups].map(([slug, geometries]) => ({
+  type: 'Feature', properties: { slug: slug.startsWith('inert-') ? null : slug, polar: geometries.every(g => String(g.id) === '010') },
+  geometry: merge(topology as any, geometries as any),
+}));
 ---
-
 <BaseLayout title="Home">
-  <!-- Splash -->
-  <Splash />
-
-  <!-- Collection + Planner side-by-side -->
-  <section class="main-section">
-    <CollectionPlannerIsland
-      recipes={allRecipes}
-      basePath={basePath}
-      previewLimit={6}
-      viewAllHref={`${basePath}/recipes`}
-      client:load
-    />
-  </section>
-
-  <!-- Explore by place -->
-  <section class="map-section" id="map">
-    <div class="container">
-      <div class="section-tick"></div>
-      <p class="eyebrow section-eyebrow">Explore</p>
-      <h2 class="section-heading">Around the world</h2>
-    </div>
-    <!-- Server-rendered frame: reserves the map's height pre-hydration so anchor
-         scroll and the reverse-morph rect are measurable at astro:after-swap -->
-    <div class="worldmap-frame">
-      <WorldMap
-        recipeCuisines={recipes.map(r => r.data.cuisine.toLowerCase())}
-        cuisinesData={cuisinesData}
-        basePath={basePath}
-        client:only="react"
-      />
-    </div>
-  </section>
+  <HomePage recipes={recipes} cuisines={cuisines.cuisines} countries={countries} regions={regions} basePath={basePath} potSvg={originalPot} initialCalendar={calendarInOslo()} client:load />
+  <noscript><p class="hm-noscript">The interactive map needs JavaScript. Use the cuisine links to browse the cookbook. <a href={`${basePath}/recipes`}>Browse all recipes</a>.</p></noscript>
+  <div slot="footer" class="hm hm-v2">
+    <footer class="hm-footer hm-wrap"><span>Magnus &amp; Tessern’s Recipes</span><div><a href={`${basePath}/ingredients`}>Ingredient index</a><a href={`${basePath}/about`}>About the cookbook</a></div></footer>
+  </div>
 </BaseLayout>
-
-<style>
-  /* ── World map ────────────────────────────────────────────── */
-  .map-section {
-    padding-top: var(--space-3xl);
-    padding-bottom: var(--space-4xl);
-  }
-
-  .section-eyebrow { margin: 0 0 var(--space-xs); }
-
-  .section-heading {
-    font-family: var(--font-family-serif);
-    font-size: var(--text-section);
-    font-weight: 500;
-    color: var(--color-ink);
-    margin: 0 0 var(--space-xl);
-  }
-</style>

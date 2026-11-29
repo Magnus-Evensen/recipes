@@ -75,6 +75,8 @@ body {
 }
 
 /* ── Editorial utilities ─────────────────────────────────────── */
+.site-arrow { display:inline-block; vertical-align:-.125em; flex-shrink:0; }
+
 .eyebrow {
   font-family: 'EB Garamond', Georgia, serif;
   font-weight: 600;

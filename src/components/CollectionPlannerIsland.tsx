@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Search, ChevronDown, ChevronRight } from 'lucide-react';
+import { Search, ChevronDown, ChevronRight, ArrowRight } from 'lucide-react';
 import { RecipeCard } from './RecipeCard';
 import { PLANNER_ADD_TYPE, usePlanner, type RecipeData } from './usePlanner';
 import { matchesFacets, extractedToFacets } from '../lib/recipeFilter.mjs';
@@ -451,7 +451,7 @@ export function CollectionPlannerIsland({ recipes, basePath, previewLimit, viewA
                 paddingBottom: '1px',
               }}
             >
-              View all {recipes.length} recipes →
+              View all {recipes.length} recipes <ArrowRight className="site-arrow" size={13} aria-hidden="true"/>
             </a>
           </div>
         )}

@@ -1,3 +1,4 @@
+import { recipeImageUrl } from '../lib/recipeImages.mjs';
 import { useState, useRef, useEffect } from 'react';
 import { Plus, Minus, X, ChevronDown, ChevronRight, Search, ShoppingCart, Check, Download } from 'lucide-react';
 import {
@@ -245,7 +246,7 @@ export function MealPlannerIsland({ recipes, basePath }: Props) {
                         >
                           {meal.image && (
                             <img
-                              src={`${basePath}${meal.image}`}
+                              src={recipeImageUrl(meal.image,basePath)}
                               alt=""
                               style={{ width: '32px', height: '32px', borderRadius: 'var(--radius-sm)', objectFit: 'cover', flexShrink: 0 }}
                             />
@@ -370,7 +371,7 @@ export function MealPlannerIsland({ recipes, basePath }: Props) {
                           >
                             {r.image ? (
                               <img
-                                src={`${basePath}${r.image}`}
+                                src={recipeImageUrl(r.image,basePath)}
                                 alt={r.title}
                                 style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                               />
