@@ -137,14 +137,14 @@ dishes:
   - title: Polenta with mushroom and chestnut ragù
     course: Main
     servings: 6
-    prepTimeMinutes: 60
+    prepTimeMinutes: 40
     cookTimeMinutes: 140
     ingredients: |-
       Ragù:
       - 900g Mixed fresh mushrooms (chestnut, oyster, shiitake), torn into 2cm pieces
       - 30g Dried porcini
       - 600 ml Hot water, for the porcini
-      - 450g Raw chestnuts in their shells (about 300g peeled; buy a few extra for any bad ones)
+      - 300g Cooked chestnuts (vacuum-packed)
       - 1 Large yellow onion, finely diced
       - 2 Carrots, finely diced
       - 2 Celery sticks, finely diced
@@ -172,51 +172,45 @@ dishes:
     steps: |-
       1. Soak the porcini in the hot water
 
-      2. Cut a deep cross through the shell on the rounded side of each chestnut
+      2. Crumble half the chestnuts and quarter the rest
 
-      3. Boil the chestnuts until a knife slides easily into the flesh, 15 to 20 minutes
+      3. Tear the mushrooms, dice the onion, carrot and celery and slice the garlic
 
-      4. Turn off the heat and lift them out a few at a time, peeling off the shell and the papery inner skin while they're still warm (the skin sticks again once they cool, so leave the rest in the hot water). Throw out any that are dark or mouldy inside
+      4. Brown the mushrooms in a large hot pan with olive oil, in three or four batches so they don't crowd, until deeply browned and the pan is dry. Salt each batch with some of the mushroom salt as it goes in
 
-      5. Crumble half the chestnuts and quarter the rest
+      5. Lift the porcini out of the water, squeeze them and chop them. Strain the soaking liquid through a paper towel to catch the grit
 
-      6. Tear the mushrooms, dice the onion, carrot and celery and slice the garlic
+      6. In a large pot, cook the onion, carrot and celery in olive oil with the soffritto salt over medium-low heat until soft and sweet, about 10 minutes
 
-      7. Brown the mushrooms in a large hot pan with olive oil, in three or four batches so they don't crowd, until deeply browned and the pan is dry. Salt each batch with some of the mushroom salt as it goes in
+      7. Add the garlic, two rosemary sprigs, the thyme and the porcini for 2 minutes, then the tomato paste, and fry until it darkens
 
-      8. Lift the porcini out of the water, squeeze them and chop them. Strain the soaking liquid through a paper towel to catch the grit
+      8. Pour in the wine and let it reduce by half
 
-      9. In a large pot, cook the onion, carrot and celery in olive oil with the soffritto salt over medium-low heat until soft and sweet, about 10 minutes
+      9. Add the browned mushrooms, the soaking liquid and the crumbled chestnuts
 
-      10. Add the garlic, two rosemary sprigs, the thyme and the porcini for 2 minutes, then the tomato paste, and fry until it darkens
+      10. Simmer uncovered, loosening with a splash of water if it catches, until thick and glossy and it coats a spoon rather than pooling, 30 to 40 minutes (no longer: past an hour the chestnut turns the sauce pasty)
 
-      11. Pour in the wine and let it reduce by half
+      11. Pick out the herb stalks and taste for salt. If it's being reheated later, leave it a touch under, since it reduces further
 
-      12. Add the browned mushrooms, the soaking liquid and the crumbled chestnuts
+      12. For the polenta, bring the water and salt to just below the boil in the Dutch oven
 
-      13. Simmer uncovered, loosening with a splash of water if it catches, until thick and glossy and it coats a spoon rather than pooling, 30 to 40 minutes (no longer: past an hour the chestnut turns the sauce pasty)
+      13. Rain in the polenta while whisking, until it's all in and there are no lumps
 
-      14. Pick out the herb stalks and taste for salt. If it's being reheated later, leave it a touch under, since it reduces further
+      14. Switch to a wooden spoon and cook on the lowest heat with the lid ajar, stirring every 5 minutes and scraping the bottom, until it pulls away from the sides and tastes soft and slightly sweet, 45 minutes to an hour. Loosen it with hot water if it gets too stiff to pour
 
-      15. For the polenta, bring the water and salt to just below the boil in the Dutch oven
+      15. Stir in the butter and taste, adding up to 2g more salt if it's flat
 
-      16. Rain in the polenta while whisking, until it's all in and there are no lumps
+      16. Fry the quartered chestnuts in the ragù butter with the needles from the last rosemary sprig until crisp at the edges (they're soft, so pat them dry first and turn them gently)
 
-      17. Switch to a wooden spoon and cook on the lowest heat with the lid ajar, stirring every 5 minutes and scraping the bottom, until it pulls away from the sides and tastes soft and slightly sweet, 45 minutes to an hour. Loosen it with hot water if it gets too stiff to pour
+      17. Stir the crisp chestnuts, the parsley and a squeeze of lemon into the hot ragù and grind over some pepper
 
-      18. Stir in the butter and taste, adding up to 2g more salt if it's flat
+      18. Warm the board or platter
 
-      19. Fry the quartered chestnuts in the ragù butter with the needles from the last rosemary sprig until crisp at the edges
+      19. Pour the polenta onto the warm board, make a wide well with the back of a spoon and fill it with the ragù
 
-      20. Stir the crisp chestnuts, the parsley and a squeeze of lemon into the hot ragù and grind over some pepper
-
-      21. Warm the board or platter
-
-      22. Pour the polenta onto the warm board, make a wide well with the back of a spoon and fill it with the ragù
-
-      23. Serve straight away with the Parmesan on the side
+      20. Serve straight away with the Parmesan on the side
     note: |-
-      The chestnuts can be boiled and peeled a day ahead and kept in the fridge. The ragù can be made the day before or earlier the same day. Cool it, get it into the fridge within two hours, and reheat it gently with a splash of water, since the chestnut keeps thickening it as it stands. Keep the crisp chestnuts, parsley and lemon for the last minute: they're what keeps it bright. It also freezes well in two-serving portions of about 300g. Poured onto a wooden board, this is polenta alla spianatora, where everyone eats from the edge towards the sauce in the middle. A large warmed platter works almost as well, and on ceramic the polenta stays softer for longer. We serve the Parmesan on the side, since traditional Parmigiano is made with animal rennet and some vegetarians skip it. Leftover polenta sets firm: spread it 2cm thick on a tray, slice it the next day and fry it in a hot pan until crisp on both sides.
+      We use vacuum-packed chestnuts: raw ones are often mouldy inside, especially late in the season, and you can't tell until they're open. The ragù can be made the day before or earlier the same day. Cool it, get it into the fridge within two hours, and reheat it gently with a splash of water, since the chestnut keeps thickening it as it stands. Keep the crisp chestnuts, parsley and lemon for the last minute: they're what keeps it bright. It also freezes well in two-serving portions of about 300g. Poured onto a wooden board, this is polenta alla spianatora, where everyone eats from the edge towards the sauce in the middle. A large warmed platter works almost as well, and on ceramic the polenta stays softer for longer. We serve the Parmesan on the side, since traditional Parmigiano is made with animal rennet and some vegetarians skip it. Leftover polenta sets firm: spread it 2cm thick on a tray, slice it the next day and fry it in a hot pan until crisp on both sides.
 
   - title: Cipolline in agrodolce
     course: Side
@@ -331,7 +325,7 @@ dishes:
 ---
 1. The day before, season, roll and tie the porchetta and leave it uncovered in the fridge
 
-2. Make the mushroom ragù and the cipolline the day before as well (the ragù also works made earlier the same day; boil and peel the chestnuts first)
+2. Make the mushroom ragù and the cipolline the day before as well (the ragù also works made earlier the same day)
 
 3. On the morning of the dinner, whip the ricotta, toast the walnuts and make the salsa verde without the vinegar and lemon
 
