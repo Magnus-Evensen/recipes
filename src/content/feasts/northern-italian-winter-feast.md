@@ -82,7 +82,7 @@ dishes:
     course: Main
     servings: 6
     prepTimeMinutes: 45
-    cookTimeMinutes: 170
+    cookTimeMinutes: 180
     marinadeTimeMinutes: 720
     ingredients: |-
       Porchetta:
@@ -122,17 +122,17 @@ dishes:
 
       10. Take it out an hour before roasting, brush off the loose salt, pat the skin dry and go over it with a hairdryer on cool for 5 to 10 minutes
 
-      11. Heat the oven to 230°C fan
+      11. Heat the oven to 160°C fan
 
-      12. Set the roll on a rack over a roasting tray with a glass of water in the bottom and roast until the skin has puffed and turned deep golden, 30 to 40 minutes
+      12. Set the roll on a rack over a roasting tray with a glass of water in the bottom and roast until a skewer slides into the thickest part with no resistance and it reads around 85°C, about 2½ hours
 
-      13. Turn the oven down to 160°C fan and roast until a skewer slides into the thickest part with no resistance and it reads around 85°C, about 2 hours
+      13. Turn the oven up to 240°C fan and roast until the skin has puffed and blistered all over, 20 to 30 minutes. Keep an eye on it from 15 minutes on
 
-      14. If any patches of skin are still leathery, turn the oven up to 240°C fan and give it 5 to 15 minutes with those patches facing up. Don't walk away
+      14. If any patches are still leathery, turn the roll so they face up and give it a few minutes more. Don't walk away
 
       15. Rest for 15 to 20 minutes, then slice with a serrated knife
     note: |-
-      In total that's 1.5% salt on the meat's weight. The skin salt counts too, since on scored belly it reaches the meat through the cuts. Traditionally porchetta is a whole boned pig, or belly wrapped around the loin. We use belly only, because the loin dries out long before the belly is tender. We start hot and finish low: the hot start sets the crackling before the fat has rendered. The Ariccia original seasons with only rosemary, garlic and pepper. Ours carries more herbs and less garlic. Danish supermarkets sell skin-on belly as ribbensteg around Christmas, usually scored deep, sometimes right down to the meat. That's fine as long as it's rolled so the cuts run around it and the twine holds them shut. Porchetta is as good warm as at room temperature, so the timing is forgiving. Leftovers in sourdough with salsa verde make the next day's lunch.
+      In total that's 1.5% salt on the meat's weight. The skin salt counts too, since on scored belly it reaches the meat through the cuts. Traditionally porchetta is a whole boned pig, or belly wrapped around the loin. We use belly only, because the loin dries out long before the belly is tender. We roast it low and finish with a hot blast, so the skin keeps drying during the long cook before it crackles. The Ariccia original seasons with only rosemary, garlic and pepper. Ours carries more herbs and less garlic. Danish supermarkets sell skin-on belly as ribbensteg around Christmas, usually scored deep, sometimes right down to the meat. That's fine as long as it's rolled so the cuts run around it and the twine holds them shut. Porchetta is as good warm as at room temperature, so the timing is forgiving. Leftovers in sourdough with salsa verde make the next day's lunch.
 
   - title: Polenta with mushroom and chestnut ragù
     course: Main
@@ -339,15 +339,15 @@ dishes:
 
 5. 4 hours before the mains, take the porchetta out of the fridge to dry the skin
 
-6. 3 hours 15 minutes before the mains, put the porchetta in the hot oven, and turn it down to 160°C fan once the skin has puffed
+6. 3 hours 20 minutes before the mains, put the porchetta in the oven at 160°C fan
 
 7. 1 hour 15 minutes before the mains, slice the fennel into ice water, slice the pears and toast the bread
 
 8. 1 hour before the mains, start the polenta
 
-9. 50 minutes before the mains, dress the fennel salad and put the starters out
+9. 50 minutes before the mains, dress the fennel salad and put the starters out (same moment as the oven goes up)
 
-10. 35 minutes before the mains, turn the oven up to 240°C fan and put the squash in on the rack below the porchetta. Take the porchetta out to rest as soon as the skin is blistered all over, and gently warm the ragù and cipolline
+10. 50 minutes before the mains, turn the oven up to 240°C fan for the crackling and put the squash in on the rack below. Take the porchetta out to rest as soon as the skin is blistered all over, and gently warm the ragù and cipolline
 
 11. 15 minutes before the mains, fry the chestnuts and finish the ragù, dress the radicchio, finish the salsa verde with the acid and warm the board
 
