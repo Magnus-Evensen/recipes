@@ -1,13 +1,15 @@
-import { useState, useRef, useEffect, useLayoutEffect, useMemo } from 'react';
-import { ChefHat, ArrowLeft, Check, Minus, Plus, Pencil } from 'lucide-react';
-import { scaleIngredient } from '../lib/quantity.mjs';
-import { parseIngredientSections } from '../lib/ingredientSections.mjs';
+import { useState, useRef, useLayoutEffect, useMemo } from 'react';
+import { Pencil } from 'lucide-react';
 import { workBack, formatClock } from '../lib/recipeTime.mjs';
 import { buildStepSegments } from '../lib/stepAnnotations.mjs';
 import { layoutMarginNotes } from '../lib/marginalia.mjs';
 import { annotateEnabled, loggedIn, login } from '../lib/identity';
 import { commitNote } from '../lib/journalStore';
 import type { NutritionPerServing, EnrichedStep, EnrichedIngredient } from '../lib/enrichment';
+import {
+  EYEBROW, HAIRLINE, ARMED, STEP_CSS, fmtMin, useStepTimers, useCompleted,
+  KeepAwakeToggle, RecipeHero, MetaItem, IngredientPlate, StepList, ClosingNote,
+} from './recipeParts';
 
 export interface JournalAnchor { type: 'top' | 'ingredients' | 'step'; n?: number }
 export interface JournalEntry { date: string; note: string; anchor: JournalAnchor; seed: number }
@@ -50,85 +52,6 @@ export interface RecipePageProps {
   basePath: string;
 }
 
-// ── Shared style constants ────────────────────────────────────────────────────
-
-const EYEBROW: React.CSSProperties = {
-  fontFamily: "'EB Garamond', Georgia, serif",
-  fontWeight: 600,
-  fontSize: 'var(--text-eyebrow)',
-  textTransform: 'uppercase',
-  letterSpacing: '0.24em',
-  color: 'var(--color-oxblood)',
-  margin: 0,
-};
-
-const HAIRLINE: React.CSSProperties = {
-  border: 'none',
-  borderTop: '1px solid var(--color-hairline)',
-  margin: 0,
-};
-
-const PLATE_HAIRLINE: React.CSSProperties = {
-  border: 'none',
-  borderTop: '1px solid var(--color-plate-hairline)',
-  margin: 0,
-};
-
-// ── Timers: persistence + chime ─────────────────────────────────────────────
-
-interface StepTimer {
-  id: string;        // `${slug}:${stepIndex}:${segIndex}`
-  slug: string;
-  stepIndex: number;
-  label: string;
-  endsAt: number;    // epoch ms
-  minutes: number;
-  chimed?: boolean;
-}
-
-const TIMERS_KEY = 'recipes:timers';
-
-function loadTimers(slug: string): StepTimer[] {
-  try {
-    const all = JSON.parse(localStorage.getItem(TIMERS_KEY) ?? '[]') as StepTimer[];
-    // keep this recipe's timers; drop anything finished over an hour ago
-    return all.filter((t) => t.slug === slug && t.endsAt > Date.now() - 3_600_000);
-  } catch { return []; }
-}
-
-function saveTimers(slug: string, timers: StepTimer[]) {
-  try {
-    const others = (JSON.parse(localStorage.getItem(TIMERS_KEY) ?? '[]') as StepTimer[])
-      .filter((t) => t.slug !== slug);
-    localStorage.setItem(TIMERS_KEY, JSON.stringify([...others, ...timers]));
-  } catch {}
-}
-
-function chime() {
-  try {
-    const ctx = new AudioContext();
-    [0, 0.35, 0.7].forEach((t, i) => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.connect(gain); gain.connect(ctx.destination);
-      osc.frequency.value = i === 2 ? 1174 : 880;
-      gain.gain.setValueAtTime(0.001, ctx.currentTime + t);
-      gain.gain.exponentialRampToValueAtTime(0.2, ctx.currentTime + t + 0.02);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + t + 0.3);
-      osc.start(ctx.currentTime + t); osc.stop(ctx.currentTime + t + 0.32);
-    });
-    setTimeout(() => ctx.close().catch(() => {}), 1500);
-  } catch {}
-}
-
-function fmtCountdown(ms: number) {
-  const s = Math.max(0, Math.round(ms / 1000));
-  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
-  return h > 0
-    ? `${h}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')}`
-    : `${m}:${String(sec).padStart(2, '0')}`;
-}
-
 // ── Component ─────────────────────────────────────────────────────────────────
 
 export function RecipePageIsland({
@@ -151,74 +74,11 @@ export function RecipePageIsland({
   const [noteDraft, setNoteDraft] = useState('');
   const [noteStatus, setNoteStatus] = useState<'idle' | 'saving' | 'error'>('idle');
 
-  const [completed, setCompleted] = useState<Set<number>>(new Set());
-  const [keepAwake, setKeepAwake] = useState(false);
+  const [completed, toggleStep] = useCompleted();
   const [targetTime, setTargetTime] = useState('18:00');
-  const wakeLockRef = useRef<any>(null);
-  const didMountTimers = useRef(false);
-
-  const [timers, setTimers] = useState<StepTimer[]>([]);
-  const [now, setNow] = useState(() => Date.now());
-
-  useEffect(() => { setTimers(loadTimers(slug)); }, [slug]);
-  useEffect(() => {
-    if (!didMountTimers.current) { didMountTimers.current = true; return; }
-    saveTimers(slug, timers);
-  }, [timers]);
-
-  // 1s tick while any timer is still counting down; stops once all are chimed
-  useEffect(() => {
-    if (!timers.some((t) => !t.chimed)) return;
-    const iv = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(iv);
-  }, [timers]);
-
-  // chime once per timer on completion
-  useEffect(() => {
-    const due = timers.filter((t) => !t.chimed && t.endsAt <= now);
-    if (due.length === 0) return;
-    chime();
-    setTimers((prev) => prev.map((t) => (!t.chimed && t.endsAt <= now ? { ...t, chimed: true } : t)));
-  }, [now, timers]);
-
-  function toggleTimer(id: string, stepIndex: number, label: string, minutes: number) {
-    setTimers((prev) => {
-      const existing = prev.find((t) => t.id === id);
-      if (existing) return prev.filter((t) => t.id !== id); // tap again = clear
-      return [...prev, { id, slug, stepIndex, label, minutes, endsAt: Date.now() + minutes * 60_000 }];
-    });
-  }
+  const stepTimers = useStepTimers(slug);
 
   const ratio = defaultServings > 0 ? servings / defaultServings : 1;
-
-  function toggleStep(i: number) {
-    setCompleted((prev) => {
-      const next = new Set(prev);
-      next.has(i) ? next.delete(i) : next.add(i);
-      return next;
-    });
-  }
-
-  async function toggleWakeLock() {
-    if (keepAwake) {
-      await wakeLockRef.current?.release();
-      wakeLockRef.current = null;
-      setKeepAwake(false);
-    } else {
-      try {
-        wakeLockRef.current = await (navigator as any).wakeLock?.request('screen');
-        setKeepAwake(true);
-      } catch {
-        // API not supported — silently ignore
-      }
-    }
-  }
-
-  // Parse ingredients into sections (shared with the planner)
-  const sections = parseIngredientSections(ingredients);
-
-  const fmtMin = (m: number) =>
-    m >= 60 ? `${Math.floor(m / 60)} h ${m % 60 ? (m % 60) + ' min' : ''}`.trim() : `${m} min`;
 
   const timeLabel = totalTimeMinutes ? fmtMin(totalTimeMinutes) : null;
 
@@ -318,11 +178,7 @@ export function RecipePageIsland({
 
   return (
     <div style={{ minHeight: '100vh', backgroundColor: 'var(--color-paper)', paddingTop: '60px' }}>
-      <style>{`
-        @keyframes rp-pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(126,38,37,0.5); } 50% { box-shadow: 0 0 0 6px rgba(126,38,37,0); } }
-        .rp-step-due { animation: rp-pulse 1.2s ease-in-out infinite; }
-        @media (prefers-reduced-motion: reduce) { .rp-step-due { animation: none; } }
-
+      <style>{`${STEP_CSS}
         /* Kitchen-journal marginalia: right-gutter rail on wide screens, tucked inline below */
         .rp-margin { display: none; }
         .rp-note-inline { display: block; margin-top: var(--space-xs); }
@@ -332,65 +188,25 @@ export function RecipePageIsland({
         }
       `}</style>
 
-      {/* ── Hero: "All recipes" through the metadata fit the first screen; the image
-             takes what's left. svh = the viewport with a phone's browser bars showing. ── */}
-      <div style={{ minHeight: 'calc(100svh - var(--header-h) - 60px)', display: 'flex', flexDirection: 'column' }}>
-
-        {/* Back + title */}
-        <div style={{ maxWidth: '900px', margin: '0 auto', padding: 'var(--space-xl) var(--space-lg) var(--space-lg)', width: '100%', flexShrink: 0 }}>
-          <a
-            href={`${basePath}/recipes`}
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: 'var(--color-ink-muted)', textDecoration: 'none', marginBottom: 'var(--space-lg)', ...EYEBROW }}
-          >
-            <ArrowLeft size={13} />
-            All recipes
-          </a>
-          <h1
-            onClick={() => { if (annotate.mode === 'arm') setAnnotate({ mode: 'compose', anchor: { type: 'top' } }); }}
-            style={{
-              fontSize: 'var(--text-title)', color: 'var(--color-ink)', margin: 0, lineHeight: 1.1,
-              fontFamily: "'EB Garamond', Georgia, serif", fontWeight: 500,
-              ...(annotate.mode === 'arm' ? { cursor: 'pointer', outline: '1px dotted var(--color-oxblood)', outlineOffset: 3 } : {}),
-            }}
-          >
-            {title}
-          </h1>
-        </div>
-
-        {/* Hero image */}
-        <div style={{ flex: 1, overflow: 'hidden', minHeight: 0, position: 'relative' }}>
-          {image ? (
-            <img
-              src={`${basePath}${image}`}
-              alt={title}
-              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }}
-            />
-          ) : (
-            <div style={{ position: 'absolute', inset: 0, backgroundColor: 'var(--color-stone)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              <ChefHat size={48} color="var(--color-ink-muted)" />
-            </div>
-          )}
-        </div>
-
-        {/* Metadata bar */}
-        <div style={{ flexShrink: 0, borderBottom: '1px solid var(--color-hairline)', backgroundColor: 'var(--color-paper)' }}>
-          <div style={{ maxWidth: '900px', margin: '0 auto', padding: 'var(--space-lg) var(--space-lg)', display: 'flex', flexWrap: 'wrap', gap: 'var(--space-xl)', alignItems: 'center' }}>
-            <MetaItem label="Cuisine" value={cuisine} />
-            {prepTimeMinutes != null && <MetaItem label="Prep" value={fmtMin(prepTimeMinutes)} />}
-            {cookTimeMinutes != null && <MetaItem label="Cook" value={fmtMin(cookTimeMinutes)} />}
-            {prepTimeMinutes == null && cookTimeMinutes == null && timeLabel && (
-              <MetaItem label="Total time" value={timeLabel} />
-            )}
-            {marinadeTimeMinutes != null && <MetaItem label="Marinade" value={fmtMin(marinadeTimeMinutes)} />}
-            {foodType && <MetaItem label="Type" value={foodType} />}
-
-            {/* Tags — quiet muted text, never pills (olive is hover/seasonal-only) */}
-            <p style={{ margin: '0 0 0 auto', fontSize: 'var(--text-eyebrow)', textTransform: 'uppercase', letterSpacing: '0.18em', color: 'var(--color-ink-muted)', fontFamily: "'EB Garamond', Georgia, serif", fontWeight: 600 }}>
-              {tags.filter(Boolean).slice(0, 3).join(' · ')}
-            </p>
-          </div>
-        </div>
-      </div>
+      {/* ── Hero: back link + title, image, metadata bar ── */}
+      <RecipeHero
+        backHref={`${basePath}/recipes`}
+        backLabel="All recipes"
+        title={title}
+        titleStyle={annotate.mode === 'arm' ? ARMED : undefined}
+        onTitleClick={() => { if (annotate.mode === 'arm') setAnnotate({ mode: 'compose', anchor: { type: 'top' } }); }}
+        image={image ? `${basePath}${image}` : null}
+        tags={tags}
+      >
+        <MetaItem label="Cuisine" value={cuisine} />
+        {prepTimeMinutes != null && <MetaItem label="Prep" value={fmtMin(prepTimeMinutes)} />}
+        {cookTimeMinutes != null && <MetaItem label="Cook" value={fmtMin(cookTimeMinutes)} />}
+        {prepTimeMinutes == null && cookTimeMinutes == null && timeLabel && (
+          <MetaItem label="Total time" value={timeLabel} />
+        )}
+        {marinadeTimeMinutes != null && <MetaItem label="Marinade" value={fmtMin(marinadeTimeMinutes)} />}
+        {foodType && <MetaItem label="Type" value={foodType} />}
+      </RecipeHero>
 
       {/* ── Content: ingredients + steps ── */}
       <div style={{ maxWidth: '900px', margin: '0 auto', padding: 'var(--space-2xl) var(--space-lg) var(--space-4xl)' }}>
@@ -451,76 +267,17 @@ export function RecipePageIsland({
 
           {/* Left column: ingredients + nutrition */}
           <div>
-            {/* Ingredients — the one sanctioned printed plate: solid oxblood,
-                paper type, print grammar (squared, flat, no border/shadow) */}
-            <div ref={plateRef} style={{ backgroundColor: 'var(--color-oxblood)', padding: 'var(--space-xl) var(--space-lg)', marginBottom: 'var(--space-2xl)' }}>
-              <p
-                onClick={() => { if (annotate.mode === 'arm') setAnnotate({ mode: 'compose', anchor: { type: 'ingredients' } }); }}
-                style={{
-                  ...EYEBROW,
-                  color: 'var(--color-plate-text)',
-                  marginBottom: 'var(--space-sm)',
-                  ...(annotate.mode === 'arm' ? { cursor: 'pointer', outline: '1px dotted var(--color-oxblood)', outlineOffset: 3 } : {}),
-                }}
-              >
-                Ingredients
-              </p>
-              <hr style={PLATE_HAIRLINE} />
-
-              {/* Servings stepper — moved onto the plate (the mid-cooking surface) */}
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: 'var(--space-xs) 0', borderBottom: '1px solid var(--color-plate-hairline)' }}>
-                <span style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 'var(--text-meta)', fontWeight: 500, color: 'var(--color-plate-muted)' }}>Servings</span>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontFamily: "'EB Garamond', Georgia, serif", fontWeight: 500, color: 'var(--color-plate-text)' }}>
-                  <button
-                    onClick={() => setServings((s) => Math.max(1, s - 1))}
-                    aria-label="Fewer servings"
-                    style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--color-plate-text)', padding: '2px', display: 'flex', lineHeight: 1 }}
-                  >
-                    <Minus size={14} />
-                  </button>
-                  <span className="onum" style={{ minWidth: '1.5ch', textAlign: 'center', fontSize: 'var(--text-body)' }}>{servings}</span>
-                  <button
-                    onClick={() => setServings((s) => s + 1)}
-                    aria-label="More servings"
-                    style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--color-plate-text)', padding: '2px', display: 'flex', lineHeight: 1 }}
-                  >
-                    <Plus size={14} />
-                  </button>
-                </div>
-              </div>
-
-              {sections.map((sec, si) => (
-                <div key={si}>
-                  {sec.header && (
-                    <p style={{ ...EYEBROW, color: 'var(--color-plate-muted)', margin: 'var(--space-md) 0 var(--space-2xs)' }}>
-                      {sec.header}
-                    </p>
-                  )}
-                  <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-                    {sec.items.map((item, ii) => (
-                      <li
-                        key={ii}
-                        style={{
-                          display: 'flex',
-                          alignItems: 'baseline',
-                          gap: 'var(--space-xs)',
-                          padding: 'var(--space-xs) 0',
-                          borderBottom: '1px solid var(--color-plate-hairline)',
-                          fontFamily: "'EB Garamond', Georgia, serif",
-                          fontSize: 'var(--text-meta)',
-                          fontWeight: 500, /* light serif optically thins on dark ground */
-                          color: 'var(--color-plate-text)',
-                          lineHeight: 1.45,
-                        }}
-                      >
-                        <span style={{ color: 'var(--color-plate-text)', fontSize: '0.5rem', flexShrink: 0, marginTop: '0.1rem' }}>●</span>
-                        <span>{scaleIngredient(item, ratio)}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
+            {/* Ingredients — the printed plate (servings stepper lives on it) */}
+            <IngredientPlate
+              ingredients={ingredients}
+              servings={servings}
+              setServings={setServings}
+              ratio={ratio}
+              plateRef={plateRef}
+              style={{ marginBottom: 'var(--space-2xl)' }}
+              eyebrowStyle={annotate.mode === 'arm' ? ARMED : undefined}
+              onEyebrowClick={() => { if (annotate.mode === 'arm') setAnnotate({ mode: 'compose', anchor: { type: 'ingredients' } }); }}
+            />
 
             {annotate.mode === 'compose' && annotate.anchor.type === 'ingredients' && composeForm}
 
@@ -565,27 +322,7 @@ export function RecipePageIsland({
               <p style={{ ...EYEBROW, margin: 0 }}>Instructions</p>
 
               <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-md)' }}>
-                {/* Keep awake toggle */}
-                <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer' }}>
-                  <span style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 'var(--text-meta)', color: 'var(--color-ink-muted)' }}>Keep screen on</span>
-                  <button
-                    onClick={toggleWakeLock}
-                    role="switch"
-                    aria-checked={keepAwake}
-                    style={{
-                      position: 'relative', width: '36px', height: '20px', borderRadius: '999px',
-                      border: 'none', cursor: 'pointer', padding: 0,
-                      backgroundColor: keepAwake ? 'var(--color-oxblood)' : 'var(--color-stone)',
-                      transition: 'background 0.2s', flexShrink: 0,
-                    }}
-                  >
-                    <span style={{
-                      position: 'absolute', top: '3px', left: keepAwake ? '19px' : '3px',
-                      width: '14px', height: '14px', borderRadius: '50%', backgroundColor: 'var(--color-paper)',
-                      transition: 'left 0.2s',
-                    }} />
-                  </button>
-                </label>
+                <KeepAwakeToggle />
 
                 {/* Margin note (annotate mode) — pencil affordance, gated by PUBLIC_ANNOTATE_ORIGIN */}
                 {annotateEnabled() && (
@@ -629,109 +366,31 @@ export function RecipePageIsland({
               </p>
             )}
 
-            <ol style={{ listStyle: 'none', padding: 0, margin: 0 }}>
-              {steps.map((step, i) => (
-                <li
-                  key={i}
-                  ref={(el) => { stepLiRefs.current[i] = el; }}
-                  style={{ display: 'flex', gap: 'var(--space-lg)', paddingTop: i === 0 ? 0 : 'var(--space-lg)', borderTop: i === 0 ? 'none' : '1px solid var(--color-hairline)', marginTop: i === 0 ? 0 : 'var(--space-lg)' }}
-                >
-                  <button
-                    onClick={() => {
-                      if (annotate.mode === 'arm') setAnnotate({ mode: 'compose', anchor: { type: 'step', n: i + 1 } });
-                      else toggleStep(i);
-                    }}
-                    aria-label={`Step ${i + 1}${completed.has(i) ? ' — done' : ''}`}
-                    className={timers.some((t) => t.stepIndex === i && t.endsAt <= now) ? 'rp-step-due' : undefined}
-                    style={{
-                      flexShrink: 0, width: '28px', height: '28px', borderRadius: '50%',
-                      cursor: 'pointer', fontSize: 'var(--text-eyebrow)', fontFamily: "'EB Garamond', Georgia, serif", fontWeight: 600,
-                      backgroundColor: completed.has(i) ? 'var(--color-oxblood)' : 'transparent',
-                      border: completed.has(i) ? 'none' : '1.5px solid var(--color-hairline)',
-                      color: completed.has(i) ? 'var(--color-paper)' : 'var(--color-ink-muted)',
-                      display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      transition: 'all 0.15s', marginTop: '2px',
-                      ...(annotate.mode === 'arm' ? { outline: '1px dotted var(--color-oxblood)', outlineOffset: 3 } : {}),
-                    }}
-                  >
-                    {completed.has(i) ? <Check size={13} /> : i + 1}
-                  </button>
-                  {/* flex:1 wrapper — keeps inline journal notes stacked under the step text
-                      instead of becoming a third item in this flex row (see button above) */}
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <p style={{
-                      margin: 0, lineHeight: 1.7,
-                      fontFamily: "'EB Garamond', Georgia, serif",
-                      fontSize: 'var(--text-body)',
-                      color: completed.has(i) ? 'var(--color-ink-muted)' : 'var(--color-ink)',
-                      textDecoration: completed.has(i) ? 'line-through' : 'none',
-                      transition: 'color 0.2s',
-                      opacity: completed.has(i) ? 0.5 : 1,
-                    }}>
-                      {stepSegments[i].map((seg, si) => {
-                        if (seg.type === 'amount') {
-                          return (
-                            <span key={si} className="onum" style={{ color: 'var(--color-ink-muted)' }}>
-                              {seg.text}
-                            </span>
-                          );
-                        }
-                        if (seg.type !== 'timer') return <span key={si}>{seg.text}</span>;
-                        const id = `${slug}:${i}:${si}`;
-                        const running = timers.find((t) => t.id === id);
-                        const remaining = running ? running.endsAt - now : 0;
-                        return (
-                          <button
-                            key={si}
-                            onClick={() => toggleTimer(id, i, seg.text, seg.minutes)}
-                            title={running ? 'Tap to clear the timer' : `Start a ${seg.text} timer`}
-                            style={{
-                              background: 'none', border: 'none', cursor: 'pointer', padding: 0,
-                              fontFamily: "'EB Garamond', Georgia, serif", fontSize: 'inherit', lineHeight: 'inherit',
-                              color: 'var(--color-oxblood)',
-                              borderBottom: running ? 'none' : '1px dotted var(--color-oxblood)',
-                            }}
-                          >
-                            {seg.text}
-                            {running && (
-                              <span className="onum" style={{ marginLeft: '0.4em', fontWeight: 500 }}>
-                                {remaining > 0 ? `· ${fmtCountdown(remaining)}` : '· done'}
-                              </span>
-                            )}
-                          </button>
-                        );
-                      })}
-                    </p>
-                    {journalEntries
-                      .filter((e) => e.anchor.type === 'step' && e.anchor.n === i + 1)
-                      .map((entry, ni) => (
-                        <div key={ni} className="rp-note-inline">
-                          <NoteBody entry={entry} />
-                        </div>
-                      ))}
-                    {annotate.mode === 'compose' && annotate.anchor.type === 'step' && annotate.anchor.n === i + 1 && composeForm}
-                  </div>
-                </li>
-              ))}
-            </ol>
+            <StepList
+              steps={stepSegments}
+              completed={completed}
+              onNumberClick={(i) => {
+                if (annotate.mode === 'arm') setAnnotate({ mode: 'compose', anchor: { type: 'step', n: i + 1 } });
+                else toggleStep(i);
+              }}
+              timers={stepTimers}
+              armed={annotate.mode === 'arm'}
+              liRef={(i, el) => { stepLiRefs.current[i] = el; }}
+              renderAfter={(i) => (
+                <>
+                  {journalEntries
+                    .filter((e) => e.anchor.type === 'step' && e.anchor.n === i + 1)
+                    .map((entry, ni) => (
+                      <div key={ni} className="rp-note-inline">
+                        <NoteBody entry={entry} />
+                      </div>
+                    ))}
+                  {annotate.mode === 'compose' && annotate.anchor.type === 'step' && annotate.anchor.n === i + 1 && composeForm}
+                </>
+              )}
+            />
 
-            {/* Closing note — author's voice after the last step, aligned with the step text column */}
-            {note.length > 0 && (
-              <div style={{ marginTop: 'var(--space-2xl)', paddingLeft: 'calc(28px + var(--space-lg))', maxWidth: '62ch' }}>
-                {note.map((para, i) => (
-                  <p key={i} style={{
-                    margin: i === 0 ? 0 : 'var(--space-md) 0 0',
-                    fontFamily: "'EB Garamond', Georgia, serif",
-                    fontStyle: 'italic',
-                    fontSize: 'var(--text-body)',
-                    lineHeight: 1.7,
-                    color: 'var(--color-ink)',
-                  }}>
-                    {para}
-                  </p>
-                ))}
-              </div>
-            )}
+            <ClosingNote paragraphs={note} />
           </div>
 
           {/* Right-gutter margin rail — wide screens only; narrow screens use .rp-note-inline
@@ -774,32 +433,5 @@ function NoteBody({ entry }: { entry: JournalEntry }) {
         {entry.note}
       </p>
     </>
-  );
-}
-
-function MetaItem({ label, value }: { label: string; value: string }) {
-  return (
-    <div>
-      <p style={{
-        fontFamily: "'EB Garamond', Georgia, serif",
-        fontWeight: 600,
-        fontSize: 'var(--text-eyebrow)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.24em',
-        color: 'var(--color-oxblood)',
-        margin: '0 0 4px',
-      }}>
-        {label}
-      </p>
-      <p style={{
-        fontFamily: "'EB Garamond', Georgia, serif",
-        fontSize: 'var(--text-body)',
-        fontWeight: 500,
-        color: 'var(--color-ink)',
-        margin: 0,
-      }}>
-        {value}
-      </p>
-    </div>
   );
 }
