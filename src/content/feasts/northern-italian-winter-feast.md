@@ -82,50 +82,57 @@ dishes:
     course: Main
     servings: 6
     prepTimeMinutes: 45
-    cookTimeMinutes: 210
+    cookTimeMinutes: 170
     marinadeTimeMinutes: 720
     ingredients: |-
       Porchetta:
-      - 2.5kg Skin-on boneless pork belly, in one rectangular piece
-      - 28g Fine salt, for the filling
-      - 5g Fine salt, for the skin
+      - 2kg Skin-on boneless pork belly, in one rectangular piece
+      - 26g Fine salt, for the filling
+      - 4g Fine salt, for the skin
       - Butcher's twine
 
       Filling:
-      - 2 tbsp Fennel seeds
       - 1 tbsp Black peppercorns
-      - 1 tsp Chilli flakes
+      - 2 tsp Fennel seeds
       - 6 Garlic cloves, finely chopped
-      - 2 tbsp Rosemary, finely chopped
-      - 10 Sage leaves, finely chopped
-      - Zest of 1 lemon
-      - 2 tbsp Olive oil
+      - 2 tbsp Thyme leaves (or rosemary, the traditional choice)
+      - 1 tsp Dried sage (or 10 fresh leaves, chopped)
+      - 15g Flat-leaf parsley (½ bunch), chopped
+      - ½ tsp Dried oregano
+      - Zest of 2 lemons
+      - 2 tsp Chilli flakes
     steps: |-
-      1. Toast the fennel seeds and peppercorns in a dry pan until fragrant, then crush them coarsely in a mortar
+      1. Toast the peppercorns and fennel seeds in a dry pan until fragrant, then grind them in a mortar
 
-      2. Mix them with the garlic, rosemary, sage, chilli, lemon zest and olive oil
+      2. Chop the garlic, herbs and lemon zest
 
-      3. Lay the belly skin side down and score the meat in a 2cm crosshatch, about 1cm deep, without cutting through to the skin
+      3. Mix the spices, garlic, herbs, zest, chilli and the filling salt
 
-      4. Rub the filling salt into the meat, then the herb paste, pushing it into the cuts
+      4. Pat the belly dry and lay it skin side down, turned so the score lines on the skin will run around the roll rather than along it (if the skin is unscored, prick it all over with a skewer, into the fat but not through it)
 
-      5. Roll the belly up tightly from one long side so the skin wraps all the way around (trim some meat off the far edge if the skin overlaps a lot)
+      5. If the belly is thicker than about 4cm, butterfly the meat open like a book, without cutting through to the skin
 
-      6. Tie it with twine every 2-3cm, as tight as you can get it
+      6. Rub the filling into the meat, leaving the last 2-3cm at the far edge bare so the seam closes cleanly
 
-      7. Pat the skin dry and leave the roll uncovered on a rack in the fridge overnight (6 hours is the minimum; less drying gives patchier crackling)
+      7. Roll it up tightly so the skin wraps all the way around, and tie it every 2-3cm with the twine sitting in a score groove, pulled tight enough to press the cuts shut. Add one string lengthwise
 
-      8. Heat the oven to 140°C fan
+      8. Wipe any filling off the skin, since herbs on the outside burn
 
-      9. Pat the skin dry again, rub it with the skin salt, and set the roll on a rack over a roasting tray
+      9. Rub the skin salt over the skin and leave the roll uncovered on a rack in the fridge, skin up, overnight (longer is better, up to a few days)
 
-      10. Roast until a skewer slides into the centre with no resistance and the middle reads around 80°C, about 3 hours
+      10. Take it out an hour before roasting, brush off the loose salt, pat the skin dry and go over it with a hairdryer on cool for 5 to 10 minutes
 
-      11. Turn the oven up to 240°C fan and roast until the skin has puffed and blistered all over, 20 to 30 minutes. Keep an eye on it from 15 minutes on
+      11. Heat the oven to 230°C fan
 
-      12. Rest for 20 to 30 minutes uncovered, then slice with a serrated knife
+      12. Set the roll on a rack over a roasting tray with a glass of water in the bottom and roast until the skin has puffed and turned deep golden, 30 to 40 minutes
+
+      13. Turn the oven down to 160°C fan and roast until a skewer slides into the thickest part with no resistance and it reads around 85°C, about 2 hours
+
+      14. If any patches of skin are still leathery, turn the oven up to 240°C fan and give it 5 to 15 minutes with those patches facing up. Don't walk away
+
+      15. Rest for 15 to 20 minutes, then slice with a serrated knife
     note: |-
-      In total that's 1.3% salt on the meat's weight, with most of it inside where it can work overnight. Traditionally porchetta is a whole boned pig, or belly wrapped around the loin. We use belly only, because the loin dries out long before the belly is tender. Danish supermarkets sell skin-on belly as ribbensteg around Christmas. If it's pre-scored it still works; the scoring just shows on the crackling. Porchetta is as good warm as it is at room temperature, so the timing is forgiving. Leftovers in sourdough with salsa verde make the next day's lunch.
+      In total that's 1.5% salt on the meat's weight. The skin salt counts too, since on scored belly it reaches the meat through the cuts. Traditionally porchetta is a whole boned pig, or belly wrapped around the loin. We use belly only, because the loin dries out long before the belly is tender. We start hot and finish low: the hot start sets the crackling before the fat has rendered. The Ariccia original seasons with only rosemary, garlic and pepper. Ours carries more herbs and less garlic. Danish supermarkets sell skin-on belly as ribbensteg around Christmas, usually scored deep, sometimes right down to the meat. That's fine as long as it's rolled so the cuts run around it and the twine holds them shut. Porchetta is as good warm as at room temperature, so the timing is forgiving. Leftovers in sourdough with salsa verde make the next day's lunch.
 
   - title: Polenta with mushroom and chestnut ragù
     course: Main
@@ -330,18 +337,20 @@ dishes:
 
 4. Wash, tear and dry the radicchio, segment the oranges and cut the squash
 
-5. 4 hours before the mains, put the porchetta in the oven
+5. 4 hours before the mains, take the porchetta out of the fridge to dry the skin
 
-6. 1 hour 15 minutes before the mains, slice the fennel into ice water, slice the pears and toast the bread
+6. 3 hours 15 minutes before the mains, put the porchetta in the hot oven, and turn it down to 160°C fan once the skin has puffed
 
-7. 1 hour before the mains, start the polenta, turn the oven up for the crackling and put the squash in on the rack below
+7. 1 hour 15 minutes before the mains, slice the fennel into ice water, slice the pears and toast the bread
 
-8. 50 minutes before the mains, dress the fennel salad and put the starters out
+8. 1 hour before the mains, start the polenta
 
-9. 30 minutes before the mains, take the porchetta and squash out to rest and gently warm the ragù and cipolline
+9. 50 minutes before the mains, dress the fennel salad and put the starters out
 
-10. 15 minutes before the mains, fry the chestnuts and finish the ragù, dress the radicchio, finish the salsa verde with the acid and warm the board
+10. 35 minutes before the mains, turn the oven up to 240°C fan and put the squash in on the rack below the porchetta. Take the porchetta out to rest as soon as the skin is blistered all over, and gently warm the ragù and cipolline
 
-11. Pour the polenta, fill it with the ragù, slice the porchetta and put everything on the table at once
+11. 15 minutes before the mains, fry the chestnuts and finish the ragù, dress the radicchio, finish the salsa verde with the acid and warm the board
+
+12. Pour the polenta, fill it with the ragù, slice the porchetta and put everything on the table at once
 
 This is written for 9, three of them vegetarian. The porchetta is sized for the six who eat meat, and everything else is vegetarian if you keep the anchovies out of the salsa verde. Parmesan and pecorino are traditionally made with animal rennet, so we serve them on the side and let people choose. With two people in the kitchen the last hour is comfortable: one stirs the polenta while the other handles the starters.
