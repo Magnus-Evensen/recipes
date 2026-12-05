@@ -47,16 +47,16 @@ dishes:
     cookTimeMinutes: 5
     ingredients: |-
       Salad:
-      - 3 Large fennel bulbs (about 750g trimmed), sliced paper thin, fronds saved
-      - 450g Firm pears (2-3 Conference or Abate Fetel, slightly underripe), cored and sliced 3-4mm thick
-      - 90g Walnuts
+      - 2 Large fennel bulbs (about 500g trimmed), sliced paper thin, fronds saved
+      - 300g Firm pears (2 Conference or Abate Fetel, slightly underripe), cored and sliced 3-4mm thick
+      - 60g Walnuts
       - 1 Small handful flat-leaf parsley leaves
-      - 60g Pecorino, shaved (optional)
+      - 40g Pecorino, shaved (optional)
 
       Dressing:
       - Zest and juice of 1 lemon
-      - 5 tbsp Good olive oil
-      - 5g Fine salt
+      - 4 tbsp Good olive oil
+      - 3.5g Fine salt
       - Black pepper
       - Flaky salt, to finish
     steps: |-
@@ -134,32 +134,32 @@ dishes:
     cookTimeMinutes: 110
     ingredients: |-
       Ragù:
-      - 1.2kg Mixed mushrooms (chestnut, oyster, shiitake), roughly chopped or torn
-      - 25g Dried porcini
-      - 300 ml Hot water, for the porcini
-      - 200g Cooked chestnuts, roughly chopped
+      - 800g Mixed mushrooms (chestnut, oyster, shiitake), roughly chopped or torn
+      - 20g Dried porcini
+      - 250 ml Hot water, for the porcini
+      - 150g Cooked chestnuts (vacuum-packed, or about 250g raw, boiled and peeled), roughly chopped
       - 1 Yellow onion, finely diced
       - 1 Carrot, finely diced
       - 1 Celery stick, finely diced
       - 3 Garlic cloves, finely chopped
       - 1 tbsp Tomato paste
-      - 150 ml White wine
-      - 200 ml Water or unsalted vegetable stock
-      - 4 Thyme sprigs
-      - 40g Butter
-      - 4 tbsp Olive oil
-      - 12g Fine salt, divided
+      - 125 ml White wine
+      - 150 ml Water or unsalted vegetable stock
+      - 3 Thyme sprigs
+      - 30g Butter
+      - 3 tbsp Olive oil
+      - 8g Fine salt, divided
       - Black pepper
       - 1 Handful flat-leaf parsley, chopped
 
       Polenta:
-      - 600g Coarse polenta (bramata), not instant
-      - 2.7 l Water
-      - 20g Fine salt
-      - 50g Butter
+      - 300g Coarse polenta (bramata), not instant
+      - 1.35 l Water
+      - 10g Fine salt
+      - 30g Butter
 
       To serve:
-      - 60g Parmesan, grated
+      - 40g Parmesan, grated
     steps: |-
       1. Soak the porcini in the hot water
 
@@ -183,7 +183,7 @@ dishes:
 
       11. Pick out the thyme stalks, stir in the rest of the butter and the parsley, and taste for salt and pepper
 
-      12. For the polenta, bring the water and salt to the boil in a large heavy pot (at least 5 l)
+      12. For the polenta, bring the water and salt to the boil in a large heavy pot (at least 3 l)
 
       13. Turn it down to a simmer and rain in the polenta while whisking constantly, until it's all in and there are no lumps
 
@@ -205,12 +205,12 @@ dishes:
     prepTimeMinutes: 20
     cookTimeMinutes: 40
     ingredients: |-
-      - 800g Small onions (cipolline or borettane, or pearl onions or small shallots)
-      - 40g Butter
-      - 3 tbsp Sugar
-      - 100 ml Water
-      - 3 tbsp Balsamic vinegar
-      - 4g Fine salt
+      - 500g Small onions (cipolline or borettane, or pearl onions or small shallots)
+      - 25g Butter
+      - 2 tbsp Sugar
+      - 75 ml Water
+      - 2 tbsp Balsamic vinegar
+      - 3g Fine salt
       - Black pepper
     steps: |-
       1. Blanch the onions in boiling water for 1 minute, then cool them in cold water
@@ -234,15 +234,15 @@ dishes:
     cookTimeMinutes: 0
     ingredients: |-
       Salad:
-      - 2 Heads radicchio (about 600g), or one radicchio and one Treviso
-      - 3 Oranges (blood oranges if you can find them), segmented
-      - 40g Parmesan, shaved
+      - 400g Radicchio (1-2 heads), or a mix of radicchio and Treviso
+      - 2 Oranges (blood oranges if you can find them), segmented
+      - 30g Parmesan, shaved
 
       Dressing:
-      - 2 tbsp Red wine vinegar
+      - 1 tbsp Red wine vinegar
       - 1 tbsp Balsamic vinegar
-      - 6 tbsp Olive oil
-      - 3g Fine salt
+      - 4 tbsp Olive oil
+      - 2g Fine salt
       - Black pepper
     steps: |-
       1. Cut the peel and white pith off the oranges and slice the segments out from between the membranes, over a bowl to catch the juice
@@ -267,11 +267,11 @@ dishes:
     prepTimeMinutes: 15
     cookTimeMinutes: 30
     ingredients: |-
-      - 2kg Squash (hokkaido or butternut), deseeded and cut into 3cm wedges
-      - 4 tbsp Olive oil
-      - 10g Fine salt
-      - 1 tsp Chilli flakes
-      - 15 Sage leaves
+      - 1.2kg Squash (1 medium hokkaido or butternut), deseeded and cut into 3cm wedges
+      - 3 tbsp Olive oil
+      - 6g Fine salt
+      - ¾ tsp Chilli flakes
+      - 12 Sage leaves
       - Black pepper
     steps: |-
       1. Halve the squash, scoop out the seeds and cut it into wedges (hokkaido skin can stay on; peel butternut if you prefer)
