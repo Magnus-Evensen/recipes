@@ -1,0 +1,59 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getCollection } from "astro:content";
+import { FeastPageIsland } from "../../components/FeastPageIsland";
+import { splitBody } from "../../lib/recipeBody.mjs";
+import { displayFromSlug } from "../../utils/displayFromSlug";
+
+export async function getStaticPaths() {
+  const feasts = await getCollection("feasts");
+  return feasts.map((feast) => ({ params: { slug: feast.slug }, props: { feast } }));
+}
+
+const { feast } = Astro.props;
+const d = feast.data;
+
+// Blank-line separated prose → paragraphs
+const paragraphs = (text = "") => text.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+
+// The body is the day's plan (numbered) + a closing note, same shape as a recipe body
+const { steps: plan, note } = splitBody(feast.body);
+
+// Each dish is a small recipe: its steps parse like a recipe body too
+const dishes = d.dishes.map((dish) => {
+  const body = splitBody(dish.steps);
+  return {
+    title: dish.title,
+    course: dish.course ?? null,
+    servings: dish.servings ?? d.servings ?? 4,
+    prepTimeMinutes: dish.prepTimeMinutes ?? null,
+    cookTimeMinutes: dish.cookTimeMinutes ?? null,
+    marinadeTimeMinutes: dish.marinadeTimeMinutes ?? null,
+    ingredients: dish.ingredients,
+    steps: body.steps,
+    note: [...body.note, ...paragraphs(dish.note)],
+  };
+});
+
+const cooked = d.date?.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) ?? null;
+const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+
+<BaseLayout title={d.title}>
+  <FeastPageIsland
+    title={d.title}
+    slug={feast.slug}
+    intro={d.intro ?? null}
+    cuisine={displayFromSlug(d.cuisine)}
+    season={d.season ?? null}
+    cooked={cooked}
+    servings={d.servings ?? null}
+    image={d.image ?? null}
+    tags={d.tags}
+    dishes={dishes}
+    plan={plan}
+    note={note}
+    basePath={basePath}
+    client:load
+  />
+</BaseLayout>

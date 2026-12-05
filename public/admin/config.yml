@@ -69,6 +69,47 @@ collections:
       # Recipe body as markdown (keeps your current rendering intact)
       - { name: "body", label: "Recipe", widget: "markdown" }
 
+  - name: "feasts"
+    label: "Feasts"
+    folder: "src/content/feasts"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - { name: "title", label: "Title", widget: "string" }
+      - name: "cuisine"
+        label: "Cuisine"
+        widget: "relation"
+        collection: "meta"
+        file: "cuisines"
+        search_fields: ["cuisines.*.slug", "cuisines.*.label"]
+        value_field: "cuisines.*.slug"
+        display_fields: ["cuisines.*.label", "cuisines.*.slug"]
+      - { name: "intro", label: "Headnote (optional, Norwegian)", widget: "text", required: false }
+      - { name: "date", label: "Date cooked", widget: "datetime", required: false, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", hint: "Drives the newest-first ordering on the feasts page." }
+      - { name: "season", label: "Season", widget: "string", required: false }
+      - { name: "servings", label: "Guests", widget: "number", value_type: "int", required: false, min: 1 }
+      - { name: "tags", label: "Tags", widget: "list", required: false }
+      - { name: "image", label: "Image", widget: "image", required: false }
+      - name: "dishes"
+        label: "Dishes"
+        label_singular: "Dish"
+        widget: "list"
+        summary: "{{fields.course}} — {{fields.title}}"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - { name: "course", label: "Course", widget: "string", required: false, hint: "Starter, Main, Side, Sauce, Dessert… groups the menu." }
+          - { name: "servings", label: "Servings", widget: "number", value_type: "int", required: false, min: 1, hint: "Leave empty to use the feast's guests." }
+          - { name: "prepTimeMinutes", label: "Prep time (minutes)", widget: "number", value_type: "int", required: false, min: 0 }
+          - { name: "cookTimeMinutes", label: "Cook time (minutes)", widget: "number", value_type: "int", required: false, min: 0 }
+          - { name: "marinadeTimeMinutes", label: "Marinade time (minutes)", widget: "number", value_type: "int", required: false, min: 0 }
+          - { name: "ingredients", label: "Ingredients", widget: "text", hint: "One per line, each starting with '- '. A line ending with ':' opens a section." }
+          - { name: "steps", label: "Steps", widget: "text", hint: "Numbered: '1. …', blank line between steps." }
+          - { name: "note", label: "Note", widget: "text", required: false }
+      # Body: the day's plan as numbered steps, then a closing note
+      - { name: "body", label: "The plan", widget: "markdown" }
+
   - name: "meal-plans"
     label: "Meal Plans"
     files:

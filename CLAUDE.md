@@ -86,15 +86,24 @@ accurate and self-consistent when you touch them.
 - `src/pages/` — `index.astro` (splash + collection preview + map), `recipes/index.astro` (full
   collection + facets/NL search), `recipes/[slug].astro` (recipe detail — step timers, inline
   amounts, journal marginalia + annotate mode), `ingredients.astro` (A–Z back-of-book ingredient
-  index), `cuisines/[cuisine].astro`, `meal-planner.astro` (full editable planner).
+  index), `cuisines/[cuisine].astro`, `meal-planner.astro` (full editable planner),
+  `feasts/index.astro` (the feast log) + `feasts/[slug].astro` (feast detail).
 - `src/components/` — key ones: `RecipeCard.tsx` (shared card), `usePlanner.ts` (planner state +
   `localStorage` week + shopping list), `PlannerDrawer.tsx` (global pinned drawer),
   `CollectionPlannerIsland.tsx` (home/`/recipes` collection), `MealPlannerIsland.tsx` (planner
-  page), `RecipePageIsland.tsx`, `WorldMap.tsx`, `Splash.astro`.
+  page), `RecipePageIsland.tsx`, `FeastPageIsland.tsx`, `recipeParts.tsx` (the recipe format's
+  shared pieces — hero, ingredient plate, step list, timers, keep-awake — used by both of those
+  islands; change the format there, not in one page), `WorldMap.tsx`, `Splash.astro`.
 - `src/content/recipes/*.md` — recipe content collection. `src/content/meta/` (cuisines,
   country-regions, `staples.json` — the shared pantry list). `src/content/journal/<slug>.json` —
   committed kitchen-journal marginalia (one file per recipe; written by Decap or the in-page
   annotate mode via git-gateway; never touched by ingest).
+- `src/content/feasts/*.md` — feasts: several dishes cooked and eaten together, logged as one
+  dinner. Frontmatter carries `dishes[]` (each a small recipe: `course`, `servings`, times,
+  `ingredients`, numbered `steps`, `note`); the body is the day's plan (numbered) + closing note.
+  **Frontend-only** — ingest globs `src/content/recipes/*.md` alone, so feasts get no
+  normalisation, nutrition or enrichment, and every recipe-collection consumer (planner, facets,
+  ingredient index, map) ignores them. Keep it that way unless asked.
 - `src/data/enriched/*.json` — **generated** per-recipe KG export (nutrition + per-line
   category/quantity); do not hand-edit. Consumed via `src/lib/enrichment.ts` (`getEnriched`,
   `CATEGORY_ORDER/LABELS`) — the single seam for the nutrition panel, facets, and shopping list.
@@ -102,6 +111,7 @@ accurate and self-consistent when you touch them.
   `plannerModel.mjs`, `recipeTime.mjs` (`deriveTotalTime` + `workBack` start-by math),
   `recipeFilter.mjs` (facet matching incl. the `ingredient` facet + NL→facet mapping),
   `shoppingList.mjs` (bucket/merge logic + staples partition), `ingredientIndex.mjs` (A–Z index),
+  `feast.mjs` (course grouping + dish anchors),
   `stepTimers.mjs` (duration regex), `stepAnnotations.mjs` (step prose → text/timer/amount
   segments), `marginalia.mjs` (seeded jitter + collision layout for margin notes),
   `regionGeometry.mjs` (shared map projection + feature keying — `WorldMap.tsx` and the prebuild
@@ -175,6 +185,13 @@ accurate and self-consistent when you touch them.
   one `localStorage` session (survives mid-shop reloads; any week edit or regenerate resets it).
   Buckets collapse via their header (collapsed shows "· N left"); reordering re-sorts live during
   drag, with an oxblood outline marking the held chip.
+
+- **Feasts reuse the recipe format:** a feast page is `RecipeHero` + the recipe two-column grid
+  used once for menu/plan and once per dish, all from `recipeParts.tsx`. Each dish owns its
+  state (servings, checked steps, timers namespaced `feast:<slug>:<dish index>` in the shared
+  `recipes:timers` store). The plan renders as plain prose on purpose — its "4 hours before…"
+  phrases are clock offsets, not timers. One oxblood plate per dish is a recorded design
+  amendment (see the design-context doc).
 
 - **Smooth scroll:** one vanilla Lenis instance (`src/lib/smoothScroll.ts`, started from a module
   script in `BaseLayout`, not `<ReactLenis>` — there is no shared React root) and recreated on

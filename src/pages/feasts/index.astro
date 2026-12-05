@@ -1,0 +1,56 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getCollection } from "astro:content";
+import { displayFromSlug } from "../../utils/displayFromSlug";
+
+// Newest dinner first; undated feasts follow, by title
+const feasts = (await getCollection("feasts")).sort(
+  (a, b) =>
+    (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0) ||
+    a.data.title.localeCompare(b.data.title)
+);
+const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+
+<BaseLayout title="Feasts" description="The larger dinners — several dishes cooked and eaten together, logged as one table.">
+  <div style="max-width: 720px; margin: 0 auto; padding: calc(60px + var(--space-2xl)) var(--space-lg) var(--space-4xl);">
+    <div class="section-tick"></div>
+    <p class="eyebrow" style="margin: 0 0 var(--space-xs);">
+      The log
+    </p>
+    <h1 style="font-size: var(--text-section); font-weight: 500; color: var(--color-ink); margin: 0 0 var(--space-2xl);">
+      Feasts
+    </h1>
+
+    {feasts.length === 0 && (
+      <p style="font-size: var(--text-body); font-style: italic; color: var(--color-ink-muted); margin: 0;">
+        No feasts written down yet.
+      </p>
+    )}
+
+    {feasts.map((feast) => {
+      const d = feast.data;
+      // Quiet meta line: cuisine · season · date · guests · dish count
+      const meta = [
+        displayFromSlug(d.cuisine),
+        d.season,
+        d.date?.toLocaleDateString("en-GB", { month: "long", year: "numeric" }),
+        d.servings != null && `Serves ${d.servings}`,
+        `${d.dishes.length} dishes`,
+      ].filter(Boolean);
+      return (
+        <article style="margin-bottom: var(--space-2xl);">
+          <h2 style="font-size: var(--text-card); font-weight: 500; line-height: 1.2; margin: 0;">
+            <a href={`${basePath}/feasts/${feast.slug}`} style="color: var(--color-oxblood); text-decoration: none;">{d.title}</a>
+          </h2>
+          <p class="onum" style="font-size: var(--text-meta); color: var(--color-ink-muted); margin: var(--space-2xs) 0 var(--space-xs);">
+            {meta.join(" · ")}
+          </p>
+          <p style="font-size: var(--text-body); color: var(--color-ink); margin: 0; line-height: 1.6;">
+            {d.dishes.map((dish) => dish.title).join(" · ")}
+          </p>
+        </article>
+      );
+    })}
+  </div>
+</BaseLayout>

@@ -18,7 +18,9 @@ restraint, cream paper, type-led layout, photography treated as precious and use
   separation comes from space + accent, not from tinted zone backgrounds. The one exception is
   the **recipe-page ingredient plate** — solid oxblood with paper text (see Structure) — a
   named, functionally motivated exception (the surface you re-locate mid-cooking), never to be
-  repeated elsewhere without another explicit amendment.
+  repeated elsewhere without another explicit amendment. *(December 2026 amendment: a **feast
+  page** carries one ingredient plate **per dish** — each dish is a recipe of its own, and the
+  plate still marks exactly one thing, that dish's ingredients. See Structure.)*
 - Warmth comes from **paper tone + food photography + the oxblood accent**, not from filled UI chrome.
 - **Type-led identity** — all-serif (see Typography).
 - **Calm first, function fast**: a brief splash, then straight into the tools.
@@ -48,7 +50,7 @@ restraint, cream paper, type-led layout, photography treated as precious and use
 | `--color-plate-muted` | paper at ~0.7 | Muted/meta text on the plate | Section sub-headers, meta |
 | `--color-plate-hairline` | paper at ~0.18–0.20 | Row dividers on the plate | |
 
-**Usage rule:** one white + one oxblood printed plate; space + oxblood ticks separate sections;
+**Usage rule:** one white + one oxblood printed plate (per recipe — so one per dish on a feast page); space + oxblood ticks separate sections;
 oxblood carries structure; sage is the place/material family (atlas, chapter backdrops, placeholder
 silhouettes); olive is hover-only. (Evolution notes: the earlier "hairlines do the work / oxblood
 is rare" rule was retired — the build read too boxy. The absolute one-white rule was amended
@@ -122,6 +124,17 @@ lg 1.5 / xl 2 / 2xl 3 / 3xl 4 / 4xl 6` (rem). Named by position so values can be
   hairlines); the eyebrow is paper. The future nutrition panel stays on paper — the plate never
   grows into a dark column. On photo-less recipes the plate stands as the page's sole strong
   visual (accepted; resolves as photos land).
+- **Feast detail:** a feast is several dishes cooked and eaten together, logged as one dinner
+  (`/feasts`, reached from the header nav) — the recipe format, repeated, not a blog. Same hero
+  as a recipe (back link → title → squared image or stone placeholder → metadata bar: cuisine,
+  season, guests, dish count). Then the recipe's two columns, used twice over: first **the menu**
+  (left, on paper — course eyebrows in muted caps, dish names as oxblood links that glide to the
+  dish) beside **the plan** (right — the day's timeline as check-off steps + the closing note);
+  then every dish in full, grouped by course under a tick + course eyebrow: `--text-section`
+  dish title, a muted prep/cook line, **its own oxblood ingredient plate** with its own servings
+  stepper (a dish may feed fewer than the table), check-off steps with tap timers, and its note.
+  Dishes are separated by space alone. No nutrition panel, marginalia, or planner add — feasts
+  stay outside the KG pipeline. Columns stack below 768px.
 - **Cook aids (recipe detail):** quiet enhancements that add no new chrome or colour. **Step
   timers** and **inline scaled amounts** live *inside* the step prose — a timer is a
   dotted-underline oxblood phrase that becomes a live countdown on tap; an inline amount is a
@@ -315,7 +328,8 @@ search line hides and the facets below still work — graceful degradation, one 
   considered against the faded chapter backdrop and rejected (July 2026).
 - Warm-tint zone bands / a second background tone; candle `#F1ECDB`; **sage-wash or parchment
   tinted panels** (the oxblood ink plate is the sanctioned exception — a print device, not a zone).
-- **A second printed plate anywhere** without a new, explicit amendment.
+- **A second printed plate anywhere** without a new, explicit amendment (the one amendment so
+  far: feast pages, one ingredient plate per dish — December 2026).
 - **Olive as a fill or structural colour** (fails text contrast; hover-only).
 - **Cuisine descriptions / per-cuisine copy** (too blog-like; voice lives in recipe headnotes).
 - Two-colour zoning (chose a single oxblood accent); dark mode; a big featured-recipe hero;
@@ -382,6 +396,13 @@ search line hides and the facets below still work — graceful degradation, one 
   (Netlify Identity + git-gateway, wired via `PUBLIC_ANNOTATE_ORIGIN`), and the NL **`ingredient`**
   dimension served by the query service on **Google Cloud Run** (`PUBLIC_NLP_API_URL`). Both
   runtime surfaces are enabled in `deploy.yml` and degrade cleanly if their env var is unset.
+- **Shipped (December 2026):** **feasts** — a `feasts` content collection (one Markdown file per
+  dinner: frontmatter `dishes[]` each with course, servings, times, ingredients, steps and note;
+  body = the day's plan + closing note), `/feasts` log + `/feasts/[slug]` detail in the recipe
+  format, a **Feasts** header link, and the per-dish ingredient-plate amendment. The recipe
+  page's hero, plate, step list and timers were lifted into shared parts so both pages draw
+  from one source. Frontend-only: not ingested, no nutrition. Deeper integration (home, map,
+  planner) is deliberately left for later.
 - **Later:** oxblood-dot audit; paper grain; cross-device week **planner** sync (`nanostores`
   over `localStorage`) — still Later, and distinct from the now-shipped committed kitchen journal,
   which is shared *content*, not planner-state sync; possible split-accent (olive separators +

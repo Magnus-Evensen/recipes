@@ -1,5 +1,18 @@
 import { defineCollection, z } from "astro:content";
 
+// Ingredient block: a "- item" list in one string, or an array → trimmed lines
+const ingredientLines = z
+  .union([z.array(z.string()), z.string()])
+  .transform((value) => {
+    if (typeof value === "string") {
+      return value
+        .split(/\r?\n/)
+        .map((line) => line.trim().replace(/^-+\s*/, ""))
+        .filter(Boolean);
+    }
+    return value;
+  });
+
 const recipes = defineCollection({
   type: "content",
   schema: z.object({
@@ -20,18 +33,42 @@ const recipes = defineCollection({
     marinadeTimeMinutes: z.number().int().nonnegative().optional(),
     season: z.string().optional(),
     image: z.string().optional(),
-    ingredients: z
-      .union([z.array(z.string()), z.string()])
-      .transform((value) => {
-        if (typeof value === "string") {
-          return value
-            .split(/\r?\n/)
-            .map((line) => line.trim().replace(/^-+\s*/, ""))
-            .filter(Boolean);
-        }
-        return value;
+    ingredients: ingredientLines.optional(),
+  }),
+});
+
+// Feasts — several dishes cooked and eaten together, logged as one dinner. Each
+// dish is a small recipe of its own; the body is the day's plan (numbered) plus a
+// closing note. Frontend-only: the ingest pipeline reads src/content/recipes alone.
+const feasts = defineCollection({
+  type: "content",
+  schema: z.object({
+    title: z.string(),
+    cuisine: z.string(),
+    intro: z.string().optional(),
+    // When the dinner was cooked — drives newest-first on /feasts
+    date: z.coerce.date().optional(),
+    season: z.string().optional(),
+    tags: z.array(z.string()).default([]),
+    // Guests at the table
+    servings: z.number().int().positive().optional(),
+    image: z.string().optional(),
+    dishes: z.array(
+      z.object({
+        title: z.string(),
+        // Starter / Main / Side / Sauce / … — groups the menu
+        course: z.string().optional(),
+        // Defaults to the feast's servings (a dish may feed fewer, e.g. the meat-eaters)
+        servings: z.number().int().positive().optional(),
+        prepTimeMinutes: z.number().int().nonnegative().optional(),
+        cookTimeMinutes: z.number().int().nonnegative().optional(),
+        marinadeTimeMinutes: z.number().int().nonnegative().optional(),
+        ingredients: ingredientLines,
+        // Numbered markdown list, same shape as a recipe body
+        steps: z.string(),
+        note: z.string().optional(),
       })
-      .optional(),
+    ),
   }),
 });
 
@@ -84,6 +121,7 @@ const journal = defineCollection({
 
 export const collections = {
   recipes,
+  feasts,
   meta,
   journal,
 };
