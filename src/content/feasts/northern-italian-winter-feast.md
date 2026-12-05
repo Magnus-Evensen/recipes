@@ -227,14 +227,15 @@ dishes:
     note: |-
       These keep for several days in the fridge and are better the day after. Serve them warm or at room temperature next to the porchetta.
 
-  - title: Radicchio salad
+  - title: Radicchio and orange salad
     course: Side
     servings: 9
-    prepTimeMinutes: 15
+    prepTimeMinutes: 25
     cookTimeMinutes: 0
     ingredients: |-
       Salad:
       - 2 Heads radicchio (about 600g), or one radicchio and one Treviso
+      - 3 Oranges (blood oranges if you can find them), segmented
       - 40g Parmesan, shaved
 
       Dressing:
@@ -244,17 +245,21 @@ dishes:
       - 3g Fine salt
       - Black pepper
     steps: |-
-      1. Tear the radicchio into bite-sized pieces
+      1. Cut the peel and white pith off the oranges and slice the segments out from between the membranes, over a bowl to catch the juice
 
-      2. Soak the leaves in ice water for 15 minutes (it tames the bitterness and crisps them; skip if you like it sharp)
+      2. Squeeze the leftover membranes into the bowl and set the juice aside for the dressing
 
-      3. Drain and spin completely dry
+      3. Tear the radicchio into bite-sized pieces
 
-      4. Whisk together the dressing
+      4. Soak the leaves in ice water for 15 minutes (it tames the bitterness and crisps them; skip if you like it sharp)
 
-      5. Toss the leaves with the dressing just before serving and top with the shaved Parmesan
+      5. Drain and spin completely dry
+
+      6. Whisk the dressing together with the saved orange juice
+
+      7. Toss the leaves with the dressing just before serving, then tuck in the orange segments and top with the shaved Parmesan
     note: |-
-      The bitterness is the point here: it cuts through the porchetta and the polenta. Leave the Parmesan off one end of the platter if any vegetarians avoid it.
+      The bitterness is the point here: it cuts through the porchetta and the polenta, and the orange softens it just enough. Add the segments last so they don't break up in the tossing. Leave the Parmesan off one end of the platter if any vegetarians avoid it.
 
   - title: Roasted squash with sage and chilli
     course: Side
@@ -311,7 +316,7 @@ dishes:
 
 3. On the morning of the dinner, whip the ricotta, toast the walnuts and make the salsa verde without the vinegar and lemon
 
-4. Wash, tear and dry the radicchio and cut the squash
+4. Wash, tear and dry the radicchio, segment the oranges and cut the squash
 
 5. 4 hours before the mains, put the porchetta in the oven
 
