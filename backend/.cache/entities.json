@@ -1093,5 +1093,203 @@
     "food_category": "type of vegetable",
     "origin_country": null,
     "dietary_flags": []
+  },
+  "cumin seeds": {
+    "qid": "Q55740316",
+    "uri": "http://www.wikidata.org/entity/Q55740316",
+    "label": "cumin oil",
+    "food_category": "essential oil",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "mexican oregano": null,
+  "fish sauce": {
+    "qid": "Q545985",
+    "uri": "http://www.wikidata.org/entity/Q545985",
+    "label": "fish sauce",
+    "food_category": "sauce",
+    "origin_country": "China",
+    "dietary_flags": []
+  },
+  "crushed tomatoes": {
+    "qid": "Q96145842",
+    "uri": "http://www.wikidata.org/entity/Q96145842",
+    "label": "mashed tomatoes",
+    "food_category": "preserved food",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "black beans": {
+    "qid": "Q15062992",
+    "uri": "http://www.wikidata.org/entity/Q15062992",
+    "label": "black turtle bean",
+    "food_category": "common bean",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "cider vinegar": {
+    "qid": "Q618322",
+    "uri": "http://www.wikidata.org/entity/Q618322",
+    "label": "apple cider vinegar",
+    "food_category": "food",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "dried ancho chile": null,
+  "dried guajillo chile": null,
+  "dried pasilla chile": {
+    "qid": "Q838835",
+    "uri": "http://www.wikidata.org/entity/Q838835",
+    "label": "pasilla chile",
+    "food_category": "dried fruit",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "milk-free butter": null,
+  "70% dark chocolate": null,
+  "espresso grounds": null,
+  "egg yolk": {
+    "qid": "Q181409",
+    "uri": "http://www.wikidata.org/entity/Q181409",
+    "label": "egg yolk",
+    "food_category": "food ingredient",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "white sugar": {
+    "qid": "Q4409456",
+    "uri": "http://www.wikidata.org/entity/Q4409456",
+    "label": "white sugar",
+    "food_category": "mixture",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "light brown sugar": null,
+  "vanilla extract": {
+    "qid": "Q10749869",
+    "uri": "http://www.wikidata.org/entity/Q10749869",
+    "label": "vanilla extract",
+    "food_category": "food ingredient",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "fine salt": null,
+  "cocoa powder": {
+    "qid": "Q1062396",
+    "uri": "http://www.wikidata.org/entity/Q1062396",
+    "label": "cocoa powder",
+    "food_category": "food ingredient",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "gluten-free flour blend": null,
+  "gochujang": {
+    "qid": "Q699637",
+    "uri": "http://www.wikidata.org/entity/Q699637",
+    "label": "gochujang",
+    "food_category": "condiment",
+    "origin_country": "Korea",
+    "dietary_flags": []
+  },
+  "white miso": null,
+  "gochugaru": null,
+  "pork neck": null,
+  "dashi powder": null,
+  "mushroom": {
+    "qid": "Q654236",
+    "uri": "http://www.wikidata.org/entity/Q654236",
+    "label": "edible mushroom",
+    "food_category": "mushroom",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "squash": {
+    "qid": "Q5339237",
+    "uri": "http://www.wikidata.org/entity/Q5339237",
+    "label": "gourd",
+    "food_category": "fruit vegetable",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "silken tofu": {
+    "qid": "Q177378",
+    "uri": "http://www.wikidata.org/entity/Q177378",
+    "label": "tofu",
+    "food_category": "human food",
+    "origin_country": "China",
+    "dietary_flags": []
+  },
+  "smoked streaky bacon": null,
+  "sweet pointed pepper": null,
+  "hot green chilli": null,
+  "salmon fillet": {
+    "qid": "Q67994034",
+    "uri": "http://www.wikidata.org/entity/Q67994034",
+    "label": "salmon fillet",
+    "food_category": "salmon",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "instant dashi granules": null,
+  "green tea bag": null,
+  "spinach": {
+    "qid": "Q81464",
+    "uri": "http://www.wikidata.org/entity/Q81464",
+    "label": "Spinacia oleracea",
+    "food_category": "taxon",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "sesame oil": {
+    "qid": "Q212317",
+    "uri": "http://www.wikidata.org/entity/Q212317",
+    "label": "sesame oil",
+    "food_category": "vegetable oil",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "japanese short-grain rice": null,
+  "green onion": {
+    "qid": "Q27938",
+    "uri": "http://www.wikidata.org/entity/Q27938",
+    "label": "Welsh onion",
+    "food_category": "taxon",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "pickled ginger": {
+    "qid": "Q1494260",
+    "uri": "http://www.wikidata.org/entity/Q1494260",
+    "label": "gari",
+    "food_category": "palate cleanser",
+    "origin_country": "Japan",
+    "dietary_flags": []
+  },
+  "nori": {
+    "qid": "Q201565",
+    "uri": "http://www.wikidata.org/entity/Q201565",
+    "label": "nori",
+    "food_category": "organisms known by a particular common name",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "toasted sesame seeds": null,
+  "ryorishu": null,
+  "corn": {
+    "qid": "Q11575",
+    "uri": "http://www.wikidata.org/entity/Q11575",
+    "label": "maize",
+    "food_category": "food crop",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "nori sheet": null,
+  "shichimi togarashi": {
+    "qid": "Q1148919",
+    "uri": "http://www.wikidata.org/entity/Q1148919",
+    "label": "shichimi",
+    "food_category": "heptad",
+    "origin_country": "Japan",
+    "dietary_flags": []
   }
 }

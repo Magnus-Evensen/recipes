@@ -1855,5 +1855,863 @@
     "quantity_g": null,
     "category": "dry-goods",
     "quantity": null
+  },
+  "1.1kg Pork shoulder (svinenakke), cut into 2cm cubes, fat left on": {
+    "name": "pork shoulder",
+    "quantity_g": 1100.0,
+    "category": "meat-poultry",
+    "quantity": {
+      "amount": 1.1,
+      "unit": "kg"
+    }
+  },
+  "8g Salt": {
+    "name": "salt",
+    "quantity_g": 8.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 8,
+      "unit": "g"
+    }
+  },
+  "2 tablespoons Neutral oil or lard": {
+    "name": "neutral oil",
+    "quantity_g": 30.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 2,
+      "unit": "tablespoons"
+    }
+  },
+  "100g Bacon, diced (optional)": {
+    "name": "bacon",
+    "quantity_g": 100.0,
+    "category": "meat-poultry",
+    "quantity": {
+      "amount": 100,
+      "unit": "g"
+    }
+  },
+  "1 Large onion, finely chopped": {
+    "name": "onion",
+    "quantity_g": 150.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 1,
+      "unit": "Large"
+    }
+  },
+  "5 Garlic cloves, minced": {
+    "name": "garlic clove",
+    "quantity_g": 25.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 5,
+      "unit": "count"
+    }
+  },
+  "1 tablespoon Cumin seeds": {
+    "name": "cumin seeds",
+    "quantity_g": null,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 1,
+      "unit": "tablespoon"
+    }
+  },
+  "1 teaspoon Mexican oregano": {
+    "name": "mexican oregano",
+    "quantity_g": 5.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 1,
+      "unit": "teaspoon"
+    }
+  },
+  "1 tablespoon Fish sauce": {
+    "name": "fish sauce",
+    "quantity_g": null,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tablespoon"
+    }
+  },
+  "1 can (400g) Crushed tomatoes": {
+    "name": "crushed tomatoes",
+    "quantity_g": 400.0,
+    "category": "canned-jarred",
+    "quantity": {
+      "amount": 400,
+      "unit": "g"
+    }
+  },
+  "1 can (400g) Black or pinto beans, drained": {
+    "name": "black beans",
+    "quantity_g": 400.0,
+    "category": "canned-jarred",
+    "quantity": {
+      "amount": 400,
+      "unit": "g"
+    }
+  },
+  "1 teaspoon Cider vinegar (optional)": {
+    "name": "cider vinegar",
+    "quantity_g": 5.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "teaspoon"
+    }
+  },
+  "Salt to finish": {
+    "name": "salt",
+    "quantity_g": null,
+    "category": "spices-seasonings",
+    "quantity": null
+  },
+  "4 Dried ancho chiles": {
+    "name": "dried ancho chile",
+    "quantity_g": 40.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 4,
+      "unit": "count"
+    }
+  },
+  "4 Dried guajillo chiles": {
+    "name": "dried guajillo chile",
+    "quantity_g": 40.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 4,
+      "unit": "count"
+    }
+  },
+  "2 Dried pasilla chiles": {
+    "name": "dried pasilla chile",
+    "quantity_g": 40.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 4,
+      "unit": "count"
+    }
+  },
+  "500 ml Low-salt chicken stock (never beef)": {
+    "name": "chicken stock",
+    "quantity_g": 500.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 500,
+      "unit": "ml"
+    }
+  },
+  "273g Milk-free butter (I used Berit Smøremyk)": {
+    "name": "milk-free butter",
+    "quantity_g": 273.0,
+    "category": "dairy-eggs",
+    "quantity": {
+      "amount": 273,
+      "unit": "g"
+    }
+  },
+  "250g 70% dark chocolate (milk-free), roughly chopped": {
+    "name": "70% dark chocolate",
+    "quantity_g": 250.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 250,
+      "unit": "g"
+    }
+  },
+  "6g Espresso grounds (about 1 Nespresso pod)": {
+    "name": "espresso grounds",
+    "quantity_g": 6.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 6,
+      "unit": "g"
+    }
+  },
+  "4 Eggs": {
+    "name": "egg",
+    "quantity_g": 200.0,
+    "category": "dairy-eggs",
+    "quantity": {
+      "amount": 4,
+      "unit": "count"
+    }
+  },
+  "4 Egg yolks": {
+    "name": "egg yolk",
+    "quantity_g": 90.0,
+    "category": "dairy-eggs",
+    "quantity": {
+      "amount": 4,
+      "unit": "count"
+    }
+  },
+  "380g White sugar": {
+    "name": "white sugar",
+    "quantity_g": 380.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 380,
+      "unit": "g"
+    }
+  },
+  "100g Light brown sugar": {
+    "name": "light brown sugar",
+    "quantity_g": 100.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 100,
+      "unit": "g"
+    }
+  },
+  "2 teaspoons Vanilla extract": {
+    "name": "vanilla extract",
+    "quantity_g": 10.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 2,
+      "unit": "teaspoons"
+    }
+  },
+  "4g Fine salt": {
+    "name": "fine salt",
+    "quantity_g": 4.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 4,
+      "unit": "g"
+    }
+  },
+  "60g Cocoa powder": {
+    "name": "cocoa powder",
+    "quantity_g": 60.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 60,
+      "unit": "g"
+    }
+  },
+  "110g Gluten-free flour blend (I used Møllerens Fin Melblanding glutenfri)": {
+    "name": "gluten-free flour blend",
+    "quantity_g": 110.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 110,
+      "unit": "g"
+    }
+  },
+  "150g 70% dark chocolate (milk-free), cut into 1cm chunks": {
+    "name": "70% dark chocolate",
+    "quantity_g": 150.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 150,
+      "unit": "g"
+    }
+  },
+  "3 tbsp Gochujang": {
+    "name": "gochujang",
+    "quantity_g": 45.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 3,
+      "unit": "tbsp"
+    }
+  },
+  "1 tbsp White miso": {
+    "name": "white miso",
+    "quantity_g": 15.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  },
+  "2 tbsp Gochugaru (or 1 tbsp sweet paprika and 1 tsp chilli flakes)": {
+    "name": "gochugaru",
+    "quantity_g": 30.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 2,
+      "unit": "tbsp"
+    }
+  },
+  "1 tbsp Soy sauce": {
+    "name": "soy sauce",
+    "quantity_g": 15.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  },
+  "1 tbsp Fish sauce": {
+    "name": "fish sauce",
+    "quantity_g": 15.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  },
+  "1 tsp Sugar": {
+    "name": "sugar",
+    "quantity_g": 5.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 1,
+      "unit": "tsp"
+    }
+  },
+  "Black pepper": {
+    "name": "black pepper",
+    "quantity_g": null,
+    "category": "spices-seasonings",
+    "quantity": null
+  },
+  "500g Pork neck or belly, cut into bite-sized pieces": {
+    "name": "pork neck",
+    "quantity_g": 500.0,
+    "category": "meat-poultry",
+    "quantity": {
+      "amount": 500,
+      "unit": "g"
+    }
+  },
+  "1 tbsp Neutral oil (skip if using belly)": {
+    "name": "neutral oil",
+    "quantity_g": 15.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  },
+  "1.4 L Water or rice water": {
+    "name": "water",
+    "quantity_g": 1400.0,
+    "category": "other",
+    "quantity": {
+      "amount": 1.4,
+      "unit": "L"
+    }
+  },
+  "10g Dashi powder": {
+    "name": "dashi powder",
+    "quantity_g": 10.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 10,
+      "unit": "g"
+    }
+  },
+  "600g Potatoes, cut into 1.5 cm pieces": {
+    "name": "potato",
+    "quantity_g": 600.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 600,
+      "unit": "g"
+    }
+  },
+  "1 Large onion, cut into chunks": {
+    "name": "onion",
+    "quantity_g": 150.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 1,
+      "unit": "Large"
+    }
+  },
+  "150g Mushrooms, cut into bite-sized pieces": {
+    "name": "mushroom",
+    "quantity_g": 150.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 150,
+      "unit": "g"
+    }
+  },
+  "300g Squash, cut into half-moons": {
+    "name": "squash",
+    "quantity_g": 300.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 300,
+      "unit": "g"
+    }
+  },
+  "300g Silken tofu, cubed": {
+    "name": "silken tofu",
+    "quantity_g": 300.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 300,
+      "unit": "g"
+    }
+  },
+  "4 Spring onions, whites and greens separated": {
+    "name": "spring onion",
+    "quantity_g": 160.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 4,
+      "unit": "count"
+    }
+  },
+  "Salt to taste": {
+    "name": "salt",
+    "quantity_g": null,
+    "category": "spices-seasonings",
+    "quantity": null
+  },
+  "70g Smoked streaky bacon, diced": {
+    "name": "smoked streaky bacon",
+    "quantity_g": 70.0,
+    "category": "meat-poultry",
+    "quantity": {
+      "amount": 70,
+      "unit": "g"
+    }
+  },
+  "2 Medium onions, finely diced": {
+    "name": "onion",
+    "quantity_g": 300.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 2,
+      "unit": "Medium"
+    }
+  },
+  "1 Sweet pointed pepper, diced": {
+    "name": "sweet pointed pepper",
+    "quantity_g": 120.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 1,
+      "unit": "count"
+    }
+  },
+  "1 Tomato, diced": {
+    "name": "tomato",
+    "quantity_g": 120.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 1,
+      "unit": "count"
+    }
+  },
+  "3 Garlic cloves, crushed": {
+    "name": "garlic clove",
+    "quantity_g": 15.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 3,
+      "unit": "count"
+    }
+  },
+  "13g Sweet Hungarian paprika": {
+    "name": "sweet hungarian paprika",
+    "quantity_g": 13.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 13,
+      "unit": "g"
+    }
+  },
+  "3g Caraway seeds, ground": {
+    "name": "caraway seed",
+    "quantity_g": 3.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 3,
+      "unit": "g"
+    }
+  },
+  "1 Hot green chilli, sliced": {
+    "name": "hot green chilli",
+    "quantity_g": 30.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 1,
+      "unit": "count"
+    }
+  },
+  "Neutral oil (only if the bacon runs dry)": {
+    "name": "neutral oil",
+    "quantity_g": null,
+    "category": "oils-condiments",
+    "quantity": null
+  },
+  "950g Pork shoulder, trimmed and cut into 3cm cubes": {
+    "name": "pork shoulder",
+    "quantity_g": 950.0,
+    "category": "meat-poultry",
+    "quantity": {
+      "amount": 950,
+      "unit": "g"
+    }
+  },
+  "6g Fine salt": {
+    "name": "fine salt",
+    "quantity_g": 6.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 6,
+      "unit": "g"
+    }
+  },
+  "2 Carrots, in 1cm dice": {
+    "name": "carrot",
+    "quantity_g": 122.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 2,
+      "unit": "count"
+    }
+  },
+  "70g Celeriac, in 1cm dice (skip it and you lose the sweet, faintly bitter note parsley root would have given)": {
+    "name": "celeriac",
+    "quantity_g": 70.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 70,
+      "unit": "g"
+    }
+  },
+  "400g Potato, Folva or Sava, in 2cm dice": {
+    "name": "potato",
+    "quantity_g": 400.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 400,
+      "unit": "g"
+    }
+  },
+  "Roughly 1.3 l Water": {
+    "name": "water",
+    "quantity_g": 1300.0,
+    "category": "other",
+    "quantity": {
+      "amount": 1.3,
+      "unit": "l"
+    }
+  },
+  "2g Fine salt, to finish": {
+    "name": "fine salt",
+    "quantity_g": 2.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 2,
+      "unit": "g"
+    }
+  },
+  "200g salmon fillet, skin on": {
+    "name": "salmon fillet",
+    "quantity_g": 200.0,
+    "category": "fish-seafood",
+    "quantity": {
+      "amount": 200,
+      "unit": "g"
+    }
+  },
+  "4g salt": {
+    "name": "salt",
+    "quantity_g": 4.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 4,
+      "unit": "g"
+    }
+  },
+  "1 tsp neutral oil": {
+    "name": "neutral oil",
+    "quantity_g": 5.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tsp"
+    }
+  },
+  "500ml water": {
+    "name": "water",
+    "quantity_g": 500.0,
+    "category": "other",
+    "quantity": {
+      "amount": 500,
+      "unit": "ml"
+    }
+  },
+  "1 tsp instant dashi granules": {
+    "name": "instant dashi granules",
+    "quantity_g": 5.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 1,
+      "unit": "tsp"
+    }
+  },
+  "1 green tea bag, or loose leafs (best)": {
+    "name": "green tea bag",
+    "quantity_g": null,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 1,
+      "unit": "count"
+    }
+  },
+  "150g spinach": {
+    "name": "spinach",
+    "quantity_g": 150.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 150,
+      "unit": "g"
+    }
+  },
+  "1 tbsp soy sauce": {
+    "name": "soy sauce",
+    "quantity_g": 15.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  },
+  "1 tbsp of the dashi": {
+    "name": "dashi",
+    "quantity_g": 15.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  },
+  "200g mushroom, sliced": {
+    "name": "mushroom",
+    "quantity_g": 200.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 200,
+      "unit": "g"
+    }
+  },
+  "1 tbsb sesame oil": {
+    "name": "sesame oil",
+    "quantity_g": 15.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tbsb"
+    }
+  },
+  "1 small garlic clove, minced": {
+    "name": "garlic clove",
+    "quantity_g": 5.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 1,
+      "unit": "count"
+    }
+  },
+  "1 tsp soy sauce": {
+    "name": "soy sauce",
+    "quantity_g": 5.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tsp"
+    }
+  },
+  "1 tsp mirin (or a pinch of sugar)": {
+    "name": "mirin",
+    "quantity_g": 5.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tsp"
+    }
+  },
+  "1,5 cup Japanese short-grain rice": {
+    "name": "japanese short-grain rice",
+    "quantity_g": 360.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 1.5,
+      "unit": "cup"
+    }
+  },
+  "1 green onion, thinly sliced": {
+    "name": "green onion",
+    "quantity_g": 15.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 1,
+      "unit": "count"
+    }
+  },
+  "2 tbsp pickled ginger, chopped": {
+    "name": "pickled ginger",
+    "quantity_g": 30.0,
+    "category": "canned-jarred",
+    "quantity": {
+      "amount": 2,
+      "unit": "tbsp"
+    }
+  },
+  "1 Nori strips": {
+    "name": "nori",
+    "quantity_g": null,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 1,
+      "unit": "count"
+    }
+  },
+  "Toasted sesame seeds": {
+    "name": "toasted sesame seeds",
+    "quantity_g": null,
+    "category": "dry-goods",
+    "quantity": null
+  },
+  "45ml Light soy sauce (preferably Japanese)": {
+    "name": "light soy sauce",
+    "quantity_g": 45.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 45,
+      "unit": "ml"
+    }
+  },
+  "45ml Mirin": {
+    "name": "mirin",
+    "quantity_g": 45.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 45,
+      "unit": "ml"
+    }
+  },
+  "45ml Ryorishu (sake: a pinch more salt; mirin: less sugar, more salt to taste)": {
+    "name": "ryorishu",
+    "quantity_g": 45.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 45,
+      "unit": "ml"
+    }
+  },
+  "12g Sugar": {
+    "name": "sugar",
+    "quantity_g": 12.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 12,
+      "unit": "g"
+    }
+  },
+  "10g Ginger, finely grated": {
+    "name": "ginger",
+    "quantity_g": 10.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 10,
+      "unit": "g"
+    }
+  },
+  "400g Boneless, skinless chicken thigh, cut into 3cm pieces": {
+    "name": "chicken thigh",
+    "quantity_g": 400.0,
+    "category": "meat-poultry",
+    "quantity": {
+      "amount": 400,
+      "unit": "g"
+    }
+  },
+  "1 pinch Fine salt": {
+    "name": "fine salt",
+    "quantity_g": null,
+    "category": "spices-seasonings",
+    "quantity": null
+  },
+  "5g Corn or potato starch": {
+    "name": "corn",
+    "quantity_g": 5.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 5,
+      "unit": "g"
+    }
+  },
+  "250g Leek (2 thin ones), white and pale green part, cut into 2.5cm rounds": {
+    "name": "leek",
+    "quantity_g": 250.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 250,
+      "unit": "g"
+    }
+  },
+  "1 tablespoon Neutral oil": {
+    "name": "neutral oil",
+    "quantity_g": 15.0,
+    "category": "oils-condiments",
+    "quantity": {
+      "amount": 1,
+      "unit": "tablespoon"
+    }
+  },
+  "50ml Water": {
+    "name": "water",
+    "quantity_g": 50.0,
+    "category": "other",
+    "quantity": {
+      "amount": 50,
+      "unit": "ml"
+    }
+  },
+  "270g Japanese short-grain rice, uncooked (basmati works too)": {
+    "name": "japanese short-grain rice",
+    "quantity_g": 270.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 270,
+      "unit": "g"
+    }
+  },
+  "3 Egg yolks": {
+    "name": "egg yolk",
+    "quantity_g": 50.0,
+    "category": "dairy-eggs",
+    "quantity": {
+      "amount": 3,
+      "unit": "count"
+    }
+  },
+  "1 Nori sheet, cut into thin strips": {
+    "name": "nori sheet",
+    "quantity_g": 3.0,
+    "category": "dry-goods",
+    "quantity": {
+      "amount": 1,
+      "unit": "count"
+    }
+  },
+  "Shichimi togarashi": {
+    "name": "shichimi togarashi",
+    "quantity_g": null,
+    "category": "spices-seasonings",
+    "quantity": null
+  },
+  "A bit of the inner leek, very finely sliced and rinsed (optional)": {
+    "name": "leek",
+    "quantity_g": 10.0,
+    "category": "produce",
+    "quantity": null
   }
 }

@@ -1,0 +1,239 @@
+{
+  "slug": "gluten-free-brownies",
+  "version": 2,
+  "servings": 24,
+  "nutritionPerServing": {
+    "kcal": 235,
+    "proteinG": 3.6,
+    "fatG": 8.5,
+    "carbsG": 36.1,
+    "fibreG": 2.0,
+    "sodiumMg": 27
+  },
+  "ingredients": [
+    {
+      "raw": "273g Milk-free butter (I used Berit Smøremyk)",
+      "section": "Chocolate base",
+      "canonical": "milk-free butter",
+      "category": "dairy-eggs",
+      "quantity": {
+        "amount": 273,
+        "unit": "g"
+      },
+      "grams": 273.0
+    },
+    {
+      "raw": "250g 70% dark chocolate (milk-free), roughly chopped",
+      "section": "Chocolate base",
+      "canonical": "70% dark chocolate",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 250,
+        "unit": "g"
+      },
+      "grams": 250.0
+    },
+    {
+      "raw": "6g Espresso grounds (about 1 Nespresso pod)",
+      "section": "Chocolate base",
+      "canonical": "espresso grounds",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 6,
+        "unit": "g"
+      },
+      "grams": 6.0
+    },
+    {
+      "raw": "4 Eggs",
+      "section": "Eggs and sugar",
+      "canonical": "egg",
+      "category": "dairy-eggs",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 200.0
+    },
+    {
+      "raw": "4 Egg yolks",
+      "section": "Eggs and sugar",
+      "canonical": "egg yolk",
+      "category": "dairy-eggs",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 90.0
+    },
+    {
+      "raw": "380g White sugar",
+      "section": "Eggs and sugar",
+      "canonical": "white sugar",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 380,
+        "unit": "g"
+      },
+      "grams": 380.0
+    },
+    {
+      "raw": "100g Light brown sugar",
+      "section": "Eggs and sugar",
+      "canonical": "light brown sugar",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 100,
+        "unit": "g"
+      },
+      "grams": 100.0
+    },
+    {
+      "raw": "2 teaspoons Vanilla extract",
+      "section": "Eggs and sugar",
+      "canonical": "vanilla extract",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 2,
+        "unit": "teaspoons"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "4g Fine salt",
+      "section": "Eggs and sugar",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 4,
+        "unit": "g"
+      },
+      "grams": 4.0
+    },
+    {
+      "raw": "60g Cocoa powder",
+      "section": "Dry and chunks",
+      "canonical": "cocoa powder",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 60,
+        "unit": "g"
+      },
+      "grams": 60.0
+    },
+    {
+      "raw": "110g Gluten-free flour blend (I used Møllerens Fin Melblanding glutenfri)",
+      "section": "Dry and chunks",
+      "canonical": "gluten-free flour blend",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 110,
+        "unit": "g"
+      },
+      "grams": 110.0
+    },
+    {
+      "raw": "150g 70% dark chocolate (milk-free), cut into 1cm chunks",
+      "section": "Dry and chunks",
+      "canonical": "70% dark chocolate",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 150,
+        "unit": "g"
+      },
+      "grams": 150.0
+    }
+  ],
+  "steps": [
+    {
+      "refs": []
+    },
+    {
+      "refs": [
+        {
+          "line": 0,
+          "phrase": "butter"
+        },
+        {
+          "line": 1,
+          "phrase": "chopped chocolate"
+        },
+        {
+          "line": 2,
+          "phrase": "coffee grounds"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 3,
+          "phrase": "eggs"
+        },
+        {
+          "line": 4,
+          "phrase": "yolks"
+        },
+        {
+          "line": 7,
+          "phrase": "vanilla"
+        },
+        {
+          "line": 5,
+          "phrase": "both sugars"
+        },
+        {
+          "line": 6,
+          "phrase": "both sugars"
+        },
+        {
+          "line": 8,
+          "phrase": "salt"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 1,
+          "phrase": "chocolate mixture"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 9,
+          "phrase": "cocoa"
+        },
+        {
+          "line": 10,
+          "phrase": "flour"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 11,
+          "phrase": "chocolate chunks"
+        }
+      ]
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "slug": "gochujang-jjigae",
+  "version": 2,
+  "servings": 6,
+  "nutritionPerServing": {
+    "kcal": 521,
+    "proteinG": 24.5,
+    "fatG": 21.8,
+    "carbsG": 60.1,
+    "fibreG": 6.9,
+    "sodiumMg": 1001
+  },
+  "ingredients": [
+    {
+      "raw": "3 tbsp Gochujang",
+      "section": "Paste",
+      "canonical": "gochujang",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      "grams": 45.0
+    },
+    {
+      "raw": "1 tbsp White miso",
+      "section": "Paste",
+      "canonical": "white miso",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "2 tbsp Gochugaru (or 1 tbsp sweet paprika and 1 tsp chilli flakes)",
+      "section": "Paste",
+      "canonical": "gochugaru",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      "grams": 30.0
+    },
+    {
+      "raw": "5 Garlic cloves, minced",
+      "section": "Paste",
+      "canonical": "garlic clove",
+      "category": "produce",
+      "quantity": {
+        "amount": 5,
+        "unit": "count"
+      },
+      "grams": 25.0
+    },
+    {
+      "raw": "1 tbsp Soy sauce",
+      "section": "Paste",
+      "canonical": "soy sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1 tbsp Fish sauce",
+      "section": "Paste",
+      "canonical": "fish sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1 tsp Sugar",
+      "section": "Paste",
+      "canonical": "sugar",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "Black pepper",
+      "section": "Paste",
+      "canonical": "black pepper",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "500g Pork neck or belly, cut into bite-sized pieces",
+      "section": "Stew",
+      "canonical": "pork neck",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 500,
+        "unit": "g"
+      },
+      "grams": 500.0
+    },
+    {
+      "raw": "1 tbsp Neutral oil (skip if using belly)",
+      "section": "Stew",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1.4 L Water or rice water",
+      "section": "Stew",
+      "canonical": "water",
+      "category": "other",
+      "quantity": {
+        "amount": 1.4,
+        "unit": "L"
+      },
+      "grams": 1400.0
+    },
+    {
+      "raw": "10g Dashi powder",
+      "section": "Stew",
+      "canonical": "dashi powder",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 10,
+        "unit": "g"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "600g Potatoes, cut into 1.5 cm pieces",
+      "section": "Stew",
+      "canonical": "potato",
+      "category": "produce",
+      "quantity": {
+        "amount": 600,
+        "unit": "g"
+      },
+      "grams": 600.0
+    },
+    {
+      "raw": "1 Large onion, cut into chunks",
+      "section": "Stew",
+      "canonical": "onion",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "Large"
+      },
+      "grams": 150.0
+    },
+    {
+      "raw": "150g Mushrooms, cut into bite-sized pieces",
+      "section": "Stew",
+      "canonical": "mushroom",
+      "category": "produce",
+      "quantity": {
+        "amount": 150,
+        "unit": "g"
+      },
+      "grams": 150.0
+    },
+    {
+      "raw": "300g Squash, cut into half-moons",
+      "section": "Stew",
+      "canonical": "squash",
+      "category": "produce",
+      "quantity": {
+        "amount": 300,
+        "unit": "g"
+      },
+      "grams": 300.0
+    },
+    {
+      "raw": "300g Silken tofu, cubed",
+      "section": "Stew",
+      "canonical": "silken tofu",
+      "category": "produce",
+      "quantity": {
+        "amount": 300,
+        "unit": "g"
+      },
+      "grams": 300.0
+    },
+    {
+      "raw": "4 Spring onions, whites and greens separated",
+      "section": "Stew",
+      "canonical": "spring onion",
+      "category": "produce",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 160.0
+    },
+    {
+      "raw": "Salt to taste",
+      "section": "Stew",
+      "canonical": "salt",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    }
+  ],
+  "steps": [
+    {
+      "refs": [
+        {
+          "line": 8,
+          "phrase": "pork"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 12,
+          "phrase": "potatoes"
+        },
+        {
+          "line": 13,
+          "phrase": "onion"
+        },
+        {
+          "line": 14,
+          "phrase": "mushrooms"
+        },
+        {
+          "line": 15,
+          "phrase": "squash"
+        },
+        {
+          "line": 16,
+          "phrase": "tofu"
+        },
+        {
+          "line": 17,
+          "phrase": "spring onions"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 9,
+          "phrase": "oil"
+        },
+        {
+          "line": 8,
+          "phrase": "pork"
+        }
+      ]
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": [
+        {
+          "line": 17,
+          "phrase": "spring onion whites"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 10,
+          "phrase": "water"
+        },
+        {
+          "line": 11,
+          "phrase": "dashi powder"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 12,
+          "phrase": "potatoes"
+        },
+        {
+          "line": 13,
+          "phrase": "onion"
+        },
+        {
+          "line": 14,
+          "phrase": "mushrooms"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 15,
+          "phrase": "squash"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 18,
+          "phrase": "salt"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 16,
+          "phrase": "tofu"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 17,
+          "phrase": "spring onion greens"
+        }
+      ]
+    }
+  ]
+}

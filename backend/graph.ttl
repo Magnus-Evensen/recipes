@@ -27,6 +27,7 @@ rkg:recipe_Pork-chops-with-chimichurri-and-grilled-pepper-salad a schema:Recipe 
         rkg:ing_Pork-chops-with-chimichurri-and-grilled-pepper-salad_8,
         rkg:ing_Pork-chops-with-chimichurri-and-grilled-pepper-salad_9 ;
     rkg:slug "Pork-chops-with-chimichurri-and-grilled-pepper-salad" ;
+    rkg:totalTimeMinutes 40 ;
     schema:keywords "Bright",
         "Grill",
         "Healthy",
@@ -244,6 +245,105 @@ rkg:recipe_chicken-fajitas a schema:Recipe ;
     schema:recipeCuisine "mexican" ;
     schema:recipeYield 4 .
 
+rkg:recipe_chili-con-carne a schema:Recipe ;
+    rkg:approxCarbsPerServing 48.96366 ;
+    rkg:approxFatPerServing 72.55957799999999 ;
+    rkg:approxFibrePerServing 20.6225 ;
+    rkg:approxKcalPerServing 1121.261 ;
+    rkg:approxProteinPerServing 67.00367 ;
+    rkg:approxSodiumPerServing 1962.9119499999997 ;
+    rkg:foodType "Stew" ;
+    rkg:hasIngredient rkg:ing_chili-con-carne_0,
+        rkg:ing_chili-con-carne_1,
+        rkg:ing_chili-con-carne_10,
+        rkg:ing_chili-con-carne_11,
+        rkg:ing_chili-con-carne_12,
+        rkg:ing_chili-con-carne_13,
+        rkg:ing_chili-con-carne_14,
+        rkg:ing_chili-con-carne_15,
+        rkg:ing_chili-con-carne_16,
+        rkg:ing_chili-con-carne_17,
+        rkg:ing_chili-con-carne_2,
+        rkg:ing_chili-con-carne_3,
+        rkg:ing_chili-con-carne_4,
+        rkg:ing_chili-con-carne_5,
+        rkg:ing_chili-con-carne_6,
+        rkg:ing_chili-con-carne_7,
+        rkg:ing_chili-con-carne_8,
+        rkg:ing_chili-con-carne_9 ;
+    rkg:slug "chili-con-carne" ;
+    rkg:totalTimeMinutes 180 ;
+    schema:keywords "Braised",
+        "Comfort",
+        "Freezer-friendly" ;
+    schema:name "Pork chili con carne" ;
+    schema:recipeCuisine "north-america" ;
+    schema:recipeYield 4 .
+
+rkg:recipe_gluten-free-brownies a schema:Recipe ;
+    rkg:approxCarbsPerServing 36.120799999999996 ;
+    rkg:approxFatPerServing 8.494016666666667 ;
+    rkg:approxFibrePerServing 1.9794666666666665 ;
+    rkg:approxKcalPerServing 234.86124999999996 ;
+    rkg:approxProteinPerServing 3.622758333333333 ;
+    rkg:approxSodiumPerServing 27.381959999999996 ;
+    rkg:foodType "Dessert" ;
+    rkg:hasIngredient rkg:ing_gluten-free-brownies_0,
+        rkg:ing_gluten-free-brownies_1,
+        rkg:ing_gluten-free-brownies_10,
+        rkg:ing_gluten-free-brownies_11,
+        rkg:ing_gluten-free-brownies_2,
+        rkg:ing_gluten-free-brownies_3,
+        rkg:ing_gluten-free-brownies_4,
+        rkg:ing_gluten-free-brownies_5,
+        rkg:ing_gluten-free-brownies_6,
+        rkg:ing_gluten-free-brownies_7,
+        rkg:ing_gluten-free-brownies_8,
+        rkg:ing_gluten-free-brownies_9 ;
+    rkg:slug "gluten-free-brownies" ;
+    rkg:totalTimeMinutes 60 ;
+    schema:keywords "Gluten-free",
+        "Make-ahead",
+        "Milk-free" ;
+    schema:name "Gluten-free, milk-free brownies" ;
+    schema:recipeCuisine "american" ;
+    schema:recipeYield 24 .
+
+rkg:recipe_gochujang-jjigae a schema:Recipe ;
+    rkg:approxCarbsPerServing 60.10825 ;
+    rkg:approxFatPerServing 21.843 ;
+    rkg:approxFibrePerServing 6.8875 ;
+    rkg:approxKcalPerServing 520.5333333333333 ;
+    rkg:approxProteinPerServing 24.451999999999998 ;
+    rkg:approxSodiumPerServing 1001.3060833333334 ;
+    rkg:foodType "Stew" ;
+    rkg:hasIngredient rkg:ing_gochujang-jjigae_0,
+        rkg:ing_gochujang-jjigae_1,
+        rkg:ing_gochujang-jjigae_10,
+        rkg:ing_gochujang-jjigae_11,
+        rkg:ing_gochujang-jjigae_12,
+        rkg:ing_gochujang-jjigae_13,
+        rkg:ing_gochujang-jjigae_14,
+        rkg:ing_gochujang-jjigae_15,
+        rkg:ing_gochujang-jjigae_16,
+        rkg:ing_gochujang-jjigae_17,
+        rkg:ing_gochujang-jjigae_18,
+        rkg:ing_gochujang-jjigae_2,
+        rkg:ing_gochujang-jjigae_3,
+        rkg:ing_gochujang-jjigae_4,
+        rkg:ing_gochujang-jjigae_5,
+        rkg:ing_gochujang-jjigae_6,
+        rkg:ing_gochujang-jjigae_7,
+        rkg:ing_gochujang-jjigae_8,
+        rkg:ing_gochujang-jjigae_9 ;
+    rkg:slug "gochujang-jjigae" ;
+    rkg:totalTimeMinutes 60 ;
+    schema:keywords "Meal-prep",
+        "Spicy" ;
+    schema:name "Gochujang jjigae" ;
+    schema:recipeCuisine "east-asia" ;
+    schema:recipeYield 6 .
+
 rkg:recipe_gongbao-chicken a schema:Recipe ;
     rkg:approxCarbsPerServing 35.809599999999996 ;
     rkg:approxFatPerServing 52.5667 ;
@@ -277,37 +377,38 @@ rkg:recipe_gongbao-chicken a schema:Recipe ;
     schema:recipeCuisine "chinese" ;
     schema:recipeYield 3 .
 
-rkg:recipe_goulash a schema:Recipe ;
-    rkg:approxCarbsPerServing 50.63495 ;
-    rkg:approxFatPerServing 60.76806000000001 ;
-    rkg:approxFibrePerServing 11.420499999999999 ;
-    rkg:approxKcalPerServing 928.6850000000001 ;
-    rkg:approxProteinPerServing 51.58828333333333 ;
-    rkg:approxSodiumPerServing 932.9064999999999 ;
-    rkg:foodType "Simple" ;
-    rkg:hasIngredient rkg:ing_goulash_0,
-        rkg:ing_goulash_1,
-        rkg:ing_goulash_10,
-        rkg:ing_goulash_11,
-        rkg:ing_goulash_12,
-        rkg:ing_goulash_13,
-        rkg:ing_goulash_14,
-        rkg:ing_goulash_2,
-        rkg:ing_goulash_3,
-        rkg:ing_goulash_4,
-        rkg:ing_goulash_5,
-        rkg:ing_goulash_6,
-        rkg:ing_goulash_7,
-        rkg:ing_goulash_8,
-        rkg:ing_goulash_9 ;
-    rkg:slug "goulash" ;
-    rkg:totalTimeMinutes 170 ;
-    schema:keywords "Comfort",
-        "Make-Ahead",
-        "Slow-Cook" ;
-    schema:name "Goulash" ;
+rkg:recipe_gulyasleves a schema:Recipe ;
+    rkg:approxCarbsPerServing 67.7984 ;
+    rkg:approxFatPerServing 59.0885 ;
+    rkg:approxFibrePerServing 6.55635 ;
+    rkg:approxKcalPerServing 997.2375 ;
+    rkg:approxProteinPerServing 49.503525 ;
+    rkg:approxSodiumPerServing 627.3185199999999 ;
+    rkg:foodType "Soup" ;
+    rkg:hasIngredient rkg:ing_gulyasleves_0,
+        rkg:ing_gulyasleves_1,
+        rkg:ing_gulyasleves_10,
+        rkg:ing_gulyasleves_11,
+        rkg:ing_gulyasleves_12,
+        rkg:ing_gulyasleves_13,
+        rkg:ing_gulyasleves_14,
+        rkg:ing_gulyasleves_15,
+        rkg:ing_gulyasleves_2,
+        rkg:ing_gulyasleves_3,
+        rkg:ing_gulyasleves_4,
+        rkg:ing_gulyasleves_5,
+        rkg:ing_gulyasleves_6,
+        rkg:ing_gulyasleves_7,
+        rkg:ing_gulyasleves_8,
+        rkg:ing_gulyasleves_9 ;
+    rkg:slug "gulyasleves" ;
+    rkg:totalTimeMinutes 180 ;
+    schema:keywords "Braised",
+        "Freezer-friendly",
+        "Meal-prep" ;
+    schema:name "Gulyásleves (Hungarian goulash soup)" ;
     schema:recipeCuisine "hungarian" ;
-    schema:recipeYield 6 .
+    schema:recipeYield 4 .
 
 rkg:recipe_katsudon a schema:Recipe ;
     rkg:approxCarbsPerServing 138.26545000000002 ;
@@ -506,6 +607,41 @@ rkg:recipe_pytt-i-panne a schema:Recipe ;
     schema:recipeCuisine "northern-europe" ;
     schema:recipeYield 1 .
 
+rkg:recipe_salmon-ochazuke a schema:Recipe ;
+    rkg:approxCarbsPerServing 201.09300000000002 ;
+    rkg:approxFatPerServing 29.775000000000002 ;
+    rkg:approxFibrePerServing 12.139999999999999 ;
+    rkg:approxKcalPerServing 1245.1000000000001 ;
+    rkg:approxProteinPerServing 40.57842500000001 ;
+    rkg:approxSodiumPerServing 2010.4722499999998 ;
+    rkg:foodType "Rice bowl" ;
+    rkg:hasIngredient rkg:ing_salmon-ochazuke_0,
+        rkg:ing_salmon-ochazuke_1,
+        rkg:ing_salmon-ochazuke_10,
+        rkg:ing_salmon-ochazuke_11,
+        rkg:ing_salmon-ochazuke_12,
+        rkg:ing_salmon-ochazuke_13,
+        rkg:ing_salmon-ochazuke_14,
+        rkg:ing_salmon-ochazuke_15,
+        rkg:ing_salmon-ochazuke_16,
+        rkg:ing_salmon-ochazuke_17,
+        rkg:ing_salmon-ochazuke_18,
+        rkg:ing_salmon-ochazuke_2,
+        rkg:ing_salmon-ochazuke_3,
+        rkg:ing_salmon-ochazuke_4,
+        rkg:ing_salmon-ochazuke_5,
+        rkg:ing_salmon-ochazuke_6,
+        rkg:ing_salmon-ochazuke_7,
+        rkg:ing_salmon-ochazuke_8,
+        rkg:ing_salmon-ochazuke_9 ;
+    rkg:slug "salmon-ochazuke" ;
+    rkg:totalTimeMinutes 35 ;
+    schema:keywords "Comfort",
+        "Light" ;
+    schema:name "Salmon Ochazuke (green tea salmon)" ;
+    schema:recipeCuisine "japanese" ;
+    schema:recipeYield 2 .
+
 rkg:recipe_souvlaki a schema:Recipe ;
     rkg:approxCarbsPerServing 46.05525 ;
     rkg:approxFatPerServing 52.76525 ;
@@ -596,6 +732,38 @@ rkg:recipe_teriyaki-chicken a schema:Recipe ;
     schema:name "Teriyaki chicken" ;
     schema:recipeCuisine "japanese" ;
     schema:recipeYield 2 .
+
+rkg:recipe_yakitori-don a schema:Recipe ;
+    rkg:approxCarbsPerServing 104.14183333333337 ;
+    rkg:approxFatPerServing 32.81 ;
+    rkg:approxFibrePerServing 2.050333333333333 ;
+    rkg:approxKcalPerServing 828.5733333333333 ;
+    rkg:approxProteinPerServing 30.462666666666664 ;
+    rkg:approxSodiumPerServing 1185.25 ;
+    rkg:foodType "Rice bowl" ;
+    rkg:hasIngredient rkg:ing_yakitori-don_0,
+        rkg:ing_yakitori-don_1,
+        rkg:ing_yakitori-don_10,
+        rkg:ing_yakitori-don_11,
+        rkg:ing_yakitori-don_12,
+        rkg:ing_yakitori-don_13,
+        rkg:ing_yakitori-don_14,
+        rkg:ing_yakitori-don_15,
+        rkg:ing_yakitori-don_2,
+        rkg:ing_yakitori-don_3,
+        rkg:ing_yakitori-don_4,
+        rkg:ing_yakitori-don_5,
+        rkg:ing_yakitori-don_6,
+        rkg:ing_yakitori-don_7,
+        rkg:ing_yakitori-don_8,
+        rkg:ing_yakitori-don_9 ;
+    rkg:slug "yakitori-don" ;
+    rkg:totalTimeMinutes 35 ;
+    schema:keywords "Comfort",
+        "Quick" ;
+    schema:name "Yakitori don (chicken and leek rice bowl)" ;
+    schema:recipeCuisine "japanese" ;
+    schema:recipeYield 3 .
 
 rkg:ing_Pork-chops-with-chimichurri-and-grilled-pepper-salad_0 a rkg:Ingredient ;
     rkg:foodCategory "pork" ;
@@ -2009,6 +2177,630 @@ rkg:ing_chicken-fajitas_9 a rkg:Ingredient ;
     rkg:wikidataQid "Q22915010" ;
     rkg:wikidataUri "http://www.wikidata.org/entity/Q22915010" .
 
+rkg:ing_chili-con-carne_0 a rkg:Ingredient ;
+    rkg:foodCategory "pork" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_0 ;
+    rkg:normalisedName "pork shoulder" ;
+    rkg:quantityG 1100.0 ;
+    rkg:rawString "1.1kg Pork shoulder (svinenakke), cut into 2cm cubes, fat left on" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "meat-poultry" ;
+    rkg:statedAmount 1.1 ;
+    rkg:statedUnit "kg" ;
+    rkg:wikidataLabel "pork shoulder" ;
+    rkg:wikidataQid "Q2255700" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q2255700" .
+
+rkg:ing_chili-con-carne_1 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_1 ;
+    rkg:normalisedName "salt" ;
+    rkg:quantityG 8.0 ;
+    rkg:rawString "8g Salt" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 8.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "table salt" ;
+    rkg:wikidataQid "Q11254" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q11254" .
+
+rkg:ing_chili-con-carne_10 a rkg:Ingredient ;
+    rkg:foodCategory "preserved food" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_10 ;
+    rkg:normalisedName "crushed tomatoes" ;
+    rkg:quantityG 400.0 ;
+    rkg:rawString "1 can (400g) Crushed tomatoes" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "canned-jarred" ;
+    rkg:statedAmount 400.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "mashed tomatoes" ;
+    rkg:wikidataQid "Q96145842" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q96145842" .
+
+rkg:ing_chili-con-carne_11 a rkg:Ingredient ;
+    rkg:foodCategory "common bean" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_11 ;
+    rkg:normalisedName "black beans" ;
+    rkg:quantityG 400.0 ;
+    rkg:rawString "1 can (400g) Black or pinto beans, drained" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "canned-jarred" ;
+    rkg:statedAmount 400.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "black turtle bean" ;
+    rkg:wikidataQid "Q15062992" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q15062992" .
+
+rkg:ing_chili-con-carne_12 a rkg:Ingredient ;
+    rkg:foodCategory "food" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_12 ;
+    rkg:normalisedName "cider vinegar" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "1 teaspoon Cider vinegar (optional)" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "teaspoon" ;
+    rkg:wikidataLabel "apple cider vinegar" ;
+    rkg:wikidataQid "Q618322" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q618322" .
+
+rkg:ing_chili-con-carne_13 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_13 ;
+    rkg:normalisedName "salt" ;
+    rkg:rawString "Salt to finish" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:wikidataLabel "table salt" ;
+    rkg:wikidataQid "Q11254" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q11254" .
+
+rkg:ing_chili-con-carne_14 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_14 ;
+    rkg:normalisedName "dried ancho chile" ;
+    rkg:quantityG 40.0 ;
+    rkg:rawString "4 Dried ancho chiles" ;
+    rkg:sectionHeader "Chile base" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 4.0 ;
+    rkg:statedUnit "count" .
+
+rkg:ing_chili-con-carne_15 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_15 ;
+    rkg:normalisedName "dried guajillo chile" ;
+    rkg:quantityG 40.0 ;
+    rkg:rawString "4 Dried guajillo chiles" ;
+    rkg:sectionHeader "Chile base" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 4.0 ;
+    rkg:statedUnit "count" .
+
+rkg:ing_chili-con-carne_16 a rkg:Ingredient ;
+    rkg:foodCategory "dried fruit" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_16 ;
+    rkg:normalisedName "dried pasilla chile" ;
+    rkg:quantityG 40.0 ;
+    rkg:rawString "2 Dried pasilla chiles" ;
+    rkg:sectionHeader "Chile base" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 4.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "pasilla chile" ;
+    rkg:wikidataQid "Q838835" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q838835" .
+
+rkg:ing_chili-con-carne_17 a rkg:Ingredient ;
+    rkg:foodCategory "broth" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_17 ;
+    rkg:normalisedName "chicken stock" ;
+    rkg:quantityG 500.0 ;
+    rkg:rawString "500 ml Low-salt chicken stock (never beef)" ;
+    rkg:sectionHeader "Chile base" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 500.0 ;
+    rkg:statedUnit "ml" ;
+    rkg:wikidataLabel "chicken stock" ;
+    rkg:wikidataQid "Q96362076" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q96362076" .
+
+rkg:ing_chili-con-carne_2 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_2 ;
+    rkg:normalisedName "neutral oil" ;
+    rkg:quantityG 30.0 ;
+    rkg:rawString "2 tablespoons Neutral oil or lard" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "tablespoons" ;
+    rkg:wikidataLabel "essential oil" ;
+    rkg:wikidataQid "Q170885" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q170885" .
+
+rkg:ing_chili-con-carne_3 a rkg:Ingredient ;
+    rkg:foodCategory "pork" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_3 ;
+    rkg:normalisedName "bacon" ;
+    rkg:quantityG 100.0 ;
+    rkg:rawString "100g Bacon, diced (optional)" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "meat-poultry" ;
+    rkg:statedAmount 100.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "bacon" ;
+    rkg:wikidataQid "Q11106" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q11106" .
+
+rkg:ing_chili-con-carne_4 a rkg:Ingredient ;
+    rkg:foodCategory "parivyaya" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_4 ;
+    rkg:normalisedName "onion" ;
+    rkg:quantityG 150.0 ;
+    rkg:rawString "1 Large onion, finely chopped" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "Large" ;
+    rkg:wikidataLabel "Allium" ;
+    rkg:wikidataQid "Q49391" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q49391" .
+
+rkg:ing_chili-con-carne_5 a rkg:Ingredient ;
+    rkg:foodCategory "food ingredient" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_5 ;
+    rkg:normalisedName "garlic clove" ;
+    rkg:quantityG 25.0 ;
+    rkg:rawString "5 Garlic cloves, minced" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 5.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "garlic clove" ;
+    rkg:wikidataQid "Q28966859" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q28966859" .
+
+rkg:ing_chili-con-carne_6 a rkg:Ingredient ;
+    rkg:foodCategory "essential oil" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_6 ;
+    rkg:normalisedName "cumin seeds" ;
+    rkg:rawString "1 tablespoon Cumin seeds" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tablespoon" ;
+    rkg:wikidataLabel "cumin oil" ;
+    rkg:wikidataQid "Q55740316" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q55740316" .
+
+rkg:ing_chili-con-carne_7 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_7 ;
+    rkg:normalisedName "mexican oregano" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "1 teaspoon Mexican oregano" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "teaspoon" .
+
+rkg:ing_chili-con-carne_8 a rkg:Ingredient ;
+    rkg:foodCategory "essential oil" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_8 ;
+    rkg:normalisedName "bay leaf" ;
+    rkg:quantityG 0.2 ;
+    rkg:rawString "1 Bay leaf" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "leaf" ;
+    rkg:wikidataLabel "bay oil" ;
+    rkg:wikidataQid "Q72444924" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q72444924" .
+
+rkg:ing_chili-con-carne_9 a rkg:Ingredient ;
+    rkg:foodCategory "sauce" ;
+    rkg:hasNutrition rkg:nutr_chili-con-carne_9 ;
+    rkg:normalisedName "fish sauce" ;
+    rkg:originCountry "China" ;
+    rkg:rawString "1 tablespoon Fish sauce" ;
+    rkg:sectionHeader "Chili" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tablespoon" ;
+    rkg:wikidataLabel "fish sauce" ;
+    rkg:wikidataQid "Q545985" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q545985" .
+
+rkg:ing_gluten-free-brownies_0 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_0 ;
+    rkg:normalisedName "milk-free butter" ;
+    rkg:quantityG 273.0 ;
+    rkg:rawString "273g Milk-free butter (I used Berit Smøremyk)" ;
+    rkg:sectionHeader "Chocolate base" ;
+    rkg:shoppingCategory "dairy-eggs" ;
+    rkg:statedAmount 273.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gluten-free-brownies_1 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_1 ;
+    rkg:normalisedName "70% dark chocolate" ;
+    rkg:quantityG 250.0 ;
+    rkg:rawString "250g 70% dark chocolate (milk-free), roughly chopped" ;
+    rkg:sectionHeader "Chocolate base" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 250.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gluten-free-brownies_10 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_10 ;
+    rkg:normalisedName "gluten-free flour blend" ;
+    rkg:quantityG 110.0 ;
+    rkg:rawString "110g Gluten-free flour blend (I used Møllerens Fin Melblanding glutenfri)" ;
+    rkg:sectionHeader "Dry and chunks" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 110.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gluten-free-brownies_11 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_11 ;
+    rkg:normalisedName "70% dark chocolate" ;
+    rkg:quantityG 150.0 ;
+    rkg:rawString "150g 70% dark chocolate (milk-free), cut into 1cm chunks" ;
+    rkg:sectionHeader "Dry and chunks" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 150.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gluten-free-brownies_2 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_2 ;
+    rkg:normalisedName "espresso grounds" ;
+    rkg:quantityG 6.0 ;
+    rkg:rawString "6g Espresso grounds (about 1 Nespresso pod)" ;
+    rkg:sectionHeader "Chocolate base" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 6.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gluten-free-brownies_3 a rkg:Ingredient ;
+    rkg:foodCategory "animal-based food" ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_3 ;
+    rkg:normalisedName "egg" ;
+    rkg:quantityG 200.0 ;
+    rkg:rawString "4 Eggs" ;
+    rkg:sectionHeader "Eggs and sugar" ;
+    rkg:shoppingCategory "dairy-eggs" ;
+    rkg:statedAmount 4.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "egg as food" ;
+    rkg:wikidataQid "Q93189" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q93189" .
+
+rkg:ing_gluten-free-brownies_4 a rkg:Ingredient ;
+    rkg:foodCategory "food ingredient" ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_4 ;
+    rkg:normalisedName "egg yolk" ;
+    rkg:quantityG 90.0 ;
+    rkg:rawString "4 Egg yolks" ;
+    rkg:sectionHeader "Eggs and sugar" ;
+    rkg:shoppingCategory "dairy-eggs" ;
+    rkg:statedAmount 4.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "egg yolk" ;
+    rkg:wikidataQid "Q181409" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q181409" .
+
+rkg:ing_gluten-free-brownies_5 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_5 ;
+    rkg:normalisedName "white sugar" ;
+    rkg:quantityG 380.0 ;
+    rkg:rawString "380g White sugar" ;
+    rkg:sectionHeader "Eggs and sugar" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 380.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "white sugar" ;
+    rkg:wikidataQid "Q4409456" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q4409456" .
+
+rkg:ing_gluten-free-brownies_6 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_6 ;
+    rkg:normalisedName "light brown sugar" ;
+    rkg:quantityG 100.0 ;
+    rkg:rawString "100g Light brown sugar" ;
+    rkg:sectionHeader "Eggs and sugar" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 100.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gluten-free-brownies_7 a rkg:Ingredient ;
+    rkg:foodCategory "food ingredient" ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_7 ;
+    rkg:normalisedName "vanilla extract" ;
+    rkg:quantityG 10.0 ;
+    rkg:rawString "2 teaspoons Vanilla extract" ;
+    rkg:sectionHeader "Eggs and sugar" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "teaspoons" ;
+    rkg:wikidataLabel "vanilla extract" ;
+    rkg:wikidataQid "Q10749869" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q10749869" .
+
+rkg:ing_gluten-free-brownies_8 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_8 ;
+    rkg:normalisedName "fine salt" ;
+    rkg:quantityG 4.0 ;
+    rkg:rawString "4g Fine salt" ;
+    rkg:sectionHeader "Eggs and sugar" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 4.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gluten-free-brownies_9 a rkg:Ingredient ;
+    rkg:foodCategory "food ingredient" ;
+    rkg:hasNutrition rkg:nutr_gluten-free-brownies_9 ;
+    rkg:normalisedName "cocoa powder" ;
+    rkg:quantityG 60.0 ;
+    rkg:rawString "60g Cocoa powder" ;
+    rkg:sectionHeader "Dry and chunks" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 60.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "cocoa powder" ;
+    rkg:wikidataQid "Q1062396" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q1062396" .
+
+rkg:ing_gochujang-jjigae_0 a rkg:Ingredient ;
+    rkg:foodCategory "condiment" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_0 ;
+    rkg:normalisedName "gochujang" ;
+    rkg:originCountry "Korea" ;
+    rkg:quantityG 45.0 ;
+    rkg:rawString "3 tbsp Gochujang" ;
+    rkg:sectionHeader "Paste" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 3.0 ;
+    rkg:statedUnit "tbsp" ;
+    rkg:wikidataLabel "gochujang" ;
+    rkg:wikidataQid "Q699637" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q699637" .
+
+rkg:ing_gochujang-jjigae_1 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_1 ;
+    rkg:normalisedName "white miso" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 tbsp White miso" ;
+    rkg:sectionHeader "Paste" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tbsp" .
+
+rkg:ing_gochujang-jjigae_10 a rkg:Ingredient ;
+    rkg:foodCategory "type of chemical entity" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_10 ;
+    rkg:normalisedName "water" ;
+    rkg:quantityG 1400.0 ;
+    rkg:rawString "1.4 L Water or rice water" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "other" ;
+    rkg:statedAmount 1.4 ;
+    rkg:statedUnit "L" ;
+    rkg:wikidataLabel "water" ;
+    rkg:wikidataQid "Q283" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q283" .
+
+rkg:ing_gochujang-jjigae_11 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_11 ;
+    rkg:normalisedName "dashi powder" ;
+    rkg:quantityG 10.0 ;
+    rkg:rawString "10g Dashi powder" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 10.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gochujang-jjigae_12 a rkg:Ingredient ;
+    rkg:foodCategory "staple food" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_12 ;
+    rkg:normalisedName "potato" ;
+    rkg:quantityG 600.0 ;
+    rkg:rawString "600g Potatoes, cut into 1.5 cm pieces" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 600.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "potato" ;
+    rkg:wikidataQid "Q16587531" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q16587531" .
+
+rkg:ing_gochujang-jjigae_13 a rkg:Ingredient ;
+    rkg:foodCategory "parivyaya" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_13 ;
+    rkg:normalisedName "onion" ;
+    rkg:quantityG 150.0 ;
+    rkg:rawString "1 Large onion, cut into chunks" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "Large" ;
+    rkg:wikidataLabel "Allium" ;
+    rkg:wikidataQid "Q49391" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q49391" .
+
+rkg:ing_gochujang-jjigae_14 a rkg:Ingredient ;
+    rkg:foodCategory "mushroom" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_14 ;
+    rkg:normalisedName "mushroom" ;
+    rkg:quantityG 150.0 ;
+    rkg:rawString "150g Mushrooms, cut into bite-sized pieces" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 150.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "edible mushroom" ;
+    rkg:wikidataQid "Q654236" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q654236" .
+
+rkg:ing_gochujang-jjigae_15 a rkg:Ingredient ;
+    rkg:foodCategory "fruit vegetable" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_15 ;
+    rkg:normalisedName "squash" ;
+    rkg:quantityG 300.0 ;
+    rkg:rawString "300g Squash, cut into half-moons" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 300.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "gourd" ;
+    rkg:wikidataQid "Q5339237" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q5339237" .
+
+rkg:ing_gochujang-jjigae_16 a rkg:Ingredient ;
+    rkg:foodCategory "human food" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_16 ;
+    rkg:normalisedName "silken tofu" ;
+    rkg:originCountry "China" ;
+    rkg:quantityG 300.0 ;
+    rkg:rawString "300g Silken tofu, cubed" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 300.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "tofu" ;
+    rkg:wikidataQid "Q177378" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q177378" .
+
+rkg:ing_gochujang-jjigae_17 a rkg:Ingredient ;
+    rkg:foodCategory "parivyaya" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_17 ;
+    rkg:normalisedName "spring onion" ;
+    rkg:quantityG 160.0 ;
+    rkg:rawString "4 Spring onions, whites and greens separated" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 4.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "scallion" ;
+    rkg:wikidataQid "Q774278" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q774278" .
+
+rkg:ing_gochujang-jjigae_18 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_18 ;
+    rkg:normalisedName "salt" ;
+    rkg:rawString "Salt to taste" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:wikidataLabel "table salt" ;
+    rkg:wikidataQid "Q11254" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q11254" .
+
+rkg:ing_gochujang-jjigae_2 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_2 ;
+    rkg:normalisedName "gochugaru" ;
+    rkg:quantityG 30.0 ;
+    rkg:rawString "2 tbsp Gochugaru (or 1 tbsp sweet paprika and 1 tsp chilli flakes)" ;
+    rkg:sectionHeader "Paste" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "tbsp" .
+
+rkg:ing_gochujang-jjigae_3 a rkg:Ingredient ;
+    rkg:foodCategory "food ingredient" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_3 ;
+    rkg:normalisedName "garlic clove" ;
+    rkg:quantityG 25.0 ;
+    rkg:rawString "5 Garlic cloves, minced" ;
+    rkg:sectionHeader "Paste" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 5.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "garlic clove" ;
+    rkg:wikidataQid "Q28966859" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q28966859" .
+
+rkg:ing_gochujang-jjigae_4 a rkg:Ingredient ;
+    rkg:foodCategory "sauce" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_4 ;
+    rkg:normalisedName "soy sauce" ;
+    rkg:originCountry "China" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 tbsp Soy sauce" ;
+    rkg:sectionHeader "Paste" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tbsp" ;
+    rkg:wikidataLabel "soy sauce" ;
+    rkg:wikidataQid "Q229385" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q229385" .
+
+rkg:ing_gochujang-jjigae_5 a rkg:Ingredient ;
+    rkg:foodCategory "sauce" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_5 ;
+    rkg:normalisedName "fish sauce" ;
+    rkg:originCountry "China" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 tbsp Fish sauce" ;
+    rkg:sectionHeader "Paste" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tbsp" ;
+    rkg:wikidataLabel "fish sauce" ;
+    rkg:wikidataQid "Q545985" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q545985" .
+
+rkg:ing_gochujang-jjigae_6 a rkg:Ingredient ;
+    rkg:foodCategory "excipient" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_6 ;
+    rkg:normalisedName "sugar" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "1 tsp Sugar" ;
+    rkg:sectionHeader "Paste" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tsp" ;
+    rkg:wikidataLabel "sugar" ;
+    rkg:wikidataQid "Q11002" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q11002" .
+
+rkg:ing_gochujang-jjigae_7 a rkg:Ingredient ;
+    rkg:foodCategory "food ingredient" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_7 ;
+    rkg:normalisedName "black pepper" ;
+    rkg:rawString "Black pepper" ;
+    rkg:sectionHeader "Paste" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:wikidataLabel "black pepper" ;
+    rkg:wikidataQid "Q22915010" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q22915010" .
+
+rkg:ing_gochujang-jjigae_8 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_8 ;
+    rkg:normalisedName "pork neck" ;
+    rkg:quantityG 500.0 ;
+    rkg:rawString "500g Pork neck or belly, cut into bite-sized pieces" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "meat-poultry" ;
+    rkg:statedAmount 500.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gochujang-jjigae_9 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_gochujang-jjigae_9 ;
+    rkg:normalisedName "neutral oil" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 tbsp Neutral oil (skip if using belly)" ;
+    rkg:sectionHeader "Stew" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tbsp" ;
+    rkg:wikidataLabel "essential oil" ;
+    rkg:wikidataQid "Q170885" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q170885" .
+
 rkg:ing_gongbao-chicken_0 a rkg:Ingredient ;
     rkg:foodCategory "thigh" ;
     rkg:hasNutrition rkg:nutr_gongbao-chicken_0 ;
@@ -2239,182 +3031,202 @@ rkg:ing_gongbao-chicken_9 a rkg:Ingredient ;
     rkg:wikidataQid "Q283" ;
     rkg:wikidataUri "http://www.wikidata.org/entity/Q283" .
 
-rkg:ing_goulash_0 a rkg:Ingredient ;
-    rkg:hasNutrition rkg:nutr_goulash_0 ;
-    rkg:normalisedName "beef chuck" ;
-    rkg:quantityG 1200.0 ;
-    rkg:rawString "1.2kg beef chuck, cut into 4cm cubes" ;
+rkg:ing_gulyasleves_0 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_0 ;
+    rkg:normalisedName "smoked streaky bacon" ;
+    rkg:quantityG 70.0 ;
+    rkg:rawString "70g Smoked streaky bacon, diced" ;
+    rkg:sectionHeader "Base" ;
     rkg:shoppingCategory "meat-poultry" ;
-    rkg:statedAmount 1.2 ;
-    rkg:statedUnit "kg" .
+    rkg:statedAmount 70.0 ;
+    rkg:statedUnit "g" .
 
-rkg:ing_goulash_1 a rkg:Ingredient ;
-    rkg:foodCategory "dripping" ;
-    rkg:hasNutrition rkg:nutr_goulash_1 ;
-    rkg:normalisedName "lard" ;
-    rkg:quantityG 45.0 ;
-    rkg:rawString "3 tablespoons lard or neutral oil" ;
-    rkg:shoppingCategory "oils-condiments" ;
-    rkg:statedAmount 3.0 ;
-    rkg:statedUnit "tablespoons" ;
-    rkg:wikidataLabel "lard" ;
-    rkg:wikidataQid "Q72827" ;
-    rkg:wikidataUri "http://www.wikidata.org/entity/Q72827" .
-
-rkg:ing_goulash_10 a rkg:Ingredient ;
-    rkg:foodCategory "stock" ;
-    rkg:hasNutrition rkg:nutr_goulash_10 ;
-    rkg:normalisedName "beef stock" ;
-    rkg:quantityG 1500.0 ;
-    rkg:rawString "1.5 litres beef stock or water" ;
-    rkg:shoppingCategory "canned-jarred" ;
-    rkg:statedAmount 1.5 ;
-    rkg:statedUnit "litres" ;
-    rkg:wikidataLabel "beef stock" ;
-    rkg:wikidataQid "Q96362190" ;
-    rkg:wikidataUri "http://www.wikidata.org/entity/Q96362190" .
-
-rkg:ing_goulash_11 a rkg:Ingredient ;
-    rkg:foodCategory "staple food" ;
-    rkg:hasNutrition rkg:nutr_goulash_11 ;
-    rkg:normalisedName "potato" ;
-    rkg:quantityG 800.0 ;
-    rkg:rawString "4 medium potatoes, peeled and cut into 3cm chunks" ;
-    rkg:shoppingCategory "produce" ;
-    rkg:statedAmount 4.0 ;
-    rkg:statedUnit "count" ;
-    rkg:wikidataLabel "potato" ;
-    rkg:wikidataQid "Q16587531" ;
-    rkg:wikidataUri "http://www.wikidata.org/entity/Q16587531" .
-
-rkg:ing_goulash_12 a rkg:Ingredient ;
-    rkg:foodCategory "essential oil" ;
-    rkg:hasNutrition rkg:nutr_goulash_12 ;
-    rkg:normalisedName "bay leaf" ;
-    rkg:quantityG 1.0 ;
-    rkg:rawString "2 bay leaves" ;
-    rkg:shoppingCategory "spices-seasonings" ;
-    rkg:statedAmount 2.0 ;
-    rkg:statedUnit "count" ;
-    rkg:wikidataLabel "bay oil" ;
-    rkg:wikidataQid "Q72444924" ;
-    rkg:wikidataUri "http://www.wikidata.org/entity/Q72444924" .
-
-rkg:ing_goulash_13 a rkg:Ingredient ;
-    rkg:foodCategory "mixture" ;
-    rkg:hasNutrition rkg:nutr_goulash_13 ;
-    rkg:normalisedName "salt" ;
-    rkg:rawString "Salt and black pepper" ;
-    rkg:shoppingCategory "spices-seasonings" ;
-    rkg:wikidataLabel "table salt" ;
-    rkg:wikidataQid "Q11254" ;
-    rkg:wikidataUri "http://www.wikidata.org/entity/Q11254" .
-
-rkg:ing_goulash_14 a rkg:Ingredient ;
-    rkg:foodCategory "dairy product" ;
-    rkg:hasNutrition rkg:nutr_goulash_14 ;
-    rkg:normalisedName "sour cream" ;
-    rkg:rawString "Sour cream and parsley, to serve" ;
-    rkg:shoppingCategory "dairy-eggs" ;
-    rkg:wikidataLabel "sour cream" ;
-    rkg:wikidataQid "Q840171" ;
-    rkg:wikidataUri "http://www.wikidata.org/entity/Q840171" .
-
-rkg:ing_goulash_2 a rkg:Ingredient ;
+rkg:ing_gulyasleves_1 a rkg:Ingredient ;
     rkg:foodCategory "parivyaya" ;
-    rkg:hasNutrition rkg:nutr_goulash_2 ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_1 ;
     rkg:normalisedName "onion" ;
-    rkg:quantityG 880.0 ;
-    rkg:rawString "4 large onions, finely diced" ;
+    rkg:quantityG 300.0 ;
+    rkg:rawString "2 Medium onions, finely diced" ;
+    rkg:sectionHeader "Base" ;
     rkg:shoppingCategory "produce" ;
-    rkg:statedAmount 4.0 ;
-    rkg:statedUnit "count" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "Medium" ;
     rkg:wikidataLabel "Allium" ;
     rkg:wikidataQid "Q49391" ;
     rkg:wikidataUri "http://www.wikidata.org/entity/Q49391" .
 
-rkg:ing_goulash_3 a rkg:Ingredient ;
-    rkg:foodCategory "food ingredient" ;
-    rkg:hasNutrition rkg:nutr_goulash_3 ;
-    rkg:normalisedName "garlic clove" ;
-    rkg:quantityG 20.0 ;
-    rkg:rawString "4 garlic cloves, minced" ;
+rkg:ing_gulyasleves_10 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_10 ;
+    rkg:normalisedName "fine salt" ;
+    rkg:quantityG 6.0 ;
+    rkg:rawString "6g Fine salt" ;
+    rkg:sectionHeader "Meat" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 6.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gulyasleves_11 a rkg:Ingredient ;
+    rkg:foodCategory "food crop" ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_11 ;
+    rkg:normalisedName "carrot" ;
+    rkg:quantityG 122.0 ;
+    rkg:rawString "2 Carrots, in 1cm dice" ;
+    rkg:sectionHeader "Soup" ;
     rkg:shoppingCategory "produce" ;
-    rkg:statedAmount 4.0 ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "carrot" ;
+    rkg:wikidataQid "Q81" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q81" .
+
+rkg:ing_gulyasleves_12 a rkg:Ingredient ;
+    rkg:foodCategory "root vegetable" ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_12 ;
+    rkg:normalisedName "celeriac" ;
+    rkg:quantityG 70.0 ;
+    rkg:rawString "70g Celeriac, in 1cm dice (skip it and you lose the sweet, faintly bitter note parsley root would have given)" ;
+    rkg:sectionHeader "Soup" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 70.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "celeriac root" ;
+    rkg:wikidataQid "Q103765549" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q103765549" .
+
+rkg:ing_gulyasleves_13 a rkg:Ingredient ;
+    rkg:foodCategory "staple food" ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_13 ;
+    rkg:normalisedName "potato" ;
+    rkg:quantityG 400.0 ;
+    rkg:rawString "400g Potato, Folva or Sava, in 2cm dice" ;
+    rkg:sectionHeader "Soup" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 400.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "potato" ;
+    rkg:wikidataQid "Q16587531" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q16587531" .
+
+rkg:ing_gulyasleves_14 a rkg:Ingredient ;
+    rkg:foodCategory "type of chemical entity" ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_14 ;
+    rkg:normalisedName "water" ;
+    rkg:quantityG 1300.0 ;
+    rkg:rawString "Roughly 1.3 l Water" ;
+    rkg:sectionHeader "Soup" ;
+    rkg:shoppingCategory "other" ;
+    rkg:statedAmount 1.3 ;
+    rkg:statedUnit "l" ;
+    rkg:wikidataLabel "water" ;
+    rkg:wikidataQid "Q283" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q283" .
+
+rkg:ing_gulyasleves_15 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_15 ;
+    rkg:normalisedName "fine salt" ;
+    rkg:quantityG 2.0 ;
+    rkg:rawString "2g Fine salt, to finish" ;
+    rkg:sectionHeader "Soup" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_gulyasleves_2 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_2 ;
+    rkg:normalisedName "sweet pointed pepper" ;
+    rkg:quantityG 120.0 ;
+    rkg:rawString "1 Sweet pointed pepper, diced" ;
+    rkg:sectionHeader "Base" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "count" .
+
+rkg:ing_gulyasleves_3 a rkg:Ingredient ;
+    rkg:foodCategory "food crop" ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_3 ;
+    rkg:normalisedName "tomato" ;
+    rkg:quantityG 120.0 ;
+    rkg:rawString "1 Tomato, diced" ;
+    rkg:sectionHeader "Base" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "tomato" ;
+    rkg:wikidataQid "Q23501" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q23501" .
+
+rkg:ing_gulyasleves_4 a rkg:Ingredient ;
+    rkg:foodCategory "food ingredient" ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_4 ;
+    rkg:normalisedName "garlic clove" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "3 Garlic cloves, crushed" ;
+    rkg:sectionHeader "Base" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 3.0 ;
     rkg:statedUnit "count" ;
     rkg:wikidataLabel "garlic clove" ;
     rkg:wikidataQid "Q28966859" ;
     rkg:wikidataUri "http://www.wikidata.org/entity/Q28966859" .
 
-rkg:ing_goulash_4 a rkg:Ingredient ;
-    rkg:hasNutrition rkg:nutr_goulash_4 ;
-    rkg:normalisedName "sweet Hungarian paprika" ;
-    rkg:quantityG 60.0 ;
-    rkg:rawString "4 tablespoons sweet Hungarian paprika" ;
+rkg:ing_gulyasleves_5 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_5 ;
+    rkg:normalisedName "sweet hungarian paprika" ;
+    rkg:quantityG 13.0 ;
+    rkg:rawString "13g Sweet Hungarian paprika" ;
+    rkg:sectionHeader "Base" ;
     rkg:shoppingCategory "spices-seasonings" ;
-    rkg:statedAmount 4.0 ;
-    rkg:statedUnit "tablespoons" .
+    rkg:statedAmount 13.0 ;
+    rkg:statedUnit "g" .
 
-rkg:ing_goulash_5 a rkg:Ingredient ;
-    rkg:hasNutrition rkg:nutr_goulash_5 ;
-    rkg:normalisedName "hot Hungarian paprika" ;
-    rkg:quantityG 5.0 ;
-    rkg:rawString "1 teaspoon hot Hungarian paprika (optional)" ;
-    rkg:shoppingCategory "spices-seasonings" ;
-    rkg:statedAmount 1.0 ;
-    rkg:statedUnit "teaspoon" .
-
-rkg:ing_goulash_6 a rkg:Ingredient ;
+rkg:ing_gulyasleves_6 a rkg:Ingredient ;
     rkg:foodCategory "spice" ;
-    rkg:hasNutrition rkg:nutr_goulash_6 ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_6 ;
     rkg:normalisedName "caraway seed" ;
-    rkg:quantityG 5.0 ;
-    rkg:rawString "1 teaspoon caraway seeds, lightly crushed" ;
+    rkg:quantityG 3.0 ;
+    rkg:rawString "3g Caraway seeds, ground" ;
+    rkg:sectionHeader "Base" ;
     rkg:shoppingCategory "spices-seasonings" ;
-    rkg:statedAmount 1.0 ;
-    rkg:statedUnit "teaspoon" ;
+    rkg:statedAmount 3.0 ;
+    rkg:statedUnit "g" ;
     rkg:wikidataLabel "caraway seeds" ;
     rkg:wikidataQid "Q21155816" ;
     rkg:wikidataUri "http://www.wikidata.org/entity/Q21155816" .
 
-rkg:ing_goulash_7 a rkg:Ingredient ;
-    rkg:foodCategory "food ingredient" ;
-    rkg:hasNutrition rkg:nutr_goulash_7 ;
-    rkg:normalisedName "tomato paste" ;
+rkg:ing_gulyasleves_7 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_7 ;
+    rkg:normalisedName "hot green chilli" ;
     rkg:quantityG 30.0 ;
-    rkg:rawString "2 tablespoons tomato paste" ;
-    rkg:shoppingCategory "canned-jarred" ;
-    rkg:statedAmount 2.0 ;
-    rkg:statedUnit "tablespoons" ;
-    rkg:wikidataLabel "tomato paste" ;
-    rkg:wikidataQid "Q1499073" ;
-    rkg:wikidataUri "http://www.wikidata.org/entity/Q1499073" .
-
-rkg:ing_goulash_8 a rkg:Ingredient ;
-    rkg:foodCategory "bell pepper" ;
-    rkg:hasNutrition rkg:nutr_goulash_8 ;
-    rkg:normalisedName "red bell pepper" ;
-    rkg:quantityG 380.0 ;
-    rkg:rawString "2 red bell peppers, diced" ;
+    rkg:rawString "1 Hot green chilli, sliced" ;
+    rkg:sectionHeader "Base" ;
     rkg:shoppingCategory "produce" ;
-    rkg:statedAmount 2.0 ;
-    rkg:statedUnit "count" ;
-    rkg:wikidataLabel "red bell pepper" ;
-    rkg:wikidataQid "Q106446932" ;
-    rkg:wikidataUri "http://www.wikidata.org/entity/Q106446932" .
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "count" .
 
-rkg:ing_goulash_9 a rkg:Ingredient ;
-    rkg:foodCategory "food crop" ;
-    rkg:hasNutrition rkg:nutr_goulash_9 ;
-    rkg:normalisedName "tomato" ;
-    rkg:quantityG 330.0 ;
-    rkg:rawString "2 ripe tomatoes, diced" ;
-    rkg:shoppingCategory "produce" ;
-    rkg:statedAmount 2.0 ;
-    rkg:statedUnit "count" ;
-    rkg:wikidataLabel "tomato" ;
-    rkg:wikidataQid "Q23501" ;
-    rkg:wikidataUri "http://www.wikidata.org/entity/Q23501" .
+rkg:ing_gulyasleves_8 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_8 ;
+    rkg:normalisedName "neutral oil" ;
+    rkg:rawString "Neutral oil (only if the bacon runs dry)" ;
+    rkg:sectionHeader "Base" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:wikidataLabel "essential oil" ;
+    rkg:wikidataQid "Q170885" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q170885" .
+
+rkg:ing_gulyasleves_9 a rkg:Ingredient ;
+    rkg:foodCategory "pork" ;
+    rkg:hasNutrition rkg:nutr_gulyasleves_9 ;
+    rkg:normalisedName "pork shoulder" ;
+    rkg:quantityG 950.0 ;
+    rkg:rawString "950g Pork shoulder, trimmed and cut into 3cm cubes" ;
+    rkg:sectionHeader "Meat" ;
+    rkg:shoppingCategory "meat-poultry" ;
+    rkg:statedAmount 950.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "pork shoulder" ;
+    rkg:wikidataQid "Q2255700" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q2255700" .
 
 rkg:ing_katsudon_0 a rkg:Ingredient ;
     rkg:hasNutrition rkg:nutr_katsudon_0 ;
@@ -3438,6 +4250,256 @@ rkg:ing_pytt-i-panne_4 a rkg:Ingredient ;
     rkg:wikidataQid "Q178143" ;
     rkg:wikidataUri "http://www.wikidata.org/entity/Q178143" .
 
+rkg:ing_salmon-ochazuke_0 a rkg:Ingredient ;
+    rkg:foodCategory "salmon" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_0 ;
+    rkg:normalisedName "salmon fillet" ;
+    rkg:quantityG 200.0 ;
+    rkg:rawString "200g salmon fillet, skin on" ;
+    rkg:sectionHeader "Salmon" ;
+    rkg:shoppingCategory "fish-seafood" ;
+    rkg:statedAmount 200.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "salmon fillet" ;
+    rkg:wikidataQid "Q67994034" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q67994034" .
+
+rkg:ing_salmon-ochazuke_1 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_1 ;
+    rkg:normalisedName "salt" ;
+    rkg:quantityG 4.0 ;
+    rkg:rawString "4g salt" ;
+    rkg:sectionHeader "Salmon" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 4.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "table salt" ;
+    rkg:wikidataQid "Q11254" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q11254" .
+
+rkg:ing_salmon-ochazuke_10 a rkg:Ingredient ;
+    rkg:foodCategory "vegetable oil" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_10 ;
+    rkg:normalisedName "sesame oil" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 tbsb sesame oil" ;
+    rkg:sectionHeader "Mushrooms" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tbsb" ;
+    rkg:wikidataLabel "sesame oil" ;
+    rkg:wikidataQid "Q212317" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q212317" .
+
+rkg:ing_salmon-ochazuke_11 a rkg:Ingredient ;
+    rkg:foodCategory "food ingredient" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_11 ;
+    rkg:normalisedName "garlic clove" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "1 small garlic clove, minced" ;
+    rkg:sectionHeader "Mushrooms" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "garlic clove" ;
+    rkg:wikidataQid "Q28966859" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q28966859" .
+
+rkg:ing_salmon-ochazuke_12 a rkg:Ingredient ;
+    rkg:foodCategory "sauce" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_12 ;
+    rkg:normalisedName "soy sauce" ;
+    rkg:originCountry "China" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "1 tsp soy sauce" ;
+    rkg:sectionHeader "Mushrooms" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tsp" ;
+    rkg:wikidataLabel "soy sauce" ;
+    rkg:wikidataQid "Q229385" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q229385" .
+
+rkg:ing_salmon-ochazuke_13 a rkg:Ingredient ;
+    rkg:foodCategory "condiment" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_13 ;
+    rkg:normalisedName "mirin" ;
+    rkg:originCountry "Japan" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "1 tsp mirin (or a pinch of sugar)" ;
+    rkg:sectionHeader "Mushrooms" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tsp" ;
+    rkg:wikidataLabel "mirin" ;
+    rkg:wikidataQid "Q1045910" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q1045910" .
+
+rkg:ing_salmon-ochazuke_14 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_14 ;
+    rkg:normalisedName "japanese short-grain rice" ;
+    rkg:quantityG 360.0 ;
+    rkg:rawString "1,5 cup Japanese short-grain rice" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 1.5 ;
+    rkg:statedUnit "cup" .
+
+rkg:ing_salmon-ochazuke_15 a rkg:Ingredient ;
+    rkg:foodCategory "taxon" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_15 ;
+    rkg:normalisedName "green onion" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 green onion, thinly sliced" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "Welsh onion" ;
+    rkg:wikidataQid "Q27938" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q27938" .
+
+rkg:ing_salmon-ochazuke_16 a rkg:Ingredient ;
+    rkg:foodCategory "palate cleanser" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_16 ;
+    rkg:normalisedName "pickled ginger" ;
+    rkg:originCountry "Japan" ;
+    rkg:quantityG 30.0 ;
+    rkg:rawString "2 tbsp pickled ginger, chopped" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "canned-jarred" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "tbsp" ;
+    rkg:wikidataLabel "gari" ;
+    rkg:wikidataQid "Q1494260" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q1494260" .
+
+rkg:ing_salmon-ochazuke_17 a rkg:Ingredient ;
+    rkg:foodCategory "organisms known by a particular common name" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_17 ;
+    rkg:normalisedName "nori" ;
+    rkg:rawString "1 Nori strips" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "nori" ;
+    rkg:wikidataQid "Q201565" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q201565" .
+
+rkg:ing_salmon-ochazuke_18 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_18 ;
+    rkg:normalisedName "toasted sesame seeds" ;
+    rkg:rawString "Toasted sesame seeds" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "dry-goods" .
+
+rkg:ing_salmon-ochazuke_2 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_2 ;
+    rkg:normalisedName "neutral oil" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "1 tsp neutral oil" ;
+    rkg:sectionHeader "Salmon" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tsp" ;
+    rkg:wikidataLabel "essential oil" ;
+    rkg:wikidataQid "Q170885" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q170885" .
+
+rkg:ing_salmon-ochazuke_3 a rkg:Ingredient ;
+    rkg:foodCategory "type of chemical entity" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_3 ;
+    rkg:normalisedName "water" ;
+    rkg:quantityG 500.0 ;
+    rkg:rawString "500ml water" ;
+    rkg:sectionHeader "Broth" ;
+    rkg:shoppingCategory "other" ;
+    rkg:statedAmount 500.0 ;
+    rkg:statedUnit "ml" ;
+    rkg:wikidataLabel "water" ;
+    rkg:wikidataQid "Q283" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q283" .
+
+rkg:ing_salmon-ochazuke_4 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_4 ;
+    rkg:normalisedName "instant dashi granules" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "1 tsp instant dashi granules" ;
+    rkg:sectionHeader "Broth" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tsp" .
+
+rkg:ing_salmon-ochazuke_5 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_5 ;
+    rkg:normalisedName "green tea bag" ;
+    rkg:rawString "1 green tea bag, or loose leafs (best)" ;
+    rkg:sectionHeader "Broth" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "count" .
+
+rkg:ing_salmon-ochazuke_6 a rkg:Ingredient ;
+    rkg:foodCategory "taxon" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_6 ;
+    rkg:normalisedName "spinach" ;
+    rkg:quantityG 150.0 ;
+    rkg:rawString "150g spinach" ;
+    rkg:sectionHeader "Spinach ohitashi" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 150.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "Spinacia oleracea" ;
+    rkg:wikidataQid "Q81464" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q81464" .
+
+rkg:ing_salmon-ochazuke_7 a rkg:Ingredient ;
+    rkg:foodCategory "sauce" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_7 ;
+    rkg:normalisedName "soy sauce" ;
+    rkg:originCountry "China" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 tbsp soy sauce" ;
+    rkg:sectionHeader "Spinach ohitashi" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tbsp" ;
+    rkg:wikidataLabel "soy sauce" ;
+    rkg:wikidataQid "Q229385" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q229385" .
+
+rkg:ing_salmon-ochazuke_8 a rkg:Ingredient ;
+    rkg:foodCategory "broth" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_8 ;
+    rkg:normalisedName "dashi" ;
+    rkg:originCountry "Japan" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 tbsp of the dashi" ;
+    rkg:sectionHeader "Spinach ohitashi" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tbsp" ;
+    rkg:wikidataLabel "dashi" ;
+    rkg:wikidataQid "Q851746" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q851746" .
+
+rkg:ing_salmon-ochazuke_9 a rkg:Ingredient ;
+    rkg:foodCategory "mushroom" ;
+    rkg:hasNutrition rkg:nutr_salmon-ochazuke_9 ;
+    rkg:normalisedName "mushroom" ;
+    rkg:quantityG 200.0 ;
+    rkg:rawString "200g mushroom, sliced" ;
+    rkg:sectionHeader "Mushrooms" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 200.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "edible mushroom" ;
+    rkg:wikidataQid "Q654236" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q654236" .
+
 rkg:ing_souvlaki_0 a rkg:Ingredient ;
     rkg:foodCategory "pork" ;
     rkg:hasNutrition rkg:nutr_souvlaki_0 ;
@@ -3958,6 +5020,208 @@ rkg:ing_teriyaki-chicken_8 a rkg:Ingredient ;
     rkg:wikidataLabel "sesame seed" ;
     rkg:wikidataQid "Q12000036" ;
     rkg:wikidataUri "http://www.wikidata.org/entity/Q12000036" .
+
+rkg:ing_yakitori-don_0 a rkg:Ingredient ;
+    rkg:foodCategory "soy sauce" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_0 ;
+    rkg:normalisedName "light soy sauce" ;
+    rkg:quantityG 45.0 ;
+    rkg:rawString "45ml Light soy sauce (preferably Japanese)" ;
+    rkg:sectionHeader "Tare" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 45.0 ;
+    rkg:statedUnit "ml" ;
+    rkg:wikidataLabel "light soy sauce" ;
+    rkg:wikidataQid "Q8529545" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q8529545" .
+
+rkg:ing_yakitori-don_1 a rkg:Ingredient ;
+    rkg:foodCategory "condiment" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_1 ;
+    rkg:normalisedName "mirin" ;
+    rkg:originCountry "Japan" ;
+    rkg:quantityG 45.0 ;
+    rkg:rawString "45ml Mirin" ;
+    rkg:sectionHeader "Tare" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 45.0 ;
+    rkg:statedUnit "ml" ;
+    rkg:wikidataLabel "mirin" ;
+    rkg:wikidataQid "Q1045910" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q1045910" .
+
+rkg:ing_yakitori-don_10 a rkg:Ingredient ;
+    rkg:foodCategory "type of chemical entity" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_10 ;
+    rkg:normalisedName "water" ;
+    rkg:quantityG 50.0 ;
+    rkg:rawString "50ml Water" ;
+    rkg:sectionHeader "Chicken and leek" ;
+    rkg:shoppingCategory "other" ;
+    rkg:statedAmount 50.0 ;
+    rkg:statedUnit "ml" ;
+    rkg:wikidataLabel "water" ;
+    rkg:wikidataQid "Q283" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q283" .
+
+rkg:ing_yakitori-don_11 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_11 ;
+    rkg:normalisedName "japanese short-grain rice" ;
+    rkg:quantityG 270.0 ;
+    rkg:rawString "270g Japanese short-grain rice, uncooked (basmati works too)" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 270.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_yakitori-don_12 a rkg:Ingredient ;
+    rkg:foodCategory "food ingredient" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_12 ;
+    rkg:normalisedName "egg yolk" ;
+    rkg:quantityG 50.0 ;
+    rkg:rawString "3 Egg yolks" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "dairy-eggs" ;
+    rkg:statedAmount 3.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "egg yolk" ;
+    rkg:wikidataQid "Q181409" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q181409" .
+
+rkg:ing_yakitori-don_13 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_13 ;
+    rkg:normalisedName "nori sheet" ;
+    rkg:quantityG 3.0 ;
+    rkg:rawString "1 Nori sheet, cut into thin strips" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "count" .
+
+rkg:ing_yakitori-don_14 a rkg:Ingredient ;
+    rkg:foodCategory "heptad" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_14 ;
+    rkg:normalisedName "shichimi togarashi" ;
+    rkg:originCountry "Japan" ;
+    rkg:rawString "Shichimi togarashi" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:wikidataLabel "shichimi" ;
+    rkg:wikidataQid "Q1148919" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q1148919" .
+
+rkg:ing_yakitori-don_15 a rkg:Ingredient ;
+    rkg:foodCategory "organisms known by a particular common name" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_15 ;
+    rkg:normalisedName "leek" ;
+    rkg:quantityG 10.0 ;
+    rkg:rawString "A bit of the inner leek, very finely sliced and rinsed (optional)" ;
+    rkg:sectionHeader "To serve" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:wikidataLabel "leek" ;
+    rkg:wikidataQid "Q1807269" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q1807269" .
+
+rkg:ing_yakitori-don_2 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_2 ;
+    rkg:normalisedName "ryorishu" ;
+    rkg:quantityG 45.0 ;
+    rkg:rawString "45ml Ryorishu (sake: a pinch more salt; mirin: less sugar, more salt to taste)" ;
+    rkg:sectionHeader "Tare" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 45.0 ;
+    rkg:statedUnit "ml" .
+
+rkg:ing_yakitori-don_3 a rkg:Ingredient ;
+    rkg:foodCategory "excipient" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_3 ;
+    rkg:normalisedName "sugar" ;
+    rkg:quantityG 12.0 ;
+    rkg:rawString "12g Sugar" ;
+    rkg:sectionHeader "Tare" ;
+    rkg:shoppingCategory "dry-goods" ;
+    rkg:statedAmount 12.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "sugar" ;
+    rkg:wikidataQid "Q11002" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q11002" .
+
+rkg:ing_yakitori-don_4 a rkg:Ingredient ;
+    rkg:foodCategory "rhizome" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_4 ;
+    rkg:normalisedName "ginger" ;
+    rkg:quantityG 10.0 ;
+    rkg:rawString "10g Ginger, finely grated" ;
+    rkg:sectionHeader "Tare" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 10.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "ginger" ;
+    rkg:wikidataQid "Q15046077" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q15046077" .
+
+rkg:ing_yakitori-don_5 a rkg:Ingredient ;
+    rkg:foodCategory "thigh" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_5 ;
+    rkg:normalisedName "chicken thigh" ;
+    rkg:quantityG 400.0 ;
+    rkg:rawString "400g Boneless, skinless chicken thigh, cut into 3cm pieces" ;
+    rkg:sectionHeader "Chicken and leek" ;
+    rkg:shoppingCategory "meat-poultry" ;
+    rkg:statedAmount 400.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "chicken thigh" ;
+    rkg:wikidataQid "Q102354615" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q102354615" .
+
+rkg:ing_yakitori-don_6 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_6 ;
+    rkg:normalisedName "fine salt" ;
+    rkg:rawString "1 pinch Fine salt" ;
+    rkg:sectionHeader "Chicken and leek" ;
+    rkg:shoppingCategory "spices-seasonings" .
+
+rkg:ing_yakitori-don_7 a rkg:Ingredient ;
+    rkg:foodCategory "food crop" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_7 ;
+    rkg:normalisedName "corn" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "5g Corn or potato starch" ;
+    rkg:sectionHeader "Chicken and leek" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 5.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "maize" ;
+    rkg:wikidataQid "Q11575" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q11575" .
+
+rkg:ing_yakitori-don_8 a rkg:Ingredient ;
+    rkg:foodCategory "organisms known by a particular common name" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_8 ;
+    rkg:normalisedName "leek" ;
+    rkg:quantityG 250.0 ;
+    rkg:rawString "250g Leek (2 thin ones), white and pale green part, cut into 2.5cm rounds" ;
+    rkg:sectionHeader "Chicken and leek" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 250.0 ;
+    rkg:statedUnit "g" ;
+    rkg:wikidataLabel "leek" ;
+    rkg:wikidataQid "Q1807269" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q1807269" .
+
+rkg:ing_yakitori-don_9 a rkg:Ingredient ;
+    rkg:foodCategory "mixture" ;
+    rkg:hasNutrition rkg:nutr_yakitori-don_9 ;
+    rkg:normalisedName "neutral oil" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 tablespoon Neutral oil" ;
+    rkg:sectionHeader "Chicken and leek" ;
+    rkg:shoppingCategory "oils-condiments" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tablespoon" ;
+    rkg:wikidataLabel "essential oil" ;
+    rkg:wikidataQid "Q170885" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q170885" .
 
 rkg:nutr_Pork-chops-with-chimichurri-and-grilled-pepper-salad_0 a rkg:Nutrition ;
     rkg:carbsPer100g 0.0 ;
@@ -4989,6 +6253,496 @@ rkg:nutr_chicken-fajitas_9 a rkg:Nutrition ;
     rkg:sodiumMgPer100g 20.0 ;
     rkg:sugarPer100g 0.64 .
 
+rkg:nutr_chili-con-carne_0 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 71.0 ;
+    rkg:fatPer100g 18.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 236.0 ;
+    rkg:proteinPer100g 17.2 ;
+    rkg:saturatedFatPer100g 6.24 ;
+    rkg:sodiumMgPer100g 65.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_chili-con-carne_1 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 0.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 38758.0 .
+
+rkg:nutr_chili-con-carne_10 a rkg:Nutrition ;
+    rkg:carbsPer100g 4.84 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 1.6 ;
+    rkg:kcalPer100g 24.0 ;
+    rkg:proteinPer100g 1.61 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 16.0 ;
+    rkg:sugarPer100g 3.23 .
+
+rkg:nutr_chili-con-carne_11 a rkg:Nutrition ;
+    rkg:carbsPer100g 16.2 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 6.9 ;
+    rkg:kcalPer100g 85.0 ;
+    rkg:proteinPer100g 5.38 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 4.0 ;
+    rkg:sugarPer100g 0.77 .
+
+rkg:nutr_chili-con-carne_12 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.93 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 21.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 5.0 ;
+    rkg:sugarPer100g 0.4 .
+
+rkg:nutr_chili-con-carne_13 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 0.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 38758.0 .
+
+rkg:nutr_chili-con-carne_14 a rkg:Nutrition ;
+    rkg:carbsPer100g 51.4 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 8.2 ;
+    rkg:fibrePer100g 21.6 ;
+    rkg:kcalPer100g 281.0 ;
+    rkg:proteinPer100g 11.9 ;
+    rkg:saturatedFatPer100g 0.82 ;
+    rkg:sodiumMgPer100g 43.0 .
+
+rkg:nutr_chili-con-carne_15 a rkg:Nutrition ;
+    rkg:carbsPer100g 69.9 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 5.81 ;
+    rkg:fibrePer100g 28.7 ;
+    rkg:kcalPer100g 324.0 ;
+    rkg:proteinPer100g 10.6 ;
+    rkg:saturatedFatPer100g 0.813 ;
+    rkg:sodiumMgPer100g 91.0 ;
+    rkg:sugarPer100g 41.1 .
+
+rkg:nutr_chili-con-carne_16 a rkg:Nutrition ;
+    rkg:carbsPer100g 51.1 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 15.8 ;
+    rkg:fibrePer100g 26.8 ;
+    rkg:kcalPer100g 345.0 ;
+    rkg:proteinPer100g 12.4 ;
+    rkg:sodiumMgPer100g 89.0 .
+
+rkg:nutr_chili-con-carne_17 a rkg:Nutrition ;
+    rkg:carbsPer100g 1.77 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 0.9 ;
+    rkg:kcalPer100g 13.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 398.0 ;
+    rkg:sugarPer100g 0.88 .
+
+rkg:nutr_chili-con-carne_2 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 100.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 884.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 7.36 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_chili-con-carne_3 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 100.0 ;
+    rkg:fatPer100g 46.7 ;
+    rkg:kcalPer100g 600.0 ;
+    rkg:proteinPer100g 33.3 ;
+    rkg:saturatedFatPer100g 16.7 ;
+    rkg:sodiumMgPer100g 1800.0 .
+
+rkg:nutr_chili-con-carne_4 a rkg:Nutrition ;
+    rkg:carbsPer100g 9.34 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.1 ;
+    rkg:fibrePer100g 1.7 ;
+    rkg:kcalPer100g 40.0 ;
+    rkg:proteinPer100g 1.1 ;
+    rkg:saturatedFatPer100g 0.042 ;
+    rkg:sodiumMgPer100g 4.0 ;
+    rkg:sugarPer100g 4.24 .
+
+rkg:nutr_chili-con-carne_5 a rkg:Nutrition ;
+    rkg:carbsPer100g 65.5 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 13.0 ;
+    rkg:fibrePer100g 33.9 ;
+    rkg:kcalPer100g 274.0 ;
+    rkg:proteinPer100g 5.97 ;
+    rkg:saturatedFatPer100g 3.95 ;
+    rkg:sodiumMgPer100g 277.0 ;
+    rkg:sugarPer100g 2.38 .
+
+rkg:nutr_chili-con-carne_6 a rkg:Nutrition ;
+    rkg:carbsPer100g 29.2 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 5.59 ;
+    rkg:fibrePer100g 5.2 ;
+    rkg:kcalPer100g 191.0 ;
+    rkg:proteinPer100g 7.4 ;
+    rkg:saturatedFatPer100g 1.51 ;
+    rkg:sodiumMgPer100g 25.0 .
+
+rkg:nutr_chili-con-carne_7 a rkg:Nutrition ;
+    rkg:carbsPer100g 68.9 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 4.28 ;
+    rkg:fibrePer100g 42.5 ;
+    rkg:kcalPer100g 265.0 ;
+    rkg:proteinPer100g 9.0 ;
+    rkg:saturatedFatPer100g 1.55 ;
+    rkg:sodiumMgPer100g 25.0 ;
+    rkg:sugarPer100g 4.09 .
+
+rkg:nutr_chili-con-carne_8 a rkg:Nutrition ;
+    rkg:carbsPer100g 4.07 ;
+    rkg:fatPer100g 0.156 ;
+    rkg:kcalPer100g 22.0 ;
+    rkg:proteinPer100g 1.09 ;
+    rkg:sodiumMgPer100g 28.9 .
+
+rkg:nutr_chili-con-carne_9 a rkg:Nutrition ;
+    rkg:carbsPer100g 3.64 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.01 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 35.0 ;
+    rkg:proteinPer100g 5.06 ;
+    rkg:saturatedFatPer100g 0.003 ;
+    rkg:sodiumMgPer100g 7851.0 ;
+    rkg:sugarPer100g 3.64 .
+
+rkg:nutr_gluten-free-brownies_0 a rkg:Nutrition ;
+    rkg:carbsPer100g 37.7 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 1.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 167.0 ;
+    rkg:proteinPer100g 4.3 ;
+    rkg:saturatedFatPer100g 0.597 ;
+    rkg:sodiumMgPer100g 97.0 ;
+    rkg:sugarPer100g 37.7 .
+
+rkg:nutr_gluten-free-brownies_1 a rkg:Nutrition ;
+    rkg:carbsPer100g 45.9 ;
+    rkg:cholesterolMgPer100g 3.0 ;
+    rkg:fatPer100g 42.6 ;
+    rkg:fibrePer100g 10.9 ;
+    rkg:kcalPer100g 598.0 ;
+    rkg:proteinPer100g 7.79 ;
+    rkg:saturatedFatPer100g 24.5 ;
+    rkg:sodiumMgPer100g 20.0 ;
+    rkg:sugarPer100g 24.0 .
+
+rkg:nutr_gluten-free-brownies_10 a rkg:Nutrition ;
+    rkg:carbsPer100g 38.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 1.0 ;
+    rkg:fibrePer100g 1.4 ;
+    rkg:kcalPer100g 179.0 ;
+    rkg:proteinPer100g 3.2 ;
+    rkg:saturatedFatPer100g 0.15 ;
+    rkg:sodiumMgPer100g 4.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_gluten-free-brownies_11 a rkg:Nutrition ;
+    rkg:carbsPer100g 45.9 ;
+    rkg:cholesterolMgPer100g 3.0 ;
+    rkg:fatPer100g 42.6 ;
+    rkg:fibrePer100g 10.9 ;
+    rkg:kcalPer100g 598.0 ;
+    rkg:proteinPer100g 7.79 ;
+    rkg:saturatedFatPer100g 24.5 ;
+    rkg:sodiumMgPer100g 20.0 ;
+    rkg:sugarPer100g 24.0 .
+
+rkg:nutr_gluten-free-brownies_2 a rkg:Nutrition ;
+    rkg:carbsPer100g 1.67 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.18 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 9.0 ;
+    rkg:proteinPer100g 0.12 ;
+    rkg:saturatedFatPer100g 0.092 ;
+    rkg:sodiumMgPer100g 14.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_gluten-free-brownies_3 a rkg:Nutrition ;
+    rkg:carbsPer100g 2.36 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 55.0 ;
+    rkg:proteinPer100g 10.7 .
+
+rkg:nutr_gluten-free-brownies_4 a rkg:Nutrition ;
+    rkg:carbsPer100g 1.02 ;
+    rkg:fatPer100g 28.8 ;
+    rkg:kcalPer100g 334.0 ;
+    rkg:proteinPer100g 16.2 .
+
+rkg:nutr_gluten-free-brownies_5 a rkg:Nutrition ;
+    rkg:carbsPer100g 99.6 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.32 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 401.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 1.0 ;
+    rkg:sugarPer100g 99.8 .
+
+rkg:nutr_gluten-free-brownies_6 a rkg:Nutrition ;
+    rkg:carbsPer100g 100.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 375.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 100.0 .
+
+rkg:nutr_gluten-free-brownies_7 a rkg:Nutrition ;
+    rkg:carbsPer100g 12.6 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.06 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 288.0 ;
+    rkg:proteinPer100g 0.06 ;
+    rkg:saturatedFatPer100g 0.01 ;
+    rkg:sodiumMgPer100g 9.0 ;
+    rkg:sugarPer100g 12.6 .
+
+rkg:nutr_gluten-free-brownies_8 a rkg:Nutrition ;
+    rkg:carbsPer100g 72.0 ;
+    rkg:fatPer100g 1.84 ;
+    rkg:fibrePer100g 3.68 ;
+    rkg:kcalPer100g 358.0 ;
+    rkg:proteinPer100g 13.3 ;
+    rkg:sodiumMgPer100g 0.426 .
+
+rkg:nutr_gluten-free-brownies_9 a rkg:Nutrition ;
+    rkg:carbsPer100g 83.7 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 4.0 ;
+    rkg:fibrePer100g 3.7 ;
+    rkg:kcalPer100g 398.0 ;
+    rkg:proteinPer100g 6.67 ;
+    rkg:saturatedFatPer100g 2.38 ;
+    rkg:sodiumMgPer100g 504.0 ;
+    rkg:sugarPer100g 65.6 .
+
+rkg:nutr_gochujang-jjigae_0 a rkg:Nutrition ;
+    rkg:carbsPer100g 53.3 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 5.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 267.0 ;
+    rkg:proteinPer100g 3.33 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 967.0 ;
+    rkg:sugarPer100g 43.3 .
+
+rkg:nutr_gochujang-jjigae_1 a rkg:Nutrition ;
+    rkg:carbsPer100g 25.4 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 6.01 ;
+    rkg:fibrePer100g 5.4 ;
+    rkg:kcalPer100g 198.0 ;
+    rkg:proteinPer100g 12.8 ;
+    rkg:saturatedFatPer100g 1.02 ;
+    rkg:sodiumMgPer100g 3730.0 ;
+    rkg:sugarPer100g 6.2 .
+
+rkg:nutr_gochujang-jjigae_10 a rkg:Nutrition ;
+    rkg:carbsPer100g 10.8 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 42.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 8.0 ;
+    rkg:sugarPer100g 10.8 .
+
+rkg:nutr_gochujang-jjigae_11 a rkg:Nutrition ;
+    rkg:carbsPer100g 79.6 ;
+    rkg:fatPer100g 0.47 ;
+    rkg:fibrePer100g 44.5 ;
+    rkg:kcalPer100g 250.0 ;
+    rkg:proteinPer100g 3.69 ;
+    rkg:saturatedFatPer100g 0.244 ;
+    rkg:sodiumMgPer100g 10.0 .
+
+rkg:nutr_gochujang-jjigae_12 a rkg:Nutrition ;
+    rkg:carbsPer100g 13.49 ;
+    rkg:cholesterolMgPer100g 74.0 ;
+    rkg:fatPer100g 11.32 ;
+    rkg:fibrePer100g 1.5 ;
+    rkg:kcalPer100g 171.0 ;
+    rkg:proteinPer100g 3.89 ;
+    rkg:saturatedFatPer100g 3.112 ;
+    rkg:sodiumMgPer100g 219.0 ;
+    rkg:sugarPer100g 1.48 .
+
+rkg:nutr_gochujang-jjigae_13 a rkg:Nutrition ;
+    rkg:carbsPer100g 9.34 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.1 ;
+    rkg:fibrePer100g 1.7 ;
+    rkg:kcalPer100g 40.0 ;
+    rkg:proteinPer100g 1.1 ;
+    rkg:saturatedFatPer100g 0.042 ;
+    rkg:sodiumMgPer100g 4.0 ;
+    rkg:sugarPer100g 4.24 .
+
+rkg:nutr_gochujang-jjigae_14 a rkg:Nutrition ;
+    rkg:carbsPer100g 6.76 ;
+    rkg:fatPer100g 0.449 ;
+    rkg:fibrePer100g 3.14 ;
+    rkg:kcalPer100g 39.8 ;
+    rkg:proteinPer100g 2.18 ;
+    rkg:sodiumMgPer100g 0.891 .
+
+rkg:nutr_gochujang-jjigae_15 a rkg:Nutrition ;
+    rkg:carbsPer100g 6.5 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.1 ;
+    rkg:fibrePer100g 0.5 ;
+    rkg:kcalPer100g 26.0 ;
+    rkg:proteinPer100g 1.0 ;
+    rkg:saturatedFatPer100g 0.052 ;
+    rkg:sodiumMgPer100g 1.0 ;
+    rkg:sugarPer100g 2.76 .
+
+rkg:nutr_gochujang-jjigae_16 a rkg:Nutrition ;
+    rkg:carbsPer100g 2.4 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 2.7 ;
+    rkg:fibrePer100g 0.1 ;
+    rkg:kcalPer100g 62.0 ;
+    rkg:proteinPer100g 6.9 ;
+    rkg:saturatedFatPer100g 0.406 ;
+    rkg:sodiumMgPer100g 36.0 ;
+    rkg:sugarPer100g 1.27 .
+
+rkg:nutr_gochujang-jjigae_17 a rkg:Nutrition ;
+    rkg:carbsPer100g 7.34 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.19 ;
+    rkg:fibrePer100g 2.6 ;
+    rkg:kcalPer100g 32.0 ;
+    rkg:proteinPer100g 1.83 ;
+    rkg:saturatedFatPer100g 0.032 ;
+    rkg:sodiumMgPer100g 16.0 ;
+    rkg:sugarPer100g 2.33 .
+
+rkg:nutr_gochujang-jjigae_18 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 0.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 38758.0 .
+
+rkg:nutr_gochujang-jjigae_2 a rkg:Nutrition ;
+    rkg:carbsPer100g 25.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 6.25 ;
+    rkg:fibrePer100g 17.5 ;
+    rkg:kcalPer100g 138.0 ;
+    rkg:proteinPer100g 6.88 ;
+    rkg:saturatedFatPer100g 1.25 ;
+    rkg:sodiumMgPer100g 688.0 ;
+    rkg:sugarPer100g 3.75 .
+
+rkg:nutr_gochujang-jjigae_3 a rkg:Nutrition ;
+    rkg:carbsPer100g 65.5 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 13.0 ;
+    rkg:fibrePer100g 33.9 ;
+    rkg:kcalPer100g 274.0 ;
+    rkg:proteinPer100g 5.97 ;
+    rkg:saturatedFatPer100g 3.95 ;
+    rkg:sodiumMgPer100g 277.0 ;
+    rkg:sugarPer100g 2.38 .
+
+rkg:nutr_gochujang-jjigae_4 a rkg:Nutrition ;
+    rkg:carbsPer100g 4.93 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.57 ;
+    rkg:fibrePer100g 0.8 ;
+    rkg:kcalPer100g 53.0 ;
+    rkg:proteinPer100g 8.14 ;
+    rkg:saturatedFatPer100g 0.073 ;
+    rkg:sodiumMgPer100g 5493.0 ;
+    rkg:sugarPer100g 0.4 .
+
+rkg:nutr_gochujang-jjigae_5 a rkg:Nutrition ;
+    rkg:carbsPer100g 3.64 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.01 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 35.0 ;
+    rkg:proteinPer100g 5.06 ;
+    rkg:saturatedFatPer100g 0.003 ;
+    rkg:sodiumMgPer100g 7851.0 ;
+    rkg:sugarPer100g 3.64 .
+
+rkg:nutr_gochujang-jjigae_6 a rkg:Nutrition ;
+    rkg:carbsPer100g 100.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 375.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 100.0 .
+
+rkg:nutr_gochujang-jjigae_7 a rkg:Nutrition ;
+    rkg:carbsPer100g 64.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 3.26 ;
+    rkg:fibrePer100g 25.3 ;
+    rkg:kcalPer100g 251.0 ;
+    rkg:proteinPer100g 10.4 ;
+    rkg:saturatedFatPer100g 1.39 ;
+    rkg:sodiumMgPer100g 20.0 ;
+    rkg:sugarPer100g 0.64 .
+
+rkg:nutr_gochujang-jjigae_8 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 115.0 ;
+    rkg:fatPer100g 6.04 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 125.0 ;
+    rkg:proteinPer100g 16.5 ;
+    rkg:saturatedFatPer100g 1.65 ;
+    rkg:sodiumMgPer100g 233.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_gochujang-jjigae_9 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 100.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 884.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 7.36 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 0.0 .
+
 rkg:nutr_gongbao-chicken_0 a rkg:Nutrition ;
     rkg:carbsPer100g 0.88 ;
     rkg:cholesterolMgPer100g 83.0 ;
@@ -5164,74 +6918,16 @@ rkg:nutr_gongbao-chicken_9 a rkg:Nutrition ;
     rkg:sodiumMgPer100g 8.0 ;
     rkg:sugarPer100g 10.8 .
 
-rkg:nutr_goulash_0 a rkg:Nutrition ;
-    rkg:carbsPer100g 0.0 ;
-    rkg:cholesterolMgPer100g 66.8 ;
-    rkg:fatPer100g 17.8 ;
-    rkg:kcalPer100g 232.0 ;
-    rkg:proteinPer100g 18.4 ;
-    rkg:saturatedFatPer100g 6.34 ;
-    rkg:sodiumMgPer100g 48.4 .
+rkg:nutr_gulyasleves_0 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.5 ;
+    rkg:fatPer100g 23.0 ;
+    rkg:kcalPer100g 254.0 ;
+    rkg:proteinPer100g 12.0 ;
+    rkg:saturatedFatPer100g 8.4 ;
+    rkg:sodiumMgPer100g 990.0 ;
+    rkg:sugarPer100g 0.5 .
 
-rkg:nutr_goulash_1 a rkg:Nutrition ;
-    rkg:carbsPer100g 0.0 ;
-    rkg:cholesterolMgPer100g 95.0 ;
-    rkg:fatPer100g 100.0 ;
-    rkg:fibrePer100g 0.0 ;
-    rkg:kcalPer100g 902.0 ;
-    rkg:proteinPer100g 0.0 ;
-    rkg:saturatedFatPer100g 39.2 ;
-    rkg:sodiumMgPer100g 0.0 ;
-    rkg:sugarPer100g 0.0 .
-
-rkg:nutr_goulash_10 a rkg:Nutrition ;
-    rkg:carbsPer100g 1.2 ;
-    rkg:cholesterolMgPer100g 0.0 ;
-    rkg:fatPer100g 0.09 ;
-    rkg:fibrePer100g 0.0 ;
-    rkg:kcalPer100g 13.0 ;
-    rkg:proteinPer100g 1.97 ;
-    rkg:saturatedFatPer100g 0.035 ;
-    rkg:sodiumMgPer100g 198.0 ;
-    rkg:sugarPer100g 0.54 .
-
-rkg:nutr_goulash_11 a rkg:Nutrition ;
-    rkg:carbsPer100g 13.49 ;
-    rkg:cholesterolMgPer100g 74.0 ;
-    rkg:fatPer100g 11.32 ;
-    rkg:fibrePer100g 1.5 ;
-    rkg:kcalPer100g 171.0 ;
-    rkg:proteinPer100g 3.89 ;
-    rkg:saturatedFatPer100g 3.112 ;
-    rkg:sodiumMgPer100g 219.0 ;
-    rkg:sugarPer100g 1.48 .
-
-rkg:nutr_goulash_12 a rkg:Nutrition ;
-    rkg:carbsPer100g 4.07 ;
-    rkg:fatPer100g 0.156 ;
-    rkg:kcalPer100g 22.0 ;
-    rkg:proteinPer100g 1.09 ;
-    rkg:sodiumMgPer100g 28.9 .
-
-rkg:nutr_goulash_13 a rkg:Nutrition ;
-    rkg:carbsPer100g 0.0 ;
-    rkg:fatPer100g 0.0 ;
-    rkg:kcalPer100g 0.0 ;
-    rkg:proteinPer100g 0.0 ;
-    rkg:sodiumMgPer100g 38758.0 .
-
-rkg:nutr_goulash_14 a rkg:Nutrition ;
-    rkg:carbsPer100g 6.67 ;
-    rkg:cholesterolMgPer100g 67.0 ;
-    rkg:fatPer100g 16.7 ;
-    rkg:fibrePer100g 0.0 ;
-    rkg:kcalPer100g 200.0 ;
-    rkg:proteinPer100g 3.33 ;
-    rkg:saturatedFatPer100g 11.7 ;
-    rkg:sodiumMgPer100g 50.0 ;
-    rkg:sugarPer100g 6.67 .
-
-rkg:nutr_goulash_2 a rkg:Nutrition ;
+rkg:nutr_gulyasleves_1 a rkg:Nutrition ;
     rkg:carbsPer100g 9.34 ;
     rkg:cholesterolMgPer100g 0.0 ;
     rkg:fatPer100g 0.1 ;
@@ -5242,7 +6938,86 @@ rkg:nutr_goulash_2 a rkg:Nutrition ;
     rkg:sodiumMgPer100g 4.0 ;
     rkg:sugarPer100g 4.24 .
 
-rkg:nutr_goulash_3 a rkg:Nutrition ;
+rkg:nutr_gulyasleves_10 a rkg:Nutrition ;
+    rkg:carbsPer100g 72.0 ;
+    rkg:fatPer100g 1.84 ;
+    rkg:fibrePer100g 3.68 ;
+    rkg:kcalPer100g 358.0 ;
+    rkg:proteinPer100g 13.3 ;
+    rkg:sodiumMgPer100g 0.426 .
+
+rkg:nutr_gulyasleves_11 a rkg:Nutrition ;
+    rkg:carbsPer100g 9.58 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.24 ;
+    rkg:fibrePer100g 2.8 ;
+    rkg:kcalPer100g 41.0 ;
+    rkg:proteinPer100g 0.93 ;
+    rkg:saturatedFatPer100g 0.032 ;
+    rkg:sodiumMgPer100g 69.0 ;
+    rkg:sugarPer100g 4.74 .
+
+rkg:nutr_gulyasleves_12 a rkg:Nutrition ;
+    rkg:carbsPer100g 9.2 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.3 ;
+    rkg:fibrePer100g 1.8 ;
+    rkg:kcalPer100g 42.0 ;
+    rkg:proteinPer100g 1.5 ;
+    rkg:saturatedFatPer100g 0.079 ;
+    rkg:sodiumMgPer100g 100.0 ;
+    rkg:sugarPer100g 1.6 .
+
+rkg:nutr_gulyasleves_13 a rkg:Nutrition ;
+    rkg:carbsPer100g 13.49 ;
+    rkg:cholesterolMgPer100g 74.0 ;
+    rkg:fatPer100g 11.32 ;
+    rkg:fibrePer100g 1.5 ;
+    rkg:kcalPer100g 171.0 ;
+    rkg:proteinPer100g 3.89 ;
+    rkg:saturatedFatPer100g 3.112 ;
+    rkg:sodiumMgPer100g 219.0 ;
+    rkg:sugarPer100g 1.48 .
+
+rkg:nutr_gulyasleves_14 a rkg:Nutrition ;
+    rkg:carbsPer100g 10.8 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 42.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 8.0 ;
+    rkg:sugarPer100g 10.8 .
+
+rkg:nutr_gulyasleves_15 a rkg:Nutrition ;
+    rkg:carbsPer100g 72.0 ;
+    rkg:fatPer100g 1.84 ;
+    rkg:fibrePer100g 3.68 ;
+    rkg:kcalPer100g 358.0 ;
+    rkg:proteinPer100g 13.3 ;
+    rkg:sodiumMgPer100g 0.426 .
+
+rkg:nutr_gulyasleves_2 a rkg:Nutrition ;
+    rkg:carbsPer100g 4.64 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.17 ;
+    rkg:fibrePer100g 1.7 ;
+    rkg:kcalPer100g 20.0 ;
+    rkg:proteinPer100g 0.86 ;
+    rkg:saturatedFatPer100g 0.058 ;
+    rkg:sodiumMgPer100g 3.0 ;
+    rkg:sugarPer100g 2.4 .
+
+rkg:nutr_gulyasleves_3 a rkg:Nutrition ;
+    rkg:carbsPer100g 4.04 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.31 ;
+    rkg:fibrePer100g 1.2 ;
+    rkg:kcalPer100g 20.0 ;
+    rkg:proteinPer100g 0.82 ;
+    rkg:saturatedFatPer100g 0.028 ;
+    rkg:sodiumMgPer100g 4.0 ;
+    rkg:sugarPer100g 2.63 .
+
+rkg:nutr_gulyasleves_4 a rkg:Nutrition ;
     rkg:carbsPer100g 65.5 ;
     rkg:cholesterolMgPer100g 0.0 ;
     rkg:fatPer100g 13.0 ;
@@ -5253,23 +7028,14 @@ rkg:nutr_goulash_3 a rkg:Nutrition ;
     rkg:sodiumMgPer100g 277.0 ;
     rkg:sugarPer100g 2.38 .
 
-rkg:nutr_goulash_4 a rkg:Nutrition ;
-    rkg:carbsPer100g 54.0 ;
-    rkg:fatPer100g 12.9 ;
-    rkg:fibrePer100g 34.9 ;
-    rkg:kcalPer100g 282.0 ;
-    rkg:proteinPer100g 14.1 ;
-    rkg:sodiumMgPer100g 68.0 .
+rkg:nutr_gulyasleves_5 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 0.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 0.0 .
 
-rkg:nutr_goulash_5 a rkg:Nutrition ;
-    rkg:carbsPer100g 54.0 ;
-    rkg:fatPer100g 12.9 ;
-    rkg:fibrePer100g 34.9 ;
-    rkg:kcalPer100g 282.0 ;
-    rkg:proteinPer100g 14.1 ;
-    rkg:sodiumMgPer100g 68.0 .
-
-rkg:nutr_goulash_6 a rkg:Nutrition ;
+rkg:nutr_gulyasleves_6 a rkg:Nutrition ;
     rkg:carbsPer100g 49.9 ;
     rkg:cholesterolMgPer100g 0.0 ;
     rkg:fatPer100g 14.6 ;
@@ -5280,35 +7046,38 @@ rkg:nutr_goulash_6 a rkg:Nutrition ;
     rkg:sodiumMgPer100g 17.0 ;
     rkg:sugarPer100g 0.64 .
 
-rkg:nutr_goulash_7 a rkg:Nutrition ;
-    rkg:carbsPer100g 21.2 ;
+rkg:nutr_gulyasleves_7 a rkg:Nutrition ;
+    rkg:carbsPer100g 9.46 ;
     rkg:cholesterolMgPer100g 0.0 ;
-    rkg:fatPer100g 0.0 ;
-    rkg:fibrePer100g 6.1 ;
-    rkg:kcalPer100g 91.0 ;
-    rkg:proteinPer100g 3.03 ;
-    rkg:saturatedFatPer100g 0.0 ;
-    rkg:sodiumMgPer100g 485.0 ;
-    rkg:sugarPer100g 12.1 .
+    rkg:fatPer100g 0.2 ;
+    rkg:fibrePer100g 1.5 ;
+    rkg:kcalPer100g 40.0 ;
+    rkg:proteinPer100g 2.0 ;
+    rkg:saturatedFatPer100g 0.021 ;
+    rkg:sodiumMgPer100g 7.0 ;
+    rkg:sugarPer100g 5.1 .
 
-rkg:nutr_goulash_8 a rkg:Nutrition ;
-    rkg:carbsPer100g 6.65 ;
-    rkg:fatPer100g 0.126 ;
-    rkg:fibrePer100g 1.16 ;
-    rkg:kcalPer100g 31.3 ;
-    rkg:proteinPer100g 0.896 ;
-    rkg:sodiumMgPer100g 0.0 .
-
-rkg:nutr_goulash_9 a rkg:Nutrition ;
-    rkg:carbsPer100g 4.04 ;
+rkg:nutr_gulyasleves_8 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
     rkg:cholesterolMgPer100g 0.0 ;
-    rkg:fatPer100g 0.31 ;
-    rkg:fibrePer100g 1.2 ;
-    rkg:kcalPer100g 20.0 ;
-    rkg:proteinPer100g 0.82 ;
-    rkg:saturatedFatPer100g 0.028 ;
-    rkg:sodiumMgPer100g 4.0 ;
-    rkg:sugarPer100g 2.63 .
+    rkg:fatPer100g 100.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 884.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 7.36 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_gulyasleves_9 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 71.0 ;
+    rkg:fatPer100g 18.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 236.0 ;
+    rkg:proteinPer100g 17.2 ;
+    rkg:saturatedFatPer100g 6.24 ;
+    rkg:sodiumMgPer100g 65.0 ;
+    rkg:sugarPer100g 0.0 .
 
 rkg:nutr_katsudon_0 a rkg:Nutrition ;
     rkg:carbsPer100g 0.0 ;
@@ -6089,6 +7858,188 @@ rkg:nutr_pytt-i-panne_4 a rkg:Nutrition ;
     rkg:sodiumMgPer100g 928.0 ;
     rkg:sugarPer100g 21.54 .
 
+rkg:nutr_salmon-ochazuke_0 a rkg:Nutrition ;
+    rkg:carbsPer100g 9.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 18.0 ;
+    rkg:fibrePer100g 6.1 ;
+    rkg:kcalPer100g 290.0 ;
+    rkg:proteinPer100g 23.0 ;
+    rkg:saturatedFatPer100g 2.85 ;
+    rkg:sodiumMgPer100g 490.0 ;
+    rkg:sugarPer100g 0.8 .
+
+rkg:nutr_salmon-ochazuke_1 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 0.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 38758.0 .
+
+rkg:nutr_salmon-ochazuke_10 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 100.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 884.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 14.2 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_salmon-ochazuke_11 a rkg:Nutrition ;
+    rkg:carbsPer100g 65.5 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 13.0 ;
+    rkg:fibrePer100g 33.9 ;
+    rkg:kcalPer100g 274.0 ;
+    rkg:proteinPer100g 5.97 ;
+    rkg:saturatedFatPer100g 3.95 ;
+    rkg:sodiumMgPer100g 277.0 ;
+    rkg:sugarPer100g 2.38 .
+
+rkg:nutr_salmon-ochazuke_12 a rkg:Nutrition ;
+    rkg:carbsPer100g 4.93 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.57 ;
+    rkg:fibrePer100g 0.8 ;
+    rkg:kcalPer100g 53.0 ;
+    rkg:proteinPer100g 8.14 ;
+    rkg:saturatedFatPer100g 0.073 ;
+    rkg:sodiumMgPer100g 5493.0 ;
+    rkg:sugarPer100g 0.4 .
+
+rkg:nutr_salmon-ochazuke_13 a rkg:Nutrition ;
+    rkg:carbsPer100g 60.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 300.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 667.0 ;
+    rkg:sugarPer100g 33.3 .
+
+rkg:nutr_salmon-ochazuke_14 a rkg:Nutrition ;
+    rkg:carbsPer100g 79.2 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.52 ;
+    rkg:kcalPer100g 358.0 ;
+    rkg:proteinPer100g 6.5 ;
+    rkg:saturatedFatPer100g 0.14 ;
+    rkg:sodiumMgPer100g 1.0 .
+
+rkg:nutr_salmon-ochazuke_15 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 2.3 ;
+    rkg:kcalPer100g 0.0 ;
+    rkg:proteinPer100g 0.669 ;
+    rkg:sodiumMgPer100g 9.95 .
+
+rkg:nutr_salmon-ochazuke_16 a rkg:Nutrition ;
+    rkg:carbsPer100g 46.7 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 200.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 433.0 ;
+    rkg:sugarPer100g 33.3 .
+
+rkg:nutr_salmon-ochazuke_17 a rkg:Nutrition ;
+    rkg:carbsPer100g 57.1 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 57.1 ;
+    rkg:kcalPer100g 486.0 ;
+    rkg:proteinPer100g 57.1 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 2430.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_salmon-ochazuke_18 a rkg:Nutrition ;
+    rkg:carbsPer100g 26.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 48.0 ;
+    rkg:fibrePer100g 16.9 ;
+    rkg:kcalPer100g 567.0 ;
+    rkg:proteinPer100g 17.0 ;
+    rkg:saturatedFatPer100g 6.72 ;
+    rkg:sodiumMgPer100g 588.0 ;
+    rkg:sugarPer100g 0.48 .
+
+rkg:nutr_salmon-ochazuke_2 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 100.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 884.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 7.36 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_salmon-ochazuke_3 a rkg:Nutrition ;
+    rkg:carbsPer100g 10.8 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 42.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 8.0 ;
+    rkg:sugarPer100g 10.8 .
+
+rkg:nutr_salmon-ochazuke_4 a rkg:Nutrition ;
+    rkg:carbsPer100g 99.6 ;
+    rkg:fatPer100g 0.32 ;
+    rkg:kcalPer100g 385.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 1.0 .
+
+rkg:nutr_salmon-ochazuke_5 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 1.0 ;
+    rkg:proteinPer100g 0.22 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 1.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_salmon-ochazuke_6 a rkg:Nutrition ;
+    rkg:carbsPer100g 3.53 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 2.4 ;
+    rkg:kcalPer100g 24.0 ;
+    rkg:proteinPer100g 3.53 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 82.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_salmon-ochazuke_7 a rkg:Nutrition ;
+    rkg:carbsPer100g 4.93 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.57 ;
+    rkg:fibrePer100g 0.8 ;
+    rkg:kcalPer100g 53.0 ;
+    rkg:proteinPer100g 8.14 ;
+    rkg:saturatedFatPer100g 0.073 ;
+    rkg:sodiumMgPer100g 5493.0 ;
+    rkg:sugarPer100g 0.4 .
+
+rkg:nutr_salmon-ochazuke_8 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 3.0 ;
+    rkg:proteinPer100g 0.5 ;
+    rkg:sodiumMgPer100g 300.0 .
+
+rkg:nutr_salmon-ochazuke_9 a rkg:Nutrition ;
+    rkg:carbsPer100g 6.76 ;
+    rkg:fatPer100g 0.449 ;
+    rkg:fibrePer100g 3.14 ;
+    rkg:kcalPer100g 39.8 ;
+    rkg:proteinPer100g 2.18 ;
+    rkg:sodiumMgPer100g 0.891 .
+
 rkg:nutr_souvlaki_0 a rkg:Nutrition ;
     rkg:carbsPer100g 0.0 ;
     rkg:cholesterolMgPer100g 71.0 ;
@@ -6507,4 +8458,150 @@ rkg:nutr_teriyaki-chicken_8 a rkg:Nutrition ;
     rkg:saturatedFatPer100g 9.055 ;
     rkg:sodiumMgPer100g 47.0 ;
     rkg:sugarPer100g 0.48 .
+
+rkg:nutr_yakitori-don_0 a rkg:Nutrition ;
+    rkg:carbsPer100g 5.57 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.1 ;
+    rkg:fibrePer100g 0.8 ;
+    rkg:kcalPer100g 60.0 ;
+    rkg:proteinPer100g 10.5 ;
+    rkg:saturatedFatPer100g 0.011 ;
+    rkg:sodiumMgPer100g 5590.0 ;
+    rkg:sugarPer100g 1.7 .
+
+rkg:nutr_yakitori-don_1 a rkg:Nutrition ;
+    rkg:carbsPer100g 60.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 300.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 667.0 ;
+    rkg:sugarPer100g 33.3 .
+
+rkg:nutr_yakitori-don_10 a rkg:Nutrition ;
+    rkg:carbsPer100g 10.8 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 42.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 8.0 ;
+    rkg:sugarPer100g 10.8 .
+
+rkg:nutr_yakitori-don_11 a rkg:Nutrition ;
+    rkg:carbsPer100g 79.2 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.52 ;
+    rkg:kcalPer100g 358.0 ;
+    rkg:proteinPer100g 6.5 ;
+    rkg:saturatedFatPer100g 0.14 ;
+    rkg:sodiumMgPer100g 1.0 .
+
+rkg:nutr_yakitori-don_12 a rkg:Nutrition ;
+    rkg:carbsPer100g 1.02 ;
+    rkg:fatPer100g 28.8 ;
+    rkg:kcalPer100g 334.0 ;
+    rkg:proteinPer100g 16.2 .
+
+rkg:nutr_yakitori-don_13 a rkg:Nutrition ;
+    rkg:carbsPer100g 35.7 ;
+    rkg:cholesterolMgPer100g 179.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 35.7 ;
+    rkg:kcalPer100g 179.0 ;
+    rkg:proteinPer100g 35.7 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_yakitori-don_14 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 0.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 2000.0 .
+
+rkg:nutr_yakitori-don_15 a rkg:Nutrition ;
+    rkg:carbsPer100g 14.2 ;
+    rkg:fatPer100g 0.3 ;
+    rkg:fibrePer100g 1.8 ;
+    rkg:kcalPer100g 61.0 ;
+    rkg:proteinPer100g 1.5 ;
+    rkg:sodiumMgPer100g 20.0 .
+
+rkg:nutr_yakitori-don_2 a rkg:Nutrition ;
+    rkg:carbsPer100g 20.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 117.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 900.0 ;
+    rkg:sugarPer100g 3.33 .
+
+rkg:nutr_yakitori-don_3 a rkg:Nutrition ;
+    rkg:carbsPer100g 100.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 375.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 100.0 .
+
+rkg:nutr_yakitori-don_4 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.18 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.01 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 1.0 ;
+    rkg:proteinPer100g 0.02 ;
+    rkg:saturatedFatPer100g 0.002 ;
+    rkg:sodiumMgPer100g 4.0 ;
+    rkg:sugarPer100g 0.02 .
+
+rkg:nutr_yakitori-don_5 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.88 ;
+    rkg:cholesterolMgPer100g 83.0 ;
+    rkg:fatPer100g 16.7 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 193.0 ;
+    rkg:proteinPer100g 14.0 ;
+    rkg:saturatedFatPer100g 3.95 ;
+    rkg:sodiumMgPer100g 66.0 ;
+    rkg:sugarPer100g 0.88 .
+
+rkg:nutr_yakitori-don_6 a rkg:Nutrition ;
+    rkg:carbsPer100g 72.0 ;
+    rkg:fatPer100g 1.84 ;
+    rkg:fibrePer100g 3.68 ;
+    rkg:kcalPer100g 358.0 ;
+    rkg:proteinPer100g 13.3 ;
+    rkg:sodiumMgPer100g 0.426 .
+
+rkg:nutr_yakitori-don_7 a rkg:Nutrition ;
+    rkg:carbsPer100g 12.8 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:fibrePer100g 0.8 ;
+    rkg:kcalPer100g 56.0 ;
+    rkg:proteinPer100g 0.8 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 240.0 ;
+    rkg:sugarPer100g 6.4 .
+
+rkg:nutr_yakitori-don_8 a rkg:Nutrition ;
+    rkg:carbsPer100g 14.2 ;
+    rkg:fatPer100g 0.3 ;
+    rkg:fibrePer100g 1.8 ;
+    rkg:kcalPer100g 61.0 ;
+    rkg:proteinPer100g 1.5 ;
+    rkg:sodiumMgPer100g 20.0 .
+
+rkg:nutr_yakitori-don_9 a rkg:Nutrition ;
+    rkg:carbsPer100g 0.0 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 100.0 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 884.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:saturatedFatPer100g 7.36 ;
+    rkg:sodiumMgPer100g 0.0 ;
+    rkg:sugarPer100g 0.0 .
 

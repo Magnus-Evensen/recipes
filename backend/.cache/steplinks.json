@@ -1533,5 +1533,672 @@
         }
       ]
     ]
+  },
+  "chili-con-carne": {
+    "hash": "5b6a64ffb8d17b88ceeca69eb2b62b967573f7bcaaac48f19d0113dc91036a00",
+    "links": [
+      [
+        {
+          "line": 0,
+          "phrase": "pork"
+        },
+        {
+          "line": 1,
+          "phrase": "salt"
+        }
+      ],
+      [
+        {
+          "line": 14,
+          "phrase": "chiles"
+        },
+        {
+          "line": 15,
+          "phrase": "chiles"
+        },
+        {
+          "line": 16,
+          "phrase": "chiles"
+        }
+      ],
+      [
+        {
+          "line": 6,
+          "phrase": "cumin seeds"
+        }
+      ],
+      [
+        {
+          "line": 17,
+          "phrase": "stock"
+        },
+        {
+          "line": 14,
+          "phrase": "chiles"
+        },
+        {
+          "line": 15,
+          "phrase": "chiles"
+        },
+        {
+          "line": 16,
+          "phrase": "chiles"
+        }
+      ],
+      [
+        {
+          "line": 17,
+          "phrase": "stock"
+        }
+      ],
+      [
+        {
+          "line": 3,
+          "phrase": "bacon"
+        }
+      ],
+      [
+        {
+          "line": 0,
+          "phrase": "pork"
+        }
+      ],
+      [
+        {
+          "line": 4,
+          "phrase": "onion"
+        }
+      ],
+      [
+        {
+          "line": 5,
+          "phrase": "garlic"
+        },
+        {
+          "line": 6,
+          "phrase": "cumin"
+        },
+        {
+          "line": 7,
+          "phrase": "oregano"
+        }
+      ],
+      [],
+      [
+        {
+          "line": 0,
+          "phrase": "pork"
+        },
+        {
+          "line": 3,
+          "phrase": "bacon"
+        },
+        {
+          "line": 10,
+          "phrase": "tomatoes"
+        },
+        {
+          "line": 8,
+          "phrase": "bay leaf"
+        },
+        {
+          "line": 9,
+          "phrase": "fish sauce"
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "line": 11,
+          "phrase": "beans"
+        }
+      ],
+      [
+        {
+          "line": 8,
+          "phrase": "bay leaf"
+        },
+        {
+          "line": 12,
+          "phrase": "vinegar"
+        },
+        {
+          "line": 13,
+          "phrase": "salt"
+        }
+      ]
+    ]
+  },
+  "gluten-free-brownies": {
+    "hash": "3e6e3f343b885b9928d8bcd592501f35b008039eee9acc650a2a04b792be9cac",
+    "links": [
+      [],
+      [
+        {
+          "line": 0,
+          "phrase": "butter"
+        },
+        {
+          "line": 1,
+          "phrase": "chopped chocolate"
+        },
+        {
+          "line": 2,
+          "phrase": "coffee grounds"
+        }
+      ],
+      [
+        {
+          "line": 3,
+          "phrase": "eggs"
+        },
+        {
+          "line": 4,
+          "phrase": "yolks"
+        },
+        {
+          "line": 7,
+          "phrase": "vanilla"
+        },
+        {
+          "line": 5,
+          "phrase": "both sugars"
+        },
+        {
+          "line": 6,
+          "phrase": "both sugars"
+        },
+        {
+          "line": 8,
+          "phrase": "salt"
+        }
+      ],
+      [
+        {
+          "line": 1,
+          "phrase": "chocolate mixture"
+        }
+      ],
+      [
+        {
+          "line": 9,
+          "phrase": "cocoa"
+        },
+        {
+          "line": 10,
+          "phrase": "flour"
+        }
+      ],
+      [
+        {
+          "line": 11,
+          "phrase": "chocolate chunks"
+        }
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "gochujang-jjigae": {
+    "hash": "0c3cf83760acf9944c103c6f4e351ee44611a78e849854b766a6735b5064ea60",
+    "links": [
+      [
+        {
+          "line": 8,
+          "phrase": "pork"
+        }
+      ],
+      [
+        {
+          "line": 12,
+          "phrase": "potatoes"
+        },
+        {
+          "line": 13,
+          "phrase": "onion"
+        },
+        {
+          "line": 14,
+          "phrase": "mushrooms"
+        },
+        {
+          "line": 15,
+          "phrase": "squash"
+        },
+        {
+          "line": 16,
+          "phrase": "tofu"
+        },
+        {
+          "line": 17,
+          "phrase": "spring onions"
+        }
+      ],
+      [
+        {
+          "line": 9,
+          "phrase": "oil"
+        },
+        {
+          "line": 8,
+          "phrase": "pork"
+        }
+      ],
+      [],
+      [
+        {
+          "line": 17,
+          "phrase": "spring onion whites"
+        }
+      ],
+      [
+        {
+          "line": 10,
+          "phrase": "water"
+        },
+        {
+          "line": 11,
+          "phrase": "dashi powder"
+        }
+      ],
+      [
+        {
+          "line": 12,
+          "phrase": "potatoes"
+        },
+        {
+          "line": 13,
+          "phrase": "onion"
+        },
+        {
+          "line": 14,
+          "phrase": "mushrooms"
+        }
+      ],
+      [
+        {
+          "line": 15,
+          "phrase": "squash"
+        }
+      ],
+      [
+        {
+          "line": 18,
+          "phrase": "salt"
+        }
+      ],
+      [
+        {
+          "line": 16,
+          "phrase": "tofu"
+        }
+      ],
+      [
+        {
+          "line": 17,
+          "phrase": "spring onion greens"
+        }
+      ]
+    ]
+  },
+  "gulyasleves": {
+    "hash": "d5a712c8f4c7b0ac5f467468e12fc86d70c180c46dd0ad41585549366c552ec2",
+    "links": [
+      [
+        {
+          "line": 0,
+          "phrase": "bacon"
+        }
+      ],
+      [
+        {
+          "line": 1,
+          "phrase": "onions"
+        }
+      ],
+      [
+        {
+          "line": 2,
+          "phrase": "pepper"
+        },
+        {
+          "line": 3,
+          "phrase": "tomato"
+        },
+        {
+          "line": 4,
+          "phrase": "garlic"
+        }
+      ],
+      [
+        {
+          "line": 5,
+          "phrase": "paprika"
+        },
+        {
+          "line": 6,
+          "phrase": "caraway"
+        },
+        {
+          "line": 7,
+          "phrase": "chilli"
+        },
+        {
+          "line": 14,
+          "phrase": "water"
+        }
+      ],
+      [
+        {
+          "line": 9,
+          "phrase": "pork"
+        },
+        {
+          "line": 10,
+          "phrase": "salt"
+        }
+      ],
+      [
+        {
+          "line": 14,
+          "phrase": "water"
+        }
+      ],
+      [],
+      [
+        {
+          "line": 11,
+          "phrase": "carrot"
+        },
+        {
+          "line": 12,
+          "phrase": "celeriac"
+        },
+        {
+          "line": 13,
+          "phrase": "potato"
+        }
+      ],
+      [
+        {
+          "line": 14,
+          "phrase": "hot water"
+        },
+        {
+          "line": 13,
+          "phrase": "potato"
+        }
+      ],
+      [
+        {
+          "line": 15,
+          "phrase": "salt"
+        }
+      ]
+    ]
+  },
+  "salmon-ochazuke": {
+    "hash": "0ea01b86172e68393f5454bc671618b3275e546daae7b71ba1dbc6265738a8a3",
+    "links": [
+      [
+        {
+          "line": 1,
+          "phrase": "Salt"
+        },
+        {
+          "line": 0,
+          "phrase": "salmon"
+        },
+        {
+          "line": 14,
+          "phrase": "rice"
+        }
+      ],
+      [
+        {
+          "line": 4,
+          "phrase": "dashi granules"
+        },
+        {
+          "line": 3,
+          "phrase": "hot water"
+        },
+        {
+          "line": 8,
+          "phrase": "tbsp"
+        },
+        {
+          "line": 6,
+          "phrase": "spinach"
+        },
+        {
+          "line": 5,
+          "phrase": "tea"
+        }
+      ],
+      [
+        {
+          "line": 6,
+          "phrase": "spinach"
+        },
+        {
+          "line": 7,
+          "phrase": "soy"
+        },
+        {
+          "line": 8,
+          "phrase": "dashi"
+        }
+      ],
+      [
+        {
+          "line": 2,
+          "phrase": "oil"
+        },
+        {
+          "line": 0,
+          "phrase": "salmon"
+        }
+      ],
+      [
+        {
+          "line": 10,
+          "phrase": "sesame oil"
+        },
+        {
+          "line": 9,
+          "phrase": "mushrooms"
+        },
+        {
+          "line": 11,
+          "phrase": "gralic"
+        },
+        {
+          "line": 12,
+          "phrase": "soy"
+        },
+        {
+          "line": 13,
+          "phrase": "mirin"
+        }
+      ],
+      [
+        {
+          "line": 5,
+          "phrase": "tea"
+        },
+        {
+          "line": 4,
+          "phrase": "dashi"
+        }
+      ],
+      [
+        {
+          "line": 14,
+          "phrase": "rice"
+        },
+        {
+          "line": 0,
+          "phrase": "salmon"
+        },
+        {
+          "line": 15,
+          "phrase": "green onion"
+        },
+        {
+          "line": 16,
+          "phrase": "pickled ginger"
+        },
+        {
+          "line": 18,
+          "phrase": "sesame seeds"
+        },
+        {
+          "line": 17,
+          "phrase": "nori strips"
+        }
+      ],
+      [
+        {
+          "line": 5,
+          "phrase": "tea-dashi"
+        },
+        {
+          "line": 14,
+          "phrase": "rice"
+        },
+        {
+          "line": 9,
+          "phrase": "mushroom"
+        },
+        {
+          "line": 6,
+          "phrase": "spinach"
+        }
+      ]
+    ]
+  },
+  "yakitori-don": {
+    "hash": "bbba14a4109d6fbc0bf250427551f027ec6a0d777555ef93db87f8190aea2d70",
+    "links": [
+      [
+        {
+          "line": 6,
+          "phrase": "Salt"
+        },
+        {
+          "line": 5,
+          "phrase": "chicken"
+        },
+        {
+          "line": 11,
+          "phrase": "rice"
+        }
+      ],
+      [
+        {
+          "line": 0,
+          "phrase": "soy"
+        },
+        {
+          "line": 1,
+          "phrase": "mirin"
+        },
+        {
+          "line": 2,
+          "phrase": "ryorishu"
+        },
+        {
+          "line": 3,
+          "phrase": "sugar"
+        },
+        {
+          "line": 4,
+          "phrase": "ginger"
+        }
+      ],
+      [
+        {
+          "line": 9,
+          "phrase": "oil"
+        },
+        {
+          "line": 8,
+          "phrase": "leek rounds"
+        }
+      ],
+      [
+        {
+          "line": 10,
+          "phrase": "water"
+        },
+        {
+          "line": 8,
+          "phrase": "leek"
+        }
+      ],
+      [
+        {
+          "line": 5,
+          "phrase": "chicken"
+        },
+        {
+          "line": 7,
+          "phrase": "starch"
+        }
+      ],
+      [
+        {
+          "line": 9,
+          "phrase": "oil"
+        },
+        {
+          "line": 5,
+          "phrase": "chicken"
+        }
+      ],
+      [
+        {
+          "line": 8,
+          "phrase": "leek"
+        }
+      ],
+      [
+        {
+          "line": 11,
+          "phrase": "rice"
+        },
+        {
+          "line": 5,
+          "phrase": "chicken"
+        },
+        {
+          "line": 8,
+          "phrase": "leek"
+        }
+      ],
+      [
+        {
+          "line": 12,
+          "phrase": "egg yolk"
+        },
+        {
+          "line": 14,
+          "phrase": "shichimi"
+        },
+        {
+          "line": 15,
+          "phrase": "sliced leek"
+        },
+        {
+          "line": 13,
+          "phrase": "nori"
+        }
+      ]
+    ]
   }
 }

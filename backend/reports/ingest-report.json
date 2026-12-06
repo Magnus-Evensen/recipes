@@ -1,11 +1,11 @@
 {
-  "generated": "2026-07-12T23:06:29",
+  "generated": "2026-12-06T18:22:13",
   "summary": {
-    "recipes": 20,
-    "uniqueRawLines": 219,
-    "uniqueIngredients": 134,
-    "linked": 120,
-    "nutritionFound": 134
+    "recipes": 25,
+    "uniqueRawLines": 305,
+    "uniqueIngredients": 174,
+    "linked": 140,
+    "nutritionFound": 174
   },
   "ingredients": [
     {
@@ -825,6 +825,390 @@
       }
     },
     {
+      "canonical": "bacon",
+      "qid": "Q11106",
+      "linkSource": "cache",
+      "foodCategory": "pork",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 600.0
+      }
+    },
+    {
+      "canonical": "cumin seeds",
+      "qid": "Q55740316",
+      "linkSource": "network",
+      "foodCategory": "essential oil",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 191.0
+      }
+    },
+    {
+      "canonical": "mexican oregano",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 265.0
+      }
+    },
+    {
+      "canonical": "fish sauce",
+      "qid": "Q545985",
+      "linkSource": "network",
+      "foodCategory": "sauce",
+      "originCountry": "China",
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 35.0
+      }
+    },
+    {
+      "canonical": "crushed tomatoes",
+      "qid": "Q96145842",
+      "linkSource": "network",
+      "foodCategory": "preserved food",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 24.0
+      }
+    },
+    {
+      "canonical": "black beans",
+      "qid": "Q15062992",
+      "linkSource": "network",
+      "foodCategory": "common bean",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 85.0
+      }
+    },
+    {
+      "canonical": "cider vinegar",
+      "qid": "Q618322",
+      "linkSource": "network",
+      "foodCategory": "food",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 21.0
+      }
+    },
+    {
+      "canonical": "dried ancho chile",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 281.0
+      }
+    },
+    {
+      "canonical": "dried guajillo chile",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 324.0
+      }
+    },
+    {
+      "canonical": "dried pasilla chile",
+      "qid": "Q838835",
+      "linkSource": "network",
+      "foodCategory": "dried fruit",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 345.0
+      }
+    },
+    {
+      "canonical": "chicken stock",
+      "qid": "Q96362076",
+      "linkSource": "cache",
+      "foodCategory": "broth",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 13.0
+      }
+    },
+    {
+      "canonical": "milk-free butter",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 167.0
+      }
+    },
+    {
+      "canonical": "70% dark chocolate",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 598.0
+      }
+    },
+    {
+      "canonical": "espresso grounds",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 9.0
+      }
+    },
+    {
+      "canonical": "egg",
+      "qid": "Q93189",
+      "linkSource": "cache",
+      "foodCategory": "animal-based food",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 55.0
+      }
+    },
+    {
+      "canonical": "egg yolk",
+      "qid": "Q181409",
+      "linkSource": "network",
+      "foodCategory": "food ingredient",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 334.0
+      }
+    },
+    {
+      "canonical": "white sugar",
+      "qid": "Q4409456",
+      "linkSource": "network",
+      "foodCategory": "mixture",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 401.0
+      }
+    },
+    {
+      "canonical": "light brown sugar",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 375.0
+      }
+    },
+    {
+      "canonical": "vanilla extract",
+      "qid": "Q10749869",
+      "linkSource": "network",
+      "foodCategory": "food ingredient",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 288.0
+      }
+    },
+    {
+      "canonical": "fine salt",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 358.0
+      }
+    },
+    {
+      "canonical": "cocoa powder",
+      "qid": "Q1062396",
+      "linkSource": "network",
+      "foodCategory": "food ingredient",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 398.0
+      }
+    },
+    {
+      "canonical": "gluten-free flour blend",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 179.0
+      }
+    },
+    {
+      "canonical": "gochujang",
+      "qid": "Q699637",
+      "linkSource": "network",
+      "foodCategory": "condiment",
+      "originCountry": "Korea",
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 267.0
+      }
+    },
+    {
+      "canonical": "white miso",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 198.0
+      }
+    },
+    {
+      "canonical": "gochugaru",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 138.0
+      }
+    },
+    {
+      "canonical": "soy sauce",
+      "qid": "Q229385",
+      "linkSource": "cache",
+      "foodCategory": "sauce",
+      "originCountry": "China",
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 53.0
+      }
+    },
+    {
+      "canonical": "pork neck",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 125.0
+      }
+    },
+    {
+      "canonical": "dashi powder",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 250.0
+      }
+    },
+    {
+      "canonical": "mushroom",
+      "qid": "Q654236",
+      "linkSource": "network",
+      "foodCategory": "mushroom",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 39.8
+      }
+    },
+    {
+      "canonical": "squash",
+      "qid": "Q5339237",
+      "linkSource": "network",
+      "foodCategory": "fruit vegetable",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 26.0
+      }
+    },
+    {
+      "canonical": "silken tofu",
+      "qid": "Q177378",
+      "linkSource": "network",
+      "foodCategory": "human food",
+      "originCountry": "China",
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 62.0
+      }
+    },
+    {
+      "canonical": "spring onion",
+      "qid": "Q774278",
+      "linkSource": "cache",
+      "foodCategory": "parivyaya",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 32.0
+      }
+    },
+    {
       "canonical": "cornstarch",
       "qid": "Q3393961",
       "linkSource": "cache",
@@ -885,18 +1269,6 @@
       }
     },
     {
-      "canonical": "spring onion",
-      "qid": "Q774278",
-      "linkSource": "cache",
-      "foodCategory": "parivyaya",
-      "originCountry": null,
-      "usda": {
-        "found": true,
-        "source": "search",
-        "kcalPer100g": 32.0
-      }
-    },
-    {
       "canonical": "peanut",
       "qid": "Q3621199",
       "linkSource": "cache",
@@ -909,7 +1281,31 @@
       }
     },
     {
-      "canonical": "beef chuck",
+      "canonical": "smoked streaky bacon",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 254.0
+      }
+    },
+    {
+      "canonical": "sweet pointed pepper",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 20.0
+      }
+    },
+    {
+      "canonical": "sweet hungarian paprika",
       "qid": null,
       "linkSource": "cache",
       "foodCategory": null,
@@ -917,43 +1313,7 @@
       "usda": {
         "found": true,
         "source": "search",
-        "kcalPer100g": 232.0
-      }
-    },
-    {
-      "canonical": "lard",
-      "qid": "Q72827",
-      "linkSource": "cache",
-      "foodCategory": "dripping",
-      "originCountry": null,
-      "usda": {
-        "found": true,
-        "source": "search",
-        "kcalPer100g": 902.0
-      }
-    },
-    {
-      "canonical": "sweet Hungarian paprika",
-      "qid": null,
-      "linkSource": "cache",
-      "foodCategory": null,
-      "originCountry": null,
-      "usda": {
-        "found": true,
-        "source": "override",
-        "kcalPer100g": 282.0
-      }
-    },
-    {
-      "canonical": "hot Hungarian paprika",
-      "qid": null,
-      "linkSource": "cache",
-      "foodCategory": null,
-      "originCountry": null,
-      "usda": {
-        "found": true,
-        "source": "override",
-        "kcalPer100g": 282.0
+        "kcalPer100g": 0.0
       }
     },
     {
@@ -969,27 +1329,15 @@
       }
     },
     {
-      "canonical": "tomato paste",
-      "qid": "Q1499073",
-      "linkSource": "cache",
-      "foodCategory": "food ingredient",
+      "canonical": "hot green chilli",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
       "originCountry": null,
       "usda": {
         "found": true,
         "source": "search",
-        "kcalPer100g": 91.0
-      }
-    },
-    {
-      "canonical": "beef stock",
-      "qid": "Q96362190",
-      "linkSource": "cache",
-      "foodCategory": "stock",
-      "originCountry": null,
-      "usda": {
-        "found": true,
-        "source": "search",
-        "kcalPer100g": 13.0
+        "kcalPer100g": 40.0
       }
     },
     {
@@ -1017,18 +1365,6 @@
       }
     },
     {
-      "canonical": "egg",
-      "qid": "Q93189",
-      "linkSource": "cache",
-      "foodCategory": "animal-based food",
-      "originCountry": null,
-      "usda": {
-        "found": true,
-        "source": "search",
-        "kcalPer100g": 55.0
-      }
-    },
-    {
       "canonical": "panko breadcrumb",
       "qid": "Q1820454",
       "linkSource": "pin",
@@ -1050,18 +1386,6 @@
         "found": true,
         "source": "override",
         "kcalPer100g": 3.0
-      }
-    },
-    {
-      "canonical": "soy sauce",
-      "qid": "Q229385",
-      "linkSource": "cache",
-      "foodCategory": "sauce",
-      "originCountry": "China",
-      "usda": {
-        "found": true,
-        "source": "search",
-        "kcalPer100g": 53.0
       }
     },
     {
@@ -1221,18 +1545,6 @@
       }
     },
     {
-      "canonical": "bacon",
-      "qid": "Q11106",
-      "linkSource": "cache",
-      "foodCategory": "pork",
-      "originCountry": null,
-      "usda": {
-        "found": true,
-        "source": "search",
-        "kcalPer100g": 600.0
-      }
-    },
-    {
       "canonical": "celery",
       "qid": "Q23012379",
       "linkSource": "cache",
@@ -1278,6 +1590,18 @@
         "found": true,
         "source": "search",
         "kcalPer100g": 40.8
+      }
+    },
+    {
+      "canonical": "beef stock",
+      "qid": "Q96362190",
+      "linkSource": "cache",
+      "foodCategory": "stock",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 13.0
       }
     },
     {
@@ -1377,18 +1701,6 @@
       }
     },
     {
-      "canonical": "chicken stock",
-      "qid": "Q96362076",
-      "linkSource": "cache",
-      "foodCategory": "broth",
-      "originCountry": null,
-      "usda": {
-        "found": true,
-        "source": "search",
-        "kcalPer100g": 13.0
-      }
-    },
-    {
       "canonical": "rosemary",
       "qid": null,
       "linkSource": "cache",
@@ -1458,6 +1770,126 @@
         "found": true,
         "source": "search",
         "kcalPer100g": 109.0
+      }
+    },
+    {
+      "canonical": "salmon fillet",
+      "qid": "Q67994034",
+      "linkSource": "network",
+      "foodCategory": "salmon",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 290.0
+      }
+    },
+    {
+      "canonical": "instant dashi granules",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 385.0
+      }
+    },
+    {
+      "canonical": "green tea bag",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 1.0
+      }
+    },
+    {
+      "canonical": "spinach",
+      "qid": "Q81464",
+      "linkSource": "network",
+      "foodCategory": "taxon",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 24.0
+      }
+    },
+    {
+      "canonical": "sesame oil",
+      "qid": "Q212317",
+      "linkSource": "network",
+      "foodCategory": "vegetable oil",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 884.0
+      }
+    },
+    {
+      "canonical": "japanese short-grain rice",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 358.0
+      }
+    },
+    {
+      "canonical": "green onion",
+      "qid": "Q27938",
+      "linkSource": "network",
+      "foodCategory": "taxon",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 0.0
+      }
+    },
+    {
+      "canonical": "pickled ginger",
+      "qid": "Q1494260",
+      "linkSource": "network",
+      "foodCategory": "palate cleanser",
+      "originCountry": "Japan",
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 200.0
+      }
+    },
+    {
+      "canonical": "nori",
+      "qid": "Q201565",
+      "linkSource": "network",
+      "foodCategory": "organisms known by a particular common name",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 486.0
+      }
+    },
+    {
+      "canonical": "toasted sesame seeds",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 567.0
       }
     },
     {
@@ -1614,6 +2046,54 @@
         "found": true,
         "source": "search",
         "kcalPer100g": 631.0
+      }
+    },
+    {
+      "canonical": "ryorishu",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 117.0
+      }
+    },
+    {
+      "canonical": "corn",
+      "qid": "Q11575",
+      "linkSource": "network",
+      "foodCategory": "food crop",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 56.0
+      }
+    },
+    {
+      "canonical": "nori sheet",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 179.0
+      }
+    },
+    {
+      "canonical": "shichimi togarashi",
+      "qid": "Q1148919",
+      "linkSource": "network",
+      "foodCategory": "heptad",
+      "originCountry": "Japan",
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 0.0
       }
     }
   ],
@@ -2530,6 +3010,477 @@
       "grams": null
     },
     {
+      "raw": "1.1kg Pork shoulder (svinenakke), cut into 2cm cubes, fat left on",
+      "canonical": "pork shoulder",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 1.1,
+        "unit": "kg"
+      },
+      "grams": 1100.0
+    },
+    {
+      "raw": "8g Salt",
+      "canonical": "salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 8,
+        "unit": "g"
+      },
+      "grams": 8.0
+    },
+    {
+      "raw": "2 tablespoons Neutral oil or lard",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 2,
+        "unit": "tablespoons"
+      },
+      "grams": 30.0
+    },
+    {
+      "raw": "100g Bacon, diced (optional)",
+      "canonical": "bacon",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 100,
+        "unit": "g"
+      },
+      "grams": 100.0
+    },
+    {
+      "raw": "1 Large onion, finely chopped",
+      "canonical": "onion",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "Large"
+      },
+      "grams": 150.0
+    },
+    {
+      "raw": "5 Garlic cloves, minced",
+      "canonical": "garlic clove",
+      "category": "produce",
+      "quantity": {
+        "amount": 5,
+        "unit": "count"
+      },
+      "grams": 25.0
+    },
+    {
+      "raw": "1 tablespoon Cumin seeds",
+      "canonical": "cumin seeds",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "tablespoon"
+      },
+      "grams": null
+    },
+    {
+      "raw": "1 teaspoon Mexican oregano",
+      "canonical": "mexican oregano",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "teaspoon"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1 Bay leaf",
+      "canonical": "bay leaf",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "leaf"
+      },
+      "grams": 0.2
+    },
+    {
+      "raw": "1 tablespoon Fish sauce",
+      "canonical": "fish sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tablespoon"
+      },
+      "grams": null
+    },
+    {
+      "raw": "1 can (400g) Crushed tomatoes",
+      "canonical": "crushed tomatoes",
+      "category": "canned-jarred",
+      "quantity": {
+        "amount": 400,
+        "unit": "g"
+      },
+      "grams": 400.0
+    },
+    {
+      "raw": "1 can (400g) Black or pinto beans, drained",
+      "canonical": "black beans",
+      "category": "canned-jarred",
+      "quantity": {
+        "amount": 400,
+        "unit": "g"
+      },
+      "grams": 400.0
+    },
+    {
+      "raw": "1 teaspoon Cider vinegar (optional)",
+      "canonical": "cider vinegar",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "teaspoon"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "Salt to finish",
+      "canonical": "salt",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "4 Dried ancho chiles",
+      "canonical": "dried ancho chile",
+      "category": "produce",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 40.0
+    },
+    {
+      "raw": "4 Dried guajillo chiles",
+      "canonical": "dried guajillo chile",
+      "category": "produce",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 40.0
+    },
+    {
+      "raw": "2 Dried pasilla chiles",
+      "canonical": "dried pasilla chile",
+      "category": "produce",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 40.0
+    },
+    {
+      "raw": "500 ml Low-salt chicken stock (never beef)",
+      "canonical": "chicken stock",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 500,
+        "unit": "ml"
+      },
+      "grams": 500.0
+    },
+    {
+      "raw": "273g Milk-free butter (I used Berit Smøremyk)",
+      "canonical": "milk-free butter",
+      "category": "dairy-eggs",
+      "quantity": {
+        "amount": 273,
+        "unit": "g"
+      },
+      "grams": 273.0
+    },
+    {
+      "raw": "250g 70% dark chocolate (milk-free), roughly chopped",
+      "canonical": "70% dark chocolate",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 250,
+        "unit": "g"
+      },
+      "grams": 250.0
+    },
+    {
+      "raw": "6g Espresso grounds (about 1 Nespresso pod)",
+      "canonical": "espresso grounds",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 6,
+        "unit": "g"
+      },
+      "grams": 6.0
+    },
+    {
+      "raw": "4 Eggs",
+      "canonical": "egg",
+      "category": "dairy-eggs",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 200.0
+    },
+    {
+      "raw": "4 Egg yolks",
+      "canonical": "egg yolk",
+      "category": "dairy-eggs",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 90.0
+    },
+    {
+      "raw": "380g White sugar",
+      "canonical": "white sugar",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 380,
+        "unit": "g"
+      },
+      "grams": 380.0
+    },
+    {
+      "raw": "100g Light brown sugar",
+      "canonical": "light brown sugar",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 100,
+        "unit": "g"
+      },
+      "grams": 100.0
+    },
+    {
+      "raw": "2 teaspoons Vanilla extract",
+      "canonical": "vanilla extract",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 2,
+        "unit": "teaspoons"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "4g Fine salt",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 4,
+        "unit": "g"
+      },
+      "grams": 4.0
+    },
+    {
+      "raw": "60g Cocoa powder",
+      "canonical": "cocoa powder",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 60,
+        "unit": "g"
+      },
+      "grams": 60.0
+    },
+    {
+      "raw": "110g Gluten-free flour blend (I used Møllerens Fin Melblanding glutenfri)",
+      "canonical": "gluten-free flour blend",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 110,
+        "unit": "g"
+      },
+      "grams": 110.0
+    },
+    {
+      "raw": "150g 70% dark chocolate (milk-free), cut into 1cm chunks",
+      "canonical": "70% dark chocolate",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 150,
+        "unit": "g"
+      },
+      "grams": 150.0
+    },
+    {
+      "raw": "3 tbsp Gochujang",
+      "canonical": "gochujang",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      "grams": 45.0
+    },
+    {
+      "raw": "1 tbsp White miso",
+      "canonical": "white miso",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "2 tbsp Gochugaru (or 1 tbsp sweet paprika and 1 tsp chilli flakes)",
+      "canonical": "gochugaru",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      "grams": 30.0
+    },
+    {
+      "raw": "1 tbsp Soy sauce",
+      "canonical": "soy sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1 tbsp Fish sauce",
+      "canonical": "fish sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1 tsp Sugar",
+      "canonical": "sugar",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "Black pepper",
+      "canonical": "black pepper",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "500g Pork neck or belly, cut into bite-sized pieces",
+      "canonical": "pork neck",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 500,
+        "unit": "g"
+      },
+      "grams": 500.0
+    },
+    {
+      "raw": "1 tbsp Neutral oil (skip if using belly)",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1.4 L Water or rice water",
+      "canonical": "water",
+      "category": "other",
+      "quantity": {
+        "amount": 1.4,
+        "unit": "L"
+      },
+      "grams": 1400.0
+    },
+    {
+      "raw": "10g Dashi powder",
+      "canonical": "dashi powder",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 10,
+        "unit": "g"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "600g Potatoes, cut into 1.5 cm pieces",
+      "canonical": "potato",
+      "category": "produce",
+      "quantity": {
+        "amount": 600,
+        "unit": "g"
+      },
+      "grams": 600.0
+    },
+    {
+      "raw": "1 Large onion, cut into chunks",
+      "canonical": "onion",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "Large"
+      },
+      "grams": 150.0
+    },
+    {
+      "raw": "150g Mushrooms, cut into bite-sized pieces",
+      "canonical": "mushroom",
+      "category": "produce",
+      "quantity": {
+        "amount": 150,
+        "unit": "g"
+      },
+      "grams": 150.0
+    },
+    {
+      "raw": "300g Squash, cut into half-moons",
+      "canonical": "squash",
+      "category": "produce",
+      "quantity": {
+        "amount": 300,
+        "unit": "g"
+      },
+      "grams": 300.0
+    },
+    {
+      "raw": "300g Silken tofu, cubed",
+      "canonical": "silken tofu",
+      "category": "produce",
+      "quantity": {
+        "amount": 300,
+        "unit": "g"
+      },
+      "grams": 300.0
+    },
+    {
+      "raw": "4 Spring onions, whites and greens separated",
+      "canonical": "spring onion",
+      "category": "produce",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 160.0
+    },
+    {
+      "raw": "Salt to taste",
+      "canonical": "salt",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    },
+    {
       "raw": "500g chicken thighs, boneless, skinless, cut into 2cm cubes",
       "canonical": "chicken thigh",
       "category": "meat-poultry",
@@ -2660,121 +3611,161 @@
       "grams": 45.0
     },
     {
-      "raw": "1.2kg beef chuck, cut into 4cm cubes",
-      "canonical": "beef chuck",
+      "raw": "70g Smoked streaky bacon, diced",
+      "canonical": "smoked streaky bacon",
       "category": "meat-poultry",
       "quantity": {
-        "amount": 1.2,
-        "unit": "kg"
+        "amount": 70,
+        "unit": "g"
       },
-      "grams": 1200.0
+      "grams": 70.0
     },
     {
-      "raw": "3 tablespoons lard or neutral oil",
-      "canonical": "lard",
-      "category": "oils-condiments",
-      "quantity": {
-        "amount": 3,
-        "unit": "tablespoons"
-      },
-      "grams": 45.0
-    },
-    {
-      "raw": "4 large onions, finely diced",
+      "raw": "2 Medium onions, finely diced",
       "canonical": "onion",
       "category": "produce",
       "quantity": {
-        "amount": 4,
-        "unit": "count"
+        "amount": 2,
+        "unit": "Medium"
       },
-      "grams": 880.0
+      "grams": 300.0
     },
     {
-      "raw": "4 tablespoons sweet Hungarian paprika",
-      "canonical": "sweet Hungarian paprika",
-      "category": "spices-seasonings",
-      "quantity": {
-        "amount": 4,
-        "unit": "tablespoons"
-      },
-      "grams": 60.0
-    },
-    {
-      "raw": "1 teaspoon hot Hungarian paprika (optional)",
-      "canonical": "hot Hungarian paprika",
-      "category": "spices-seasonings",
+      "raw": "1 Sweet pointed pepper, diced",
+      "canonical": "sweet pointed pepper",
+      "category": "produce",
       "quantity": {
         "amount": 1,
-        "unit": "teaspoon"
+        "unit": "count"
       },
-      "grams": 5.0
+      "grams": 120.0
     },
     {
-      "raw": "1 teaspoon caraway seeds, lightly crushed",
+      "raw": "1 Tomato, diced",
+      "canonical": "tomato",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 120.0
+    },
+    {
+      "raw": "3 Garlic cloves, crushed",
+      "canonical": "garlic clove",
+      "category": "produce",
+      "quantity": {
+        "amount": 3,
+        "unit": "count"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "13g Sweet Hungarian paprika",
+      "canonical": "sweet hungarian paprika",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 13,
+        "unit": "g"
+      },
+      "grams": 13.0
+    },
+    {
+      "raw": "3g Caraway seeds, ground",
       "canonical": "caraway seed",
       "category": "spices-seasonings",
       "quantity": {
-        "amount": 1,
-        "unit": "teaspoon"
+        "amount": 3,
+        "unit": "g"
       },
-      "grams": 5.0
+      "grams": 3.0
     },
     {
-      "raw": "2 tablespoons tomato paste",
-      "canonical": "tomato paste",
-      "category": "canned-jarred",
+      "raw": "1 Hot green chilli, sliced",
+      "canonical": "hot green chilli",
+      "category": "produce",
       "quantity": {
-        "amount": 2,
-        "unit": "tablespoons"
+        "amount": 1,
+        "unit": "count"
       },
       "grams": 30.0
     },
     {
-      "raw": "2 red bell peppers, diced",
-      "canonical": "red bell pepper",
+      "raw": "Neutral oil (only if the bacon runs dry)",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "950g Pork shoulder, trimmed and cut into 3cm cubes",
+      "canonical": "pork shoulder",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 950,
+        "unit": "g"
+      },
+      "grams": 950.0
+    },
+    {
+      "raw": "6g Fine salt",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 6,
+        "unit": "g"
+      },
+      "grams": 6.0
+    },
+    {
+      "raw": "2 Carrots, in 1cm dice",
+      "canonical": "carrot",
       "category": "produce",
       "quantity": {
         "amount": 2,
         "unit": "count"
       },
-      "grams": 380.0
+      "grams": 122.0
     },
     {
-      "raw": "2 ripe tomatoes, diced",
-      "canonical": "tomato",
+      "raw": "70g Celeriac, in 1cm dice (skip it and you lose the sweet, faintly bitter note parsley root would have given)",
+      "canonical": "celeriac",
       "category": "produce",
       "quantity": {
-        "amount": 2,
-        "unit": "count"
+        "amount": 70,
+        "unit": "g"
       },
-      "grams": 330.0
+      "grams": 70.0
     },
     {
-      "raw": "1.5 litres beef stock or water",
-      "canonical": "beef stock",
-      "category": "canned-jarred",
-      "quantity": {
-        "amount": 1.5,
-        "unit": "litres"
-      },
-      "grams": 1500.0
-    },
-    {
-      "raw": "4 medium potatoes, peeled and cut into 3cm chunks",
+      "raw": "400g Potato, Folva or Sava, in 2cm dice",
       "canonical": "potato",
       "category": "produce",
       "quantity": {
-        "amount": 4,
-        "unit": "count"
+        "amount": 400,
+        "unit": "g"
       },
-      "grams": 800.0
+      "grams": 400.0
     },
     {
-      "raw": "Sour cream and parsley, to serve",
-      "canonical": "sour cream",
-      "category": "dairy-eggs",
-      "quantity": null,
-      "grams": null
+      "raw": "Roughly 1.3 l Water",
+      "canonical": "water",
+      "category": "other",
+      "quantity": {
+        "amount": 1.3,
+        "unit": "l"
+      },
+      "grams": 1300.0
+    },
+    {
+      "raw": "2g Fine salt, to finish",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 2,
+        "unit": "g"
+      },
+      "grams": 2.0
     },
     {
       "raw": "2 pork loin steaks, about 150g each",
@@ -3199,16 +4190,6 @@
       "grams": null
     },
     {
-      "raw": "1 Bay leaf",
-      "canonical": "bay leaf",
-      "category": "spices-seasonings",
-      "quantity": {
-        "amount": 1,
-        "unit": "leaf"
-      },
-      "grams": 0.2
-    },
-    {
       "raw": "Parmesan rind (Only if you have)",
       "canonical": "parmesan rind",
       "category": "dairy-eggs",
@@ -3457,6 +4438,193 @@
       "grams": null
     },
     {
+      "raw": "200g salmon fillet, skin on",
+      "canonical": "salmon fillet",
+      "category": "fish-seafood",
+      "quantity": {
+        "amount": 200,
+        "unit": "g"
+      },
+      "grams": 200.0
+    },
+    {
+      "raw": "4g salt",
+      "canonical": "salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 4,
+        "unit": "g"
+      },
+      "grams": 4.0
+    },
+    {
+      "raw": "1 tsp neutral oil",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "500ml water",
+      "canonical": "water",
+      "category": "other",
+      "quantity": {
+        "amount": 500,
+        "unit": "ml"
+      },
+      "grams": 500.0
+    },
+    {
+      "raw": "1 tsp instant dashi granules",
+      "canonical": "instant dashi granules",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1 green tea bag, or loose leafs (best)",
+      "canonical": "green tea bag",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": null
+    },
+    {
+      "raw": "150g spinach",
+      "canonical": "spinach",
+      "category": "produce",
+      "quantity": {
+        "amount": 150,
+        "unit": "g"
+      },
+      "grams": 150.0
+    },
+    {
+      "raw": "1 tbsp soy sauce",
+      "canonical": "soy sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1 tbsp of the dashi",
+      "canonical": "dashi",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "200g mushroom, sliced",
+      "canonical": "mushroom",
+      "category": "produce",
+      "quantity": {
+        "amount": 200,
+        "unit": "g"
+      },
+      "grams": 200.0
+    },
+    {
+      "raw": "1 tbsb sesame oil",
+      "canonical": "sesame oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsb"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1 small garlic clove, minced",
+      "canonical": "garlic clove",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1 tsp soy sauce",
+      "canonical": "soy sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1 tsp mirin (or a pinch of sugar)",
+      "canonical": "mirin",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1,5 cup Japanese short-grain rice",
+      "canonical": "japanese short-grain rice",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1.5,
+        "unit": "cup"
+      },
+      "grams": 360.0
+    },
+    {
+      "raw": "1 green onion, thinly sliced",
+      "canonical": "green onion",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "2 tbsp pickled ginger, chopped",
+      "canonical": "pickled ginger",
+      "category": "canned-jarred",
+      "quantity": {
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      "grams": 30.0
+    },
+    {
+      "raw": "1 Nori strips",
+      "canonical": "nori",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": null
+    },
+    {
+      "raw": "Toasted sesame seeds",
+      "canonical": "toasted sesame seeds",
+      "category": "dry-goods",
+      "quantity": null,
+      "grams": null
+    },
+    {
       "raw": "800g pork shoulder, cut into 3cm cubes",
       "canonical": "pork shoulder",
       "category": "meat-poultry",
@@ -3693,6 +4861,157 @@
       "category": "dry-goods",
       "quantity": null,
       "grams": null
+    },
+    {
+      "raw": "45ml Light soy sauce (preferably Japanese)",
+      "canonical": "light soy sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 45,
+        "unit": "ml"
+      },
+      "grams": 45.0
+    },
+    {
+      "raw": "45ml Mirin",
+      "canonical": "mirin",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 45,
+        "unit": "ml"
+      },
+      "grams": 45.0
+    },
+    {
+      "raw": "45ml Ryorishu (sake: a pinch more salt; mirin: less sugar, more salt to taste)",
+      "canonical": "ryorishu",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 45,
+        "unit": "ml"
+      },
+      "grams": 45.0
+    },
+    {
+      "raw": "12g Sugar",
+      "canonical": "sugar",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 12,
+        "unit": "g"
+      },
+      "grams": 12.0
+    },
+    {
+      "raw": "10g Ginger, finely grated",
+      "canonical": "ginger",
+      "category": "produce",
+      "quantity": {
+        "amount": 10,
+        "unit": "g"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "400g Boneless, skinless chicken thigh, cut into 3cm pieces",
+      "canonical": "chicken thigh",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 400,
+        "unit": "g"
+      },
+      "grams": 400.0
+    },
+    {
+      "raw": "1 pinch Fine salt",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "5g Corn or potato starch",
+      "canonical": "corn",
+      "category": "produce",
+      "quantity": {
+        "amount": 5,
+        "unit": "g"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "250g Leek (2 thin ones), white and pale green part, cut into 2.5cm rounds",
+      "canonical": "leek",
+      "category": "produce",
+      "quantity": {
+        "amount": 250,
+        "unit": "g"
+      },
+      "grams": 250.0
+    },
+    {
+      "raw": "1 tablespoon Neutral oil",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tablespoon"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "50ml Water",
+      "canonical": "water",
+      "category": "other",
+      "quantity": {
+        "amount": 50,
+        "unit": "ml"
+      },
+      "grams": 50.0
+    },
+    {
+      "raw": "270g Japanese short-grain rice, uncooked (basmati works too)",
+      "canonical": "japanese short-grain rice",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 270,
+        "unit": "g"
+      },
+      "grams": 270.0
+    },
+    {
+      "raw": "3 Egg yolks",
+      "canonical": "egg yolk",
+      "category": "dairy-eggs",
+      "quantity": {
+        "amount": 3,
+        "unit": "count"
+      },
+      "grams": 50.0
+    },
+    {
+      "raw": "1 Nori sheet, cut into thin strips",
+      "canonical": "nori sheet",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 3.0
+    },
+    {
+      "raw": "Shichimi togarashi",
+      "canonical": "shichimi togarashi",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "A bit of the inner leek, very finely sliced and rinsed (optional)",
+      "canonical": "leek",
+      "category": "produce",
+      "quantity": null,
+      "grams": 10.0
     }
   ]
 }

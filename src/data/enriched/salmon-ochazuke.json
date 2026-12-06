@@ -1,0 +1,375 @@
+{
+  "slug": "salmon-ochazuke",
+  "version": 2,
+  "servings": 2,
+  "nutritionPerServing": {
+    "kcal": 1245,
+    "proteinG": 40.6,
+    "fatG": 29.8,
+    "carbsG": 201.1,
+    "fibreG": 12.1,
+    "sodiumMg": 2010
+  },
+  "ingredients": [
+    {
+      "raw": "200g salmon fillet, skin on",
+      "section": "Salmon",
+      "canonical": "salmon fillet",
+      "category": "fish-seafood",
+      "quantity": {
+        "amount": 200,
+        "unit": "g"
+      },
+      "grams": 200.0
+    },
+    {
+      "raw": "4g salt",
+      "section": "Salmon",
+      "canonical": "salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 4,
+        "unit": "g"
+      },
+      "grams": 4.0
+    },
+    {
+      "raw": "1 tsp neutral oil",
+      "section": "Salmon",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "500ml water",
+      "section": "Broth",
+      "canonical": "water",
+      "category": "other",
+      "quantity": {
+        "amount": 500,
+        "unit": "ml"
+      },
+      "grams": 500.0
+    },
+    {
+      "raw": "1 tsp instant dashi granules",
+      "section": "Broth",
+      "canonical": "instant dashi granules",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1 green tea bag, or loose leafs (best)",
+      "section": "Broth",
+      "canonical": "green tea bag",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": null
+    },
+    {
+      "raw": "150g spinach",
+      "section": "Spinach ohitashi",
+      "canonical": "spinach",
+      "category": "produce",
+      "quantity": {
+        "amount": 150,
+        "unit": "g"
+      },
+      "grams": 150.0
+    },
+    {
+      "raw": "1 tbsp soy sauce",
+      "section": "Spinach ohitashi",
+      "canonical": "soy sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1 tbsp of the dashi",
+      "section": "Spinach ohitashi",
+      "canonical": "dashi",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "200g mushroom, sliced",
+      "section": "Mushrooms",
+      "canonical": "mushroom",
+      "category": "produce",
+      "quantity": {
+        "amount": 200,
+        "unit": "g"
+      },
+      "grams": 200.0
+    },
+    {
+      "raw": "1 tbsb sesame oil",
+      "section": "Mushrooms",
+      "canonical": "sesame oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsb"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "1 small garlic clove, minced",
+      "section": "Mushrooms",
+      "canonical": "garlic clove",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1 tsp soy sauce",
+      "section": "Mushrooms",
+      "canonical": "soy sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1 tsp mirin (or a pinch of sugar)",
+      "section": "Mushrooms",
+      "canonical": "mirin",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tsp"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1,5 cup Japanese short-grain rice",
+      "section": "To serve",
+      "canonical": "japanese short-grain rice",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1.5,
+        "unit": "cup"
+      },
+      "grams": 360.0
+    },
+    {
+      "raw": "1 green onion, thinly sliced",
+      "section": "To serve",
+      "canonical": "green onion",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "2 tbsp pickled ginger, chopped",
+      "section": "To serve",
+      "canonical": "pickled ginger",
+      "category": "canned-jarred",
+      "quantity": {
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      "grams": 30.0
+    },
+    {
+      "raw": "1 Nori strips",
+      "section": "To serve",
+      "canonical": "nori",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": null
+    },
+    {
+      "raw": "Toasted sesame seeds",
+      "section": "To serve",
+      "canonical": "toasted sesame seeds",
+      "category": "dry-goods",
+      "quantity": null,
+      "grams": null
+    }
+  ],
+  "steps": [
+    {
+      "refs": [
+        {
+          "line": 1,
+          "phrase": "Salt"
+        },
+        {
+          "line": 0,
+          "phrase": "salmon"
+        },
+        {
+          "line": 14,
+          "phrase": "rice"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 4,
+          "phrase": "dashi granules"
+        },
+        {
+          "line": 3,
+          "phrase": "hot water"
+        },
+        {
+          "line": 8,
+          "phrase": "tbsp"
+        },
+        {
+          "line": 6,
+          "phrase": "spinach"
+        },
+        {
+          "line": 5,
+          "phrase": "tea"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 6,
+          "phrase": "spinach"
+        },
+        {
+          "line": 7,
+          "phrase": "soy"
+        },
+        {
+          "line": 8,
+          "phrase": "dashi"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 2,
+          "phrase": "oil"
+        },
+        {
+          "line": 0,
+          "phrase": "salmon"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 10,
+          "phrase": "sesame oil"
+        },
+        {
+          "line": 9,
+          "phrase": "mushrooms"
+        },
+        {
+          "line": 11,
+          "phrase": "gralic"
+        },
+        {
+          "line": 12,
+          "phrase": "soy"
+        },
+        {
+          "line": 13,
+          "phrase": "mirin"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 5,
+          "phrase": "tea"
+        },
+        {
+          "line": 4,
+          "phrase": "dashi"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 14,
+          "phrase": "rice"
+        },
+        {
+          "line": 0,
+          "phrase": "salmon"
+        },
+        {
+          "line": 15,
+          "phrase": "green onion"
+        },
+        {
+          "line": 16,
+          "phrase": "pickled ginger"
+        },
+        {
+          "line": 18,
+          "phrase": "sesame seeds"
+        },
+        {
+          "line": 17,
+          "phrase": "nori strips"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 5,
+          "phrase": "tea-dashi"
+        },
+        {
+          "line": 14,
+          "phrase": "rice"
+        },
+        {
+          "line": 9,
+          "phrase": "mushroom"
+        },
+        {
+          "line": 6,
+          "phrase": "spinach"
+        }
+      ]
+    }
+  ]
+}

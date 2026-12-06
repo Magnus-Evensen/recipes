@@ -1,0 +1,301 @@
+{
+  "slug": "gulyasleves",
+  "version": 2,
+  "servings": 4,
+  "nutritionPerServing": {
+    "kcal": 997,
+    "proteinG": 49.5,
+    "fatG": 59.1,
+    "carbsG": 67.8,
+    "fibreG": 6.6,
+    "sodiumMg": 627
+  },
+  "ingredients": [
+    {
+      "raw": "70g Smoked streaky bacon, diced",
+      "section": "Base",
+      "canonical": "smoked streaky bacon",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 70,
+        "unit": "g"
+      },
+      "grams": 70.0
+    },
+    {
+      "raw": "2 Medium onions, finely diced",
+      "section": "Base",
+      "canonical": "onion",
+      "category": "produce",
+      "quantity": {
+        "amount": 2,
+        "unit": "Medium"
+      },
+      "grams": 300.0
+    },
+    {
+      "raw": "1 Sweet pointed pepper, diced",
+      "section": "Base",
+      "canonical": "sweet pointed pepper",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 120.0
+    },
+    {
+      "raw": "1 Tomato, diced",
+      "section": "Base",
+      "canonical": "tomato",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 120.0
+    },
+    {
+      "raw": "3 Garlic cloves, crushed",
+      "section": "Base",
+      "canonical": "garlic clove",
+      "category": "produce",
+      "quantity": {
+        "amount": 3,
+        "unit": "count"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "13g Sweet Hungarian paprika",
+      "section": "Base",
+      "canonical": "sweet hungarian paprika",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 13,
+        "unit": "g"
+      },
+      "grams": 13.0
+    },
+    {
+      "raw": "3g Caraway seeds, ground",
+      "section": "Base",
+      "canonical": "caraway seed",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 3,
+        "unit": "g"
+      },
+      "grams": 3.0
+    },
+    {
+      "raw": "1 Hot green chilli, sliced",
+      "section": "Base",
+      "canonical": "hot green chilli",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 30.0
+    },
+    {
+      "raw": "Neutral oil (only if the bacon runs dry)",
+      "section": "Base",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "950g Pork shoulder, trimmed and cut into 3cm cubes",
+      "section": "Meat",
+      "canonical": "pork shoulder",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 950,
+        "unit": "g"
+      },
+      "grams": 950.0
+    },
+    {
+      "raw": "6g Fine salt",
+      "section": "Meat",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 6,
+        "unit": "g"
+      },
+      "grams": 6.0
+    },
+    {
+      "raw": "2 Carrots, in 1cm dice",
+      "section": "Soup",
+      "canonical": "carrot",
+      "category": "produce",
+      "quantity": {
+        "amount": 2,
+        "unit": "count"
+      },
+      "grams": 122.0
+    },
+    {
+      "raw": "70g Celeriac, in 1cm dice (skip it and you lose the sweet, faintly bitter note parsley root would have given)",
+      "section": "Soup",
+      "canonical": "celeriac",
+      "category": "produce",
+      "quantity": {
+        "amount": 70,
+        "unit": "g"
+      },
+      "grams": 70.0
+    },
+    {
+      "raw": "400g Potato, Folva or Sava, in 2cm dice",
+      "section": "Soup",
+      "canonical": "potato",
+      "category": "produce",
+      "quantity": {
+        "amount": 400,
+        "unit": "g"
+      },
+      "grams": 400.0
+    },
+    {
+      "raw": "Roughly 1.3 l Water",
+      "section": "Soup",
+      "canonical": "water",
+      "category": "other",
+      "quantity": {
+        "amount": 1.3,
+        "unit": "l"
+      },
+      "grams": 1300.0
+    },
+    {
+      "raw": "2g Fine salt, to finish",
+      "section": "Soup",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 2,
+        "unit": "g"
+      },
+      "grams": 2.0
+    }
+  ],
+  "steps": [
+    {
+      "refs": [
+        {
+          "line": 0,
+          "phrase": "bacon"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 1,
+          "phrase": "onions"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 2,
+          "phrase": "pepper"
+        },
+        {
+          "line": 3,
+          "phrase": "tomato"
+        },
+        {
+          "line": 4,
+          "phrase": "garlic"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 5,
+          "phrase": "paprika"
+        },
+        {
+          "line": 6,
+          "phrase": "caraway"
+        },
+        {
+          "line": 7,
+          "phrase": "chilli"
+        },
+        {
+          "line": 14,
+          "phrase": "water"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 9,
+          "phrase": "pork"
+        },
+        {
+          "line": 10,
+          "phrase": "salt"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 14,
+          "phrase": "water"
+        }
+      ]
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": [
+        {
+          "line": 11,
+          "phrase": "carrot"
+        },
+        {
+          "line": 12,
+          "phrase": "celeriac"
+        },
+        {
+          "line": 13,
+          "phrase": "potato"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 14,
+          "phrase": "hot water"
+        },
+        {
+          "line": 13,
+          "phrase": "potato"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 15,
+          "phrase": "salt"
+        }
+      ]
+    }
+  ]
+}

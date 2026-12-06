@@ -1,0 +1,373 @@
+{
+  "slug": "chili-con-carne",
+  "version": 2,
+  "servings": 4,
+  "nutritionPerServing": {
+    "kcal": 1121,
+    "proteinG": 67.0,
+    "fatG": 72.6,
+    "carbsG": 49.0,
+    "fibreG": 20.6,
+    "sodiumMg": 1963
+  },
+  "ingredients": [
+    {
+      "raw": "1.1kg Pork shoulder (svinenakke), cut into 2cm cubes, fat left on",
+      "section": "Chili",
+      "canonical": "pork shoulder",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 1.1,
+        "unit": "kg"
+      },
+      "grams": 1100.0
+    },
+    {
+      "raw": "8g Salt",
+      "section": "Chili",
+      "canonical": "salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 8,
+        "unit": "g"
+      },
+      "grams": 8.0
+    },
+    {
+      "raw": "2 tablespoons Neutral oil or lard",
+      "section": "Chili",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 2,
+        "unit": "tablespoons"
+      },
+      "grams": 30.0
+    },
+    {
+      "raw": "100g Bacon, diced (optional)",
+      "section": "Chili",
+      "canonical": "bacon",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 100,
+        "unit": "g"
+      },
+      "grams": 100.0
+    },
+    {
+      "raw": "1 Large onion, finely chopped",
+      "section": "Chili",
+      "canonical": "onion",
+      "category": "produce",
+      "quantity": {
+        "amount": 1,
+        "unit": "Large"
+      },
+      "grams": 150.0
+    },
+    {
+      "raw": "5 Garlic cloves, minced",
+      "section": "Chili",
+      "canonical": "garlic clove",
+      "category": "produce",
+      "quantity": {
+        "amount": 5,
+        "unit": "count"
+      },
+      "grams": 25.0
+    },
+    {
+      "raw": "1 tablespoon Cumin seeds",
+      "section": "Chili",
+      "canonical": "cumin seeds",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "tablespoon"
+      },
+      "grams": null
+    },
+    {
+      "raw": "1 teaspoon Mexican oregano",
+      "section": "Chili",
+      "canonical": "mexican oregano",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "teaspoon"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "1 Bay leaf",
+      "section": "Chili",
+      "canonical": "bay leaf",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "leaf"
+      },
+      "grams": 0.2
+    },
+    {
+      "raw": "1 tablespoon Fish sauce",
+      "section": "Chili",
+      "canonical": "fish sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tablespoon"
+      },
+      "grams": null
+    },
+    {
+      "raw": "1 can (400g) Crushed tomatoes",
+      "section": "Chili",
+      "canonical": "crushed tomatoes",
+      "category": "canned-jarred",
+      "quantity": {
+        "amount": 400,
+        "unit": "g"
+      },
+      "grams": 400.0
+    },
+    {
+      "raw": "1 can (400g) Black or pinto beans, drained",
+      "section": "Chili",
+      "canonical": "black beans",
+      "category": "canned-jarred",
+      "quantity": {
+        "amount": 400,
+        "unit": "g"
+      },
+      "grams": 400.0
+    },
+    {
+      "raw": "1 teaspoon Cider vinegar (optional)",
+      "section": "Chili",
+      "canonical": "cider vinegar",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "teaspoon"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "Salt to finish",
+      "section": "Chili",
+      "canonical": "salt",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "4 Dried ancho chiles",
+      "section": "Chile base",
+      "canonical": "dried ancho chile",
+      "category": "produce",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 40.0
+    },
+    {
+      "raw": "4 Dried guajillo chiles",
+      "section": "Chile base",
+      "canonical": "dried guajillo chile",
+      "category": "produce",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 40.0
+    },
+    {
+      "raw": "2 Dried pasilla chiles",
+      "section": "Chile base",
+      "canonical": "dried pasilla chile",
+      "category": "produce",
+      "quantity": {
+        "amount": 4,
+        "unit": "count"
+      },
+      "grams": 40.0
+    },
+    {
+      "raw": "500 ml Low-salt chicken stock (never beef)",
+      "section": "Chile base",
+      "canonical": "chicken stock",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 500,
+        "unit": "ml"
+      },
+      "grams": 500.0
+    }
+  ],
+  "steps": [
+    {
+      "refs": [
+        {
+          "line": 0,
+          "phrase": "pork"
+        },
+        {
+          "line": 1,
+          "phrase": "salt"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 14,
+          "phrase": "chiles"
+        },
+        {
+          "line": 15,
+          "phrase": "chiles"
+        },
+        {
+          "line": 16,
+          "phrase": "chiles"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 6,
+          "phrase": "cumin seeds"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 17,
+          "phrase": "stock"
+        },
+        {
+          "line": 14,
+          "phrase": "chiles"
+        },
+        {
+          "line": 15,
+          "phrase": "chiles"
+        },
+        {
+          "line": 16,
+          "phrase": "chiles"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 17,
+          "phrase": "stock"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 3,
+          "phrase": "bacon"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 0,
+          "phrase": "pork"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 4,
+          "phrase": "onion"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 5,
+          "phrase": "garlic"
+        },
+        {
+          "line": 6,
+          "phrase": "cumin"
+        },
+        {
+          "line": 7,
+          "phrase": "oregano"
+        }
+      ]
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": [
+        {
+          "line": 0,
+          "phrase": "pork"
+        },
+        {
+          "line": 3,
+          "phrase": "bacon"
+        },
+        {
+          "line": 10,
+          "phrase": "tomatoes"
+        },
+        {
+          "line": 8,
+          "phrase": "bay leaf"
+        },
+        {
+          "line": 9,
+          "phrase": "fish sauce"
+        }
+      ]
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": [
+        {
+          "line": 11,
+          "phrase": "beans"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 8,
+          "phrase": "bay leaf"
+        },
+        {
+          "line": 12,
+          "phrase": "vinegar"
+        },
+        {
+          "line": 13,
+          "phrase": "salt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "slug": "yakitori-don",
+  "version": 2,
+  "servings": 3,
+  "nutritionPerServing": {
+    "kcal": 829,
+    "proteinG": 30.5,
+    "fatG": 32.8,
+    "carbsG": 104.1,
+    "fibreG": 2.1,
+    "sodiumMg": 1185
+  },
+  "ingredients": [
+    {
+      "raw": "45ml Light soy sauce (preferably Japanese)",
+      "section": "Tare",
+      "canonical": "light soy sauce",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 45,
+        "unit": "ml"
+      },
+      "grams": 45.0
+    },
+    {
+      "raw": "45ml Mirin",
+      "section": "Tare",
+      "canonical": "mirin",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 45,
+        "unit": "ml"
+      },
+      "grams": 45.0
+    },
+    {
+      "raw": "45ml Ryorishu (sake: a pinch more salt; mirin: less sugar, more salt to taste)",
+      "section": "Tare",
+      "canonical": "ryorishu",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 45,
+        "unit": "ml"
+      },
+      "grams": 45.0
+    },
+    {
+      "raw": "12g Sugar",
+      "section": "Tare",
+      "canonical": "sugar",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 12,
+        "unit": "g"
+      },
+      "grams": 12.0
+    },
+    {
+      "raw": "10g Ginger, finely grated",
+      "section": "Tare",
+      "canonical": "ginger",
+      "category": "produce",
+      "quantity": {
+        "amount": 10,
+        "unit": "g"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "400g Boneless, skinless chicken thigh, cut into 3cm pieces",
+      "section": "Chicken and leek",
+      "canonical": "chicken thigh",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 400,
+        "unit": "g"
+      },
+      "grams": 400.0
+    },
+    {
+      "raw": "1 pinch Fine salt",
+      "section": "Chicken and leek",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "5g Corn or potato starch",
+      "section": "Chicken and leek",
+      "canonical": "corn",
+      "category": "produce",
+      "quantity": {
+        "amount": 5,
+        "unit": "g"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "250g Leek (2 thin ones), white and pale green part, cut into 2.5cm rounds",
+      "section": "Chicken and leek",
+      "canonical": "leek",
+      "category": "produce",
+      "quantity": {
+        "amount": 250,
+        "unit": "g"
+      },
+      "grams": 250.0
+    },
+    {
+      "raw": "1 tablespoon Neutral oil",
+      "section": "Chicken and leek",
+      "canonical": "neutral oil",
+      "category": "oils-condiments",
+      "quantity": {
+        "amount": 1,
+        "unit": "tablespoon"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "50ml Water",
+      "section": "Chicken and leek",
+      "canonical": "water",
+      "category": "other",
+      "quantity": {
+        "amount": 50,
+        "unit": "ml"
+      },
+      "grams": 50.0
+    },
+    {
+      "raw": "270g Japanese short-grain rice, uncooked (basmati works too)",
+      "section": "To serve",
+      "canonical": "japanese short-grain rice",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 270,
+        "unit": "g"
+      },
+      "grams": 270.0
+    },
+    {
+      "raw": "3 Egg yolks",
+      "section": "To serve",
+      "canonical": "egg yolk",
+      "category": "dairy-eggs",
+      "quantity": {
+        "amount": 3,
+        "unit": "count"
+      },
+      "grams": 50.0
+    },
+    {
+      "raw": "1 Nori sheet, cut into thin strips",
+      "section": "To serve",
+      "canonical": "nori sheet",
+      "category": "dry-goods",
+      "quantity": {
+        "amount": 1,
+        "unit": "count"
+      },
+      "grams": 3.0
+    },
+    {
+      "raw": "Shichimi togarashi",
+      "section": "To serve",
+      "canonical": "shichimi togarashi",
+      "category": "spices-seasonings",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "A bit of the inner leek, very finely sliced and rinsed (optional)",
+      "section": "To serve",
+      "canonical": "leek",
+      "category": "produce",
+      "quantity": null,
+      "grams": 10.0
+    }
+  ],
+  "steps": [
+    {
+      "refs": [
+        {
+          "line": 6,
+          "phrase": "Salt"
+        },
+        {
+          "line": 5,
+          "phrase": "chicken"
+        },
+        {
+          "line": 11,
+          "phrase": "rice"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 0,
+          "phrase": "soy"
+        },
+        {
+          "line": 1,
+          "phrase": "mirin"
+        },
+        {
+          "line": 2,
+          "phrase": "ryorishu"
+        },
+        {
+          "line": 3,
+          "phrase": "sugar"
+        },
+        {
+          "line": 4,
+          "phrase": "ginger"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 9,
+          "phrase": "oil"
+        },
+        {
+          "line": 8,
+          "phrase": "leek rounds"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 10,
+          "phrase": "water"
+        },
+        {
+          "line": 8,
+          "phrase": "leek"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 5,
+          "phrase": "chicken"
+        },
+        {
+          "line": 7,
+          "phrase": "starch"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 9,
+          "phrase": "oil"
+        },
+        {
+          "line": 5,
+          "phrase": "chicken"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 8,
+          "phrase": "leek"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 11,
+          "phrase": "rice"
+        },
+        {
+          "line": 5,
+          "phrase": "chicken"
+        },
+        {
+          "line": 8,
+          "phrase": "leek"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 12,
+          "phrase": "egg yolk"
+        },
+        {
+          "line": 14,
+          "phrase": "shichimi"
+        },
+        {
+          "line": 15,
+          "phrase": "sliced leek"
+        },
+        {
+          "line": 13,
+          "phrase": "nori"
+        }
+      ]
+    }
+  ]
+}
