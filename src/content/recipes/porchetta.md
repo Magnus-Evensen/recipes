@@ -30,9 +30,13 @@ ingredients: |-
   - Zest of 2 lemons
   - 2 tsp Chilli flakes
 ---
+Filling:
+
 1. Toast the peppercorns and fennel seeds in a dry pan until fragrant, then grind them in a mortar
 
 2. The filling can be made in a mortar or a food processor (chopping with a knife also works, but takes longer). We prefer a mortar, as we think it brings out more flavour. For the mortar: smash the garlic first with the salt and ground spices, then add the herbs and lemon zest, and smash until it comes together, the leaves are broken up and no large pieces of anything remain. For a food processor: throw everything in and blitz until it is a coarse, dry paste. For a knife: roughly chop everything, then go over it all combined with the knife so it mixes well
+
+Prepping the meat:
 
 3. Pat the belly dry and lay it skin side down, turned so the score lines will run around the roll rather than along it (if the skin is unscored, prick it all over with a skewer or paring knife, into the fat but not through it)
 
@@ -45,6 +49,8 @@ ingredients: |-
 7. Wipe any filling off the skin, since herbs on the outside burn
 
 8. Rub the skin salt over the skin and leave the roll uncovered on a rack in the fridge, skin up, at least overnight. 3 days is ideal, as it really lets the skin dry out. Not essential, but it improves the chances of crispy skin
+
+Cooking the meat:
 
 9. Take it out an hour before roasting and brush off any loose salt. The skin should be really dry by now
 
