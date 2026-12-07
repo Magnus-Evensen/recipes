@@ -112,6 +112,8 @@ accurate and self-consistent when you touch them.
   `recipeFilter.mjs` (facet matching incl. the `ingredient` facet + NL→facet mapping),
   `shoppingList.mjs` (bucket/merge logic + staples partition), `ingredientIndex.mjs` (A–Z index),
   `feast.mjs` (course grouping + dish anchors),
+  `recipeBody.mjs` (`splitBody`: numbered steps + `Heading:` section lines + closing note; used by
+  recipe pages, feast dishes and the feast plan, mirrored by `backend/parser.py` `parse_steps`),
   `stepTimers.mjs` (duration regex), `stepAnnotations.mjs` (step prose → text/timer/amount
   segments), `marginalia.mjs` (seeded jitter + collision layout for margin notes),
   `regionGeometry.mjs` (shared map projection + feature keying — `WorldMap.tsx` and the prebuild
