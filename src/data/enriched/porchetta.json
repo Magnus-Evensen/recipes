@@ -1,0 +1,234 @@
+{
+  "slug": "porchetta",
+  "version": 2,
+  "servings": 6,
+  "nutritionPerServing": {
+    "kcal": 1318,
+    "proteinG": 52.8,
+    "fatG": 120.5,
+    "carbsG": 5.9,
+    "fibreG": 1.5,
+    "sodiumMg": 191
+  },
+  "ingredients": [
+    {
+      "raw": "2kg Skin-on boneless pork belly, in one rectangular piece (ideally not pre-scored, but fine if it is)",
+      "section": "Porchetta",
+      "canonical": "pork belly",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 2,
+        "unit": "kg"
+      },
+      "grams": 2000.0
+    },
+    {
+      "raw": "24g Fine salt, for the filling (1.2% of meat weight)",
+      "section": "Porchetta",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 24,
+        "unit": "g"
+      },
+      "grams": 24.0
+    },
+    {
+      "raw": "4g Fine salt, for the skin",
+      "section": "Porchetta",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 4,
+        "unit": "g"
+      },
+      "grams": 4.0
+    },
+    {
+      "raw": "Butcher's twine",
+      "section": "Porchetta",
+      "canonical": "butcher's twine",
+      "category": "other",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "1 tbsp Black peppercorns",
+      "section": "Filling",
+      "canonical": "black peppercorns",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "2 tsp Fennel seeds",
+      "section": "Filling",
+      "canonical": "fennel seeds",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 2,
+        "unit": "tsp"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "6 Garlic cloves, finely chopped",
+      "section": "Filling",
+      "canonical": "garlic",
+      "category": "produce",
+      "quantity": {
+        "amount": 6,
+        "unit": "count"
+      },
+      "grams": 30.0
+    },
+    {
+      "raw": "3 Rosemary sprigs (thyme works as well)",
+      "section": "Filling",
+      "canonical": "rosemary sprig",
+      "category": "produce",
+      "quantity": {
+        "amount": 3,
+        "unit": "count"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "10 Sage leaves (or 1 tsp dried)",
+      "section": "Filling",
+      "canonical": "sage leaves",
+      "category": "produce",
+      "quantity": {
+        "amount": 10,
+        "unit": "count"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "15g Flat-leaf parsley (½ bunch), chopped",
+      "section": "Filling",
+      "canonical": "flat-leaf parsley",
+      "category": "produce",
+      "quantity": {
+        "amount": 0.5,
+        "unit": "bunch"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "Zest of 2 lemons",
+      "section": "Filling",
+      "canonical": "lemon zest",
+      "category": "produce",
+      "quantity": {
+        "amount": 2,
+        "unit": "count"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "2 tsp Chilli flakes",
+      "section": "Filling",
+      "canonical": "chilli flakes",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 2,
+        "unit": "tsp"
+      },
+      "grams": 10.0
+    }
+  ],
+  "steps": [
+    {
+      "refs": [
+        {
+          "line": 4,
+          "phrase": "peppercorns"
+        },
+        {
+          "line": 5,
+          "phrase": "fennel seeds"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 1,
+          "phrase": "salt"
+        },
+        {
+          "line": 6,
+          "phrase": "garlic"
+        },
+        {
+          "line": 7,
+          "phrase": "herbs"
+        },
+        {
+          "line": 10,
+          "phrase": "lemon zest"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 0,
+          "phrase": "belly"
+        }
+      ]
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": [
+        {
+          "line": 3,
+          "phrase": "twine"
+        }
+      ]
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": [
+        {
+          "line": 2,
+          "phrase": "skin salt"
+        }
+      ]
+    },
+    {
+      "refs": [
+        {
+          "line": 2,
+          "phrase": "salt"
+        }
+      ]
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    },
+    {
+      "refs": []
+    }
+  ]
+}

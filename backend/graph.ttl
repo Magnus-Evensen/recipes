@@ -554,6 +554,36 @@ rkg:recipe_peperonata a schema:Recipe ;
     schema:recipeCuisine "italian" ;
     schema:recipeYield 4 .
 
+rkg:recipe_porchetta a schema:Recipe ;
+    rkg:approxCarbsPerServing 5.8875833333333345 ;
+    rkg:approxFatPerServing 120.47578333333337 ;
+    rkg:approxFibrePerServing 1.5000666666666664 ;
+    rkg:approxKcalPerServing 1318.3483333333331 ;
+    rkg:approxProteinPerServing 52.791 ;
+    rkg:approxSodiumPerServing 190.61154666666667 ;
+    rkg:foodType "Roast" ;
+    rkg:hasIngredient rkg:ing_porchetta_0,
+        rkg:ing_porchetta_1,
+        rkg:ing_porchetta_10,
+        rkg:ing_porchetta_11,
+        rkg:ing_porchetta_2,
+        rkg:ing_porchetta_3,
+        rkg:ing_porchetta_4,
+        rkg:ing_porchetta_5,
+        rkg:ing_porchetta_6,
+        rkg:ing_porchetta_7,
+        rkg:ing_porchetta_8,
+        rkg:ing_porchetta_9 ;
+    rkg:slug "porchetta" ;
+    rkg:totalTimeMinutes 225 ;
+    schema:keywords "Christmas",
+        "Family",
+        "Roast",
+        "Weekend" ;
+    schema:name "Porchetta" ;
+    schema:recipeCuisine "italian" ;
+    schema:recipeYield 6 .
+
 rkg:recipe_pork-ragu a schema:Recipe ;
     rkg:approxCarbsPerServing 14.224093333333334 ;
     rkg:approxFatPerServing 41.64654133333333 ;
@@ -4008,6 +4038,143 @@ rkg:ing_peperonata_8 a rkg:Ingredient ;
     rkg:wikidataLabel "basil" ;
     rkg:wikidataQid "Q38859" ;
     rkg:wikidataUri "http://www.wikidata.org/entity/Q38859" .
+
+rkg:ing_porchetta_0 a rkg:Ingredient ;
+    rkg:foodCategory "pork" ;
+    rkg:hasNutrition rkg:nutr_porchetta_0 ;
+    rkg:normalisedName "pork belly" ;
+    rkg:quantityG 2000.0 ;
+    rkg:rawString "2kg Skin-on boneless pork belly, in one rectangular piece (ideally not pre-scored, but fine if it is)" ;
+    rkg:sectionHeader "Porchetta" ;
+    rkg:shoppingCategory "meat-poultry" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "kg" ;
+    rkg:wikidataLabel "pork belly" ;
+    rkg:wikidataQid "Q1365868" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q1365868" .
+
+rkg:ing_porchetta_1 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_porchetta_1 ;
+    rkg:normalisedName "fine salt" ;
+    rkg:quantityG 24.0 ;
+    rkg:rawString "24g Fine salt, for the filling (1.2% of meat weight)" ;
+    rkg:sectionHeader "Porchetta" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 24.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_porchetta_10 a rkg:Ingredient ;
+    rkg:foodCategory "peel" ;
+    rkg:hasNutrition rkg:nutr_porchetta_10 ;
+    rkg:normalisedName "lemon zest" ;
+    rkg:quantityG 10.0 ;
+    rkg:rawString "Zest of 2 lemons" ;
+    rkg:sectionHeader "Filling" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "lemon zest" ;
+    rkg:wikidataQid "Q206454" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q206454" .
+
+rkg:ing_porchetta_11 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_porchetta_11 ;
+    rkg:normalisedName "chilli flakes" ;
+    rkg:quantityG 10.0 ;
+    rkg:rawString "2 tsp Chilli flakes" ;
+    rkg:sectionHeader "Filling" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "tsp" .
+
+rkg:ing_porchetta_2 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_porchetta_2 ;
+    rkg:normalisedName "fine salt" ;
+    rkg:quantityG 4.0 ;
+    rkg:rawString "4g Fine salt, for the skin" ;
+    rkg:sectionHeader "Porchetta" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 4.0 ;
+    rkg:statedUnit "g" .
+
+rkg:ing_porchetta_3 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_porchetta_3 ;
+    rkg:normalisedName "butcher's twine" ;
+    rkg:rawString "Butcher's twine" ;
+    rkg:sectionHeader "Porchetta" ;
+    rkg:shoppingCategory "other" .
+
+rkg:ing_porchetta_4 a rkg:Ingredient ;
+    rkg:foodCategory "peppercorn" ;
+    rkg:hasNutrition rkg:nutr_porchetta_4 ;
+    rkg:normalisedName "black peppercorns" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "1 tbsp Black peppercorns" ;
+    rkg:sectionHeader "Filling" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 1.0 ;
+    rkg:statedUnit "tbsp" ;
+    rkg:wikidataLabel "black peppercorns" ;
+    rkg:wikidataQid "Q110495184" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q110495184" .
+
+rkg:ing_porchetta_5 a rkg:Ingredient ;
+    rkg:foodCategory "crude drug" ;
+    rkg:hasNutrition rkg:nutr_porchetta_5 ;
+    rkg:normalisedName "fennel seeds" ;
+    rkg:quantityG 10.0 ;
+    rkg:rawString "2 tsp Fennel seeds" ;
+    rkg:sectionHeader "Filling" ;
+    rkg:shoppingCategory "spices-seasonings" ;
+    rkg:statedAmount 2.0 ;
+    rkg:statedUnit "tsp" ;
+    rkg:wikidataLabel "fennel fruit" ;
+    rkg:wikidataQid "Q27658833" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q27658833" .
+
+rkg:ing_porchetta_6 a rkg:Ingredient ;
+    rkg:foodCategory "herbal medicinal product" ;
+    rkg:hasNutrition rkg:nutr_porchetta_6 ;
+    rkg:normalisedName "garlic" ;
+    rkg:quantityG 30.0 ;
+    rkg:rawString "6 Garlic cloves, finely chopped" ;
+    rkg:sectionHeader "Filling" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 6.0 ;
+    rkg:statedUnit "count" ;
+    rkg:wikidataLabel "garlic" ;
+    rkg:wikidataQid "Q21546392" ;
+    rkg:wikidataUri "http://www.wikidata.org/entity/Q21546392" .
+
+rkg:ing_porchetta_7 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_porchetta_7 ;
+    rkg:normalisedName "rosemary sprig" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "3 Rosemary sprigs (thyme works as well)" ;
+    rkg:sectionHeader "Filling" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 3.0 ;
+    rkg:statedUnit "count" .
+
+rkg:ing_porchetta_8 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_porchetta_8 ;
+    rkg:normalisedName "sage leaves" ;
+    rkg:quantityG 5.0 ;
+    rkg:rawString "10 Sage leaves (or 1 tsp dried)" ;
+    rkg:sectionHeader "Filling" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 10.0 ;
+    rkg:statedUnit "count" .
+
+rkg:ing_porchetta_9 a rkg:Ingredient ;
+    rkg:hasNutrition rkg:nutr_porchetta_9 ;
+    rkg:normalisedName "flat-leaf parsley" ;
+    rkg:quantityG 15.0 ;
+    rkg:rawString "15g Flat-leaf parsley (½ bunch), chopped" ;
+    rkg:sectionHeader "Filling" ;
+    rkg:shoppingCategory "produce" ;
+    rkg:statedAmount 0.5 ;
+    rkg:statedUnit "bunch" .
 
 rkg:ing_pork-ragu_0 a rkg:Ingredient ;
     rkg:foodCategory "pork" ;
@@ -7659,6 +7826,121 @@ rkg:nutr_peperonata_8 a rkg:Nutrition ;
     rkg:kcalPer100g 23.0 ;
     rkg:proteinPer100g 3.2 ;
     rkg:sodiumMgPer100g 4.0 .
+
+rkg:nutr_porchetta_0 a rkg:Nutrition ;
+    rkg:carbsPer100g -0.705 ;
+    rkg:cholesterolMgPer100g 66.6 ;
+    rkg:fatPer100g 35.8 ;
+    rkg:kcalPer100g 380.0 ;
+    rkg:proteinPer100g 15.2 ;
+    rkg:sodiumMgPer100g 49.7 .
+
+rkg:nutr_porchetta_1 a rkg:Nutrition ;
+    rkg:carbsPer100g 72.0 ;
+    rkg:fatPer100g 1.84 ;
+    rkg:fibrePer100g 3.68 ;
+    rkg:kcalPer100g 358.0 ;
+    rkg:proteinPer100g 13.3 ;
+    rkg:sodiumMgPer100g 0.426 .
+
+rkg:nutr_porchetta_10 a rkg:Nutrition ;
+    rkg:carbsPer100g 10.7 ;
+    rkg:cholesterolMgPer100g 36.0 ;
+    rkg:fatPer100g 25.0 ;
+    rkg:fibrePer100g 3.6 ;
+    rkg:kcalPer100g 357.0 ;
+    rkg:proteinPer100g 14.3 ;
+    rkg:saturatedFatPer100g 17.9 ;
+    rkg:sodiumMgPer100g 500.0 ;
+    rkg:sugarPer100g 10.7 .
+
+rkg:nutr_porchetta_11 a rkg:Nutrition ;
+    rkg:carbsPer100g 83.3 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.46 ;
+    rkg:fibrePer100g 9.2 ;
+    rkg:kcalPer100g 349.0 ;
+    rkg:proteinPer100g 8.95 ;
+    rkg:saturatedFatPer100g 0.078 ;
+    rkg:sodiumMgPer100g 21.0 ;
+    rkg:sugarPer100g 37.4 .
+
+rkg:nutr_porchetta_2 a rkg:Nutrition ;
+    rkg:carbsPer100g 72.0 ;
+    rkg:fatPer100g 1.84 ;
+    rkg:fibrePer100g 3.68 ;
+    rkg:kcalPer100g 358.0 ;
+    rkg:proteinPer100g 13.3 ;
+    rkg:sodiumMgPer100g 0.426 .
+
+rkg:nutr_porchetta_3 a rkg:Nutrition ;
+    rkg:carbsPer100g 69.2 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 1.92 ;
+    rkg:fibrePer100g 3.8 ;
+    rkg:kcalPer100g 346.0 ;
+    rkg:proteinPer100g 15.4 ;
+    rkg:saturatedFatPer100g 0.0 ;
+    rkg:sodiumMgPer100g 2770.0 ;
+    rkg:sugarPer100g 26.9 .
+
+rkg:nutr_porchetta_4 a rkg:Nutrition ;
+    rkg:carbsPer100g 1.18 ;
+    rkg:cholesterolMgPer100g 71.0 ;
+    rkg:fatPer100g 8.24 ;
+    rkg:fibrePer100g 0.0 ;
+    rkg:kcalPer100g 176.0 ;
+    rkg:proteinPer100g 24.7 ;
+    rkg:saturatedFatPer100g 2.94 ;
+    rkg:sodiumMgPer100g 506.0 ;
+    rkg:sugarPer100g 0.0 .
+
+rkg:nutr_porchetta_5 a rkg:Nutrition ;
+    rkg:carbsPer100g 52.3 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 14.9 ;
+    rkg:fibrePer100g 39.8 ;
+    rkg:kcalPer100g 345.0 ;
+    rkg:proteinPer100g 15.8 ;
+    rkg:saturatedFatPer100g 0.48 ;
+    rkg:sodiumMgPer100g 88.0 .
+
+rkg:nutr_porchetta_6 a rkg:Nutrition ;
+    rkg:carbsPer100g 33.3 ;
+    rkg:fatPer100g 0.0 ;
+    rkg:kcalPer100g 167.0 ;
+    rkg:proteinPer100g 0.0 ;
+    rkg:sodiumMgPer100g 0.0 .
+
+rkg:nutr_porchetta_7 a rkg:Nutrition ;
+    rkg:carbsPer100g 20.7 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 5.86 ;
+    rkg:fibrePer100g 14.1 ;
+    rkg:kcalPer100g 131.0 ;
+    rkg:proteinPer100g 3.31 ;
+    rkg:saturatedFatPer100g 2.84 ;
+    rkg:sodiumMgPer100g 26.0 .
+
+rkg:nutr_porchetta_8 a rkg:Nutrition ;
+    rkg:carbsPer100g 8.28 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 1.4 ;
+    rkg:fibrePer100g 2.0 ;
+    rkg:kcalPer100g 64.0 ;
+    rkg:proteinPer100g 9.4 ;
+    rkg:sodiumMgPer100g 9.0 .
+
+rkg:nutr_porchetta_9 a rkg:Nutrition ;
+    rkg:carbsPer100g 6.33 ;
+    rkg:cholesterolMgPer100g 0.0 ;
+    rkg:fatPer100g 0.79 ;
+    rkg:fibrePer100g 3.3 ;
+    rkg:kcalPer100g 36.0 ;
+    rkg:proteinPer100g 2.97 ;
+    rkg:saturatedFatPer100g 0.132 ;
+    rkg:sodiumMgPer100g 56.0 ;
+    rkg:sugarPer100g 0.85 .
 
 rkg:nutr_pork-ragu_0 a rkg:Nutrition ;
     rkg:carbsPer100g 0.0 ;

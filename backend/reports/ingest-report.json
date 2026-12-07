@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T18:22:13",
+  "generated": "2026-12-07T14:20:38",
   "summary": {
-    "recipes": 25,
-    "uniqueRawLines": 305,
-    "uniqueIngredients": 174,
-    "linked": 140,
-    "nutritionFound": 174
+    "recipes": 26,
+    "uniqueRawLines": 317,
+    "uniqueIngredients": 182,
+    "linked": 143,
+    "nutritionFound": 182
   },
   "ingredients": [
     {
@@ -839,7 +839,7 @@
     {
       "canonical": "cumin seeds",
       "qid": "Q55740316",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "essential oil",
       "originCountry": null,
       "usda": {
@@ -851,7 +851,7 @@
     {
       "canonical": "mexican oregano",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -863,7 +863,7 @@
     {
       "canonical": "fish sauce",
       "qid": "Q545985",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "sauce",
       "originCountry": "China",
       "usda": {
@@ -875,7 +875,7 @@
     {
       "canonical": "crushed tomatoes",
       "qid": "Q96145842",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "preserved food",
       "originCountry": null,
       "usda": {
@@ -887,7 +887,7 @@
     {
       "canonical": "black beans",
       "qid": "Q15062992",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "common bean",
       "originCountry": null,
       "usda": {
@@ -899,7 +899,7 @@
     {
       "canonical": "cider vinegar",
       "qid": "Q618322",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "food",
       "originCountry": null,
       "usda": {
@@ -911,7 +911,7 @@
     {
       "canonical": "dried ancho chile",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -923,7 +923,7 @@
     {
       "canonical": "dried guajillo chile",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -935,7 +935,7 @@
     {
       "canonical": "dried pasilla chile",
       "qid": "Q838835",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "dried fruit",
       "originCountry": null,
       "usda": {
@@ -959,7 +959,7 @@
     {
       "canonical": "milk-free butter",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -971,7 +971,7 @@
     {
       "canonical": "70% dark chocolate",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -983,7 +983,7 @@
     {
       "canonical": "espresso grounds",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1007,7 +1007,7 @@
     {
       "canonical": "egg yolk",
       "qid": "Q181409",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "food ingredient",
       "originCountry": null,
       "usda": {
@@ -1019,7 +1019,7 @@
     {
       "canonical": "white sugar",
       "qid": "Q4409456",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "mixture",
       "originCountry": null,
       "usda": {
@@ -1031,7 +1031,7 @@
     {
       "canonical": "light brown sugar",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1043,7 +1043,7 @@
     {
       "canonical": "vanilla extract",
       "qid": "Q10749869",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "food ingredient",
       "originCountry": null,
       "usda": {
@@ -1055,7 +1055,7 @@
     {
       "canonical": "fine salt",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1067,7 +1067,7 @@
     {
       "canonical": "cocoa powder",
       "qid": "Q1062396",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "food ingredient",
       "originCountry": null,
       "usda": {
@@ -1079,7 +1079,7 @@
     {
       "canonical": "gluten-free flour blend",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1091,7 +1091,7 @@
     {
       "canonical": "gochujang",
       "qid": "Q699637",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "condiment",
       "originCountry": "Korea",
       "usda": {
@@ -1103,7 +1103,7 @@
     {
       "canonical": "white miso",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1115,7 +1115,7 @@
     {
       "canonical": "gochugaru",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1139,7 +1139,7 @@
     {
       "canonical": "pork neck",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1151,7 +1151,7 @@
     {
       "canonical": "dashi powder",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1163,7 +1163,7 @@
     {
       "canonical": "mushroom",
       "qid": "Q654236",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "mushroom",
       "originCountry": null,
       "usda": {
@@ -1175,7 +1175,7 @@
     {
       "canonical": "squash",
       "qid": "Q5339237",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "fruit vegetable",
       "originCountry": null,
       "usda": {
@@ -1187,7 +1187,7 @@
     {
       "canonical": "silken tofu",
       "qid": "Q177378",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "human food",
       "originCountry": "China",
       "usda": {
@@ -1283,7 +1283,7 @@
     {
       "canonical": "smoked streaky bacon",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1295,7 +1295,7 @@
     {
       "canonical": "sweet pointed pepper",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1331,7 +1331,7 @@
     {
       "canonical": "hot green chilli",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1677,6 +1677,102 @@
       }
     },
     {
+      "canonical": "butcher's twine",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 346.0
+      }
+    },
+    {
+      "canonical": "black peppercorns",
+      "qid": "Q110495184",
+      "linkSource": "network",
+      "foodCategory": "peppercorn",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 176.0
+      }
+    },
+    {
+      "canonical": "fennel seeds",
+      "qid": "Q27658833",
+      "linkSource": "network",
+      "foodCategory": "crude drug",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 345.0
+      }
+    },
+    {
+      "canonical": "rosemary sprig",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 131.0
+      }
+    },
+    {
+      "canonical": "sage leaves",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 64.0
+      }
+    },
+    {
+      "canonical": "flat-leaf parsley",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 36.0
+      }
+    },
+    {
+      "canonical": "lemon zest",
+      "qid": "Q206454",
+      "linkSource": "network",
+      "foodCategory": "peel",
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 357.0
+      }
+    },
+    {
+      "canonical": "chilli flakes",
+      "qid": null,
+      "linkSource": "network",
+      "foodCategory": null,
+      "originCountry": null,
+      "usda": {
+        "found": true,
+        "source": "search",
+        "kcalPer100g": 349.0
+      }
+    },
+    {
       "canonical": "dry white wine",
       "qid": null,
       "linkSource": "cache",
@@ -1775,7 +1871,7 @@
     {
       "canonical": "salmon fillet",
       "qid": "Q67994034",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "salmon",
       "originCountry": null,
       "usda": {
@@ -1787,7 +1883,7 @@
     {
       "canonical": "instant dashi granules",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1799,7 +1895,7 @@
     {
       "canonical": "green tea bag",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1811,7 +1907,7 @@
     {
       "canonical": "spinach",
       "qid": "Q81464",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "taxon",
       "originCountry": null,
       "usda": {
@@ -1823,7 +1919,7 @@
     {
       "canonical": "sesame oil",
       "qid": "Q212317",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "vegetable oil",
       "originCountry": null,
       "usda": {
@@ -1835,7 +1931,7 @@
     {
       "canonical": "japanese short-grain rice",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -1847,7 +1943,7 @@
     {
       "canonical": "green onion",
       "qid": "Q27938",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "taxon",
       "originCountry": null,
       "usda": {
@@ -1859,7 +1955,7 @@
     {
       "canonical": "pickled ginger",
       "qid": "Q1494260",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "palate cleanser",
       "originCountry": "Japan",
       "usda": {
@@ -1871,7 +1967,7 @@
     {
       "canonical": "nori",
       "qid": "Q201565",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "organisms known by a particular common name",
       "originCountry": null,
       "usda": {
@@ -1883,7 +1979,7 @@
     {
       "canonical": "toasted sesame seeds",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -2051,7 +2147,7 @@
     {
       "canonical": "ryorishu",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -2063,7 +2159,7 @@
     {
       "canonical": "corn",
       "qid": "Q11575",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "food crop",
       "originCountry": null,
       "usda": {
@@ -2075,7 +2171,7 @@
     {
       "canonical": "nori sheet",
       "qid": null,
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": null,
       "originCountry": null,
       "usda": {
@@ -2087,7 +2183,7 @@
     {
       "canonical": "shichimi togarashi",
       "qid": "Q1148919",
-      "linkSource": "network",
+      "linkSource": "cache",
       "foodCategory": "heptad",
       "originCountry": "Japan",
       "usda": {
@@ -4275,6 +4371,123 @@
         "unit": "handful"
       },
       "grams": null
+    },
+    {
+      "raw": "2kg Skin-on boneless pork belly, in one rectangular piece (ideally not pre-scored, but fine if it is)",
+      "canonical": "pork belly",
+      "category": "meat-poultry",
+      "quantity": {
+        "amount": 2,
+        "unit": "kg"
+      },
+      "grams": 2000.0
+    },
+    {
+      "raw": "24g Fine salt, for the filling (1.2% of meat weight)",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 24,
+        "unit": "g"
+      },
+      "grams": 24.0
+    },
+    {
+      "raw": "4g Fine salt, for the skin",
+      "canonical": "fine salt",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 4,
+        "unit": "g"
+      },
+      "grams": 4.0
+    },
+    {
+      "raw": "Butcher's twine",
+      "canonical": "butcher's twine",
+      "category": "other",
+      "quantity": null,
+      "grams": null
+    },
+    {
+      "raw": "1 tbsp Black peppercorns",
+      "canonical": "black peppercorns",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "2 tsp Fennel seeds",
+      "canonical": "fennel seeds",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 2,
+        "unit": "tsp"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "6 Garlic cloves, finely chopped",
+      "canonical": "garlic",
+      "category": "produce",
+      "quantity": {
+        "amount": 6,
+        "unit": "count"
+      },
+      "grams": 30.0
+    },
+    {
+      "raw": "3 Rosemary sprigs (thyme works as well)",
+      "canonical": "rosemary sprig",
+      "category": "produce",
+      "quantity": {
+        "amount": 3,
+        "unit": "count"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "10 Sage leaves (or 1 tsp dried)",
+      "canonical": "sage leaves",
+      "category": "produce",
+      "quantity": {
+        "amount": 10,
+        "unit": "count"
+      },
+      "grams": 5.0
+    },
+    {
+      "raw": "15g Flat-leaf parsley (½ bunch), chopped",
+      "canonical": "flat-leaf parsley",
+      "category": "produce",
+      "quantity": {
+        "amount": 0.5,
+        "unit": "bunch"
+      },
+      "grams": 15.0
+    },
+    {
+      "raw": "Zest of 2 lemons",
+      "canonical": "lemon zest",
+      "category": "produce",
+      "quantity": {
+        "amount": 2,
+        "unit": "count"
+      },
+      "grams": 10.0
+    },
+    {
+      "raw": "2 tsp Chilli flakes",
+      "canonical": "chilli flakes",
+      "category": "spices-seasonings",
+      "quantity": {
+        "amount": 2,
+        "unit": "tsp"
+      },
+      "grams": 10.0
     },
     {
       "raw": "1.2kg pork shoulder, boneless, cut into 4 large pieces",

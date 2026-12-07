@@ -2713,5 +2713,110 @@
     "quantity_g": 10.0,
     "category": "produce",
     "quantity": null
+  },
+  "2kg Skin-on boneless pork belly, in one rectangular piece (ideally not pre-scored, but fine if it is)": {
+    "name": "pork belly",
+    "quantity_g": 2000.0,
+    "category": "meat-poultry",
+    "quantity": {
+      "amount": 2,
+      "unit": "kg"
+    }
+  },
+  "24g Fine salt, for the filling (1.2% of meat weight)": {
+    "name": "fine salt",
+    "quantity_g": 24.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 24,
+      "unit": "g"
+    }
+  },
+  "4g Fine salt, for the skin": {
+    "name": "fine salt",
+    "quantity_g": 4.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 4,
+      "unit": "g"
+    }
+  },
+  "Butcher's twine": {
+    "name": "butcher's twine",
+    "quantity_g": null,
+    "category": "other",
+    "quantity": null
+  },
+  "1 tbsp Black peppercorns": {
+    "name": "black peppercorns",
+    "quantity_g": 15.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  },
+  "2 tsp Fennel seeds": {
+    "name": "fennel seeds",
+    "quantity_g": 10.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 2,
+      "unit": "tsp"
+    }
+  },
+  "6 Garlic cloves, finely chopped": {
+    "name": "garlic",
+    "quantity_g": 30.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 6,
+      "unit": "count"
+    }
+  },
+  "3 Rosemary sprigs (thyme works as well)": {
+    "name": "rosemary sprig",
+    "quantity_g": 15.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 3,
+      "unit": "count"
+    }
+  },
+  "10 Sage leaves (or 1 tsp dried)": {
+    "name": "sage leaves",
+    "quantity_g": 5.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 10,
+      "unit": "count"
+    }
+  },
+  "15g Flat-leaf parsley (½ bunch), chopped": {
+    "name": "flat-leaf parsley",
+    "quantity_g": 15.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 0.5,
+      "unit": "bunch"
+    }
+  },
+  "Zest of 2 lemons": {
+    "name": "lemon zest",
+    "quantity_g": 10.0,
+    "category": "produce",
+    "quantity": {
+      "amount": 2,
+      "unit": "count"
+    }
+  },
+  "2 tsp Chilli flakes": {
+    "name": "chilli flakes",
+    "quantity_g": 10.0,
+    "category": "spices-seasonings",
+    "quantity": {
+      "amount": 2,
+      "unit": "tsp"
+    }
   }
 }

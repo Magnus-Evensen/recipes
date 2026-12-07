@@ -1967,5 +1967,93 @@
     "saturated_fat_per_100g": null,
     "sodium_mg_per_100g": 2000.0,
     "cholesterol_mg_per_100g": null
+  },
+  "butcher's twine": {
+    "protein_per_100g": 15.4,
+    "fat_per_100g": 1.92,
+    "carbs_per_100g": 69.2,
+    "kcal_per_100g": 346.0,
+    "fibre_per_100g": 3.8,
+    "sugar_per_100g": 26.9,
+    "saturated_fat_per_100g": 0.0,
+    "sodium_mg_per_100g": 2770.0,
+    "cholesterol_mg_per_100g": 0.0
+  },
+  "black peppercorns": {
+    "protein_per_100g": 24.7,
+    "fat_per_100g": 8.24,
+    "carbs_per_100g": 1.18,
+    "kcal_per_100g": 176.0,
+    "fibre_per_100g": 0.0,
+    "sugar_per_100g": 0.0,
+    "saturated_fat_per_100g": 2.94,
+    "sodium_mg_per_100g": 506.0,
+    "cholesterol_mg_per_100g": 71.0
+  },
+  "fennel seeds": {
+    "protein_per_100g": 15.8,
+    "fat_per_100g": 14.9,
+    "carbs_per_100g": 52.3,
+    "kcal_per_100g": 345.0,
+    "fibre_per_100g": 39.8,
+    "sugar_per_100g": null,
+    "saturated_fat_per_100g": 0.48,
+    "sodium_mg_per_100g": 88.0,
+    "cholesterol_mg_per_100g": 0.0
+  },
+  "rosemary sprig": {
+    "protein_per_100g": 3.31,
+    "fat_per_100g": 5.86,
+    "carbs_per_100g": 20.7,
+    "kcal_per_100g": 131.0,
+    "fibre_per_100g": 14.1,
+    "sugar_per_100g": null,
+    "saturated_fat_per_100g": 2.84,
+    "sodium_mg_per_100g": 26.0,
+    "cholesterol_mg_per_100g": 0.0
+  },
+  "sage leaves": {
+    "protein_per_100g": 9.4,
+    "fat_per_100g": 1.4,
+    "carbs_per_100g": 8.28,
+    "kcal_per_100g": 64.0,
+    "fibre_per_100g": 2.0,
+    "sugar_per_100g": null,
+    "saturated_fat_per_100g": null,
+    "sodium_mg_per_100g": 9.0,
+    "cholesterol_mg_per_100g": 0.0
+  },
+  "flat-leaf parsley": {
+    "protein_per_100g": 2.97,
+    "fat_per_100g": 0.79,
+    "carbs_per_100g": 6.33,
+    "kcal_per_100g": 36.0,
+    "fibre_per_100g": 3.3,
+    "sugar_per_100g": 0.85,
+    "saturated_fat_per_100g": 0.132,
+    "sodium_mg_per_100g": 56.0,
+    "cholesterol_mg_per_100g": 0.0
+  },
+  "lemon zest": {
+    "protein_per_100g": 14.3,
+    "fat_per_100g": 25.0,
+    "carbs_per_100g": 10.7,
+    "kcal_per_100g": 357.0,
+    "fibre_per_100g": 3.6,
+    "sugar_per_100g": 10.7,
+    "saturated_fat_per_100g": 17.9,
+    "sodium_mg_per_100g": 500.0,
+    "cholesterol_mg_per_100g": 36.0
+  },
+  "chilli flakes": {
+    "protein_per_100g": 8.95,
+    "fat_per_100g": 0.46,
+    "carbs_per_100g": 83.3,
+    "kcal_per_100g": 349.0,
+    "fibre_per_100g": 9.2,
+    "sugar_per_100g": 37.4,
+    "saturated_fat_per_100g": 0.078,
+    "sodium_mg_per_100g": 21.0,
+    "cholesterol_mg_per_100g": 0.0
   }
 }

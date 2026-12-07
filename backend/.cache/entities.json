@@ -1291,5 +1291,34 @@
     "food_category": "heptad",
     "origin_country": "Japan",
     "dietary_flags": []
-  }
+  },
+  "butcher's twine": null,
+  "black peppercorns": {
+    "qid": "Q110495184",
+    "uri": "http://www.wikidata.org/entity/Q110495184",
+    "label": "black peppercorns",
+    "food_category": "peppercorn",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "fennel seeds": {
+    "qid": "Q27658833",
+    "uri": "http://www.wikidata.org/entity/Q27658833",
+    "label": "fennel fruit",
+    "food_category": "crude drug",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "rosemary sprig": null,
+  "sage leaves": null,
+  "flat-leaf parsley": null,
+  "lemon zest": {
+    "qid": "Q206454",
+    "uri": "http://www.wikidata.org/entity/Q206454",
+    "label": "lemon zest",
+    "food_category": "peel",
+    "origin_country": null,
+    "dietary_flags": []
+  },
+  "chilli flakes": null
 }

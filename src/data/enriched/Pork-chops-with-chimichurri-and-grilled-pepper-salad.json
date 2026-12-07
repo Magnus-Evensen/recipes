@@ -178,13 +178,14 @@
   ],
   "steps": [
     {
-      "refs": []
-    },
-    {
       "refs": [
         {
           "line": 1,
           "phrase": "salt"
+        },
+        {
+          "line": 0,
+          "phrase": "pork"
         },
         {
           "line": 2,
@@ -199,7 +200,7 @@
       "refs": [
         {
           "line": 0,
-          "phrase": "the meat"
+          "phrase": "meat"
         }
       ]
     },
@@ -215,7 +216,7 @@
       "refs": [
         {
           "line": 3,
-          "phrase": "the bell peppers"
+          "phrase": "bell peppers"
         }
       ]
     },
@@ -223,23 +224,19 @@
       "refs": [
         {
           "line": 3,
-          "phrase": "the peppers"
+          "phrase": "peppers"
         }
       ]
     },
     {
       "refs": [
-        {
-          "line": 3,
-          "phrase": "the peppers"
-        },
         {
           "line": 4,
-          "phrase": "the salad"
+          "phrase": "salad"
         },
         {
           "line": 6,
-          "phrase": "the onion"
+          "phrase": "onion"
         }
       ]
     },
@@ -247,7 +244,7 @@
       "refs": [
         {
           "line": 5,
-          "phrase": "the pine nuts"
+          "phrase": "pine nuts"
         }
       ]
     },
@@ -255,7 +252,7 @@
       "refs": [
         {
           "line": 3,
-          "phrase": "the peppers"
+          "phrase": "peppers"
         }
       ]
     },
@@ -263,7 +260,7 @@
       "refs": [
         {
           "line": 7,
-          "phrase": "the balsamic vinegar"
+          "phrase": "balsamic vinegar"
         },
         {
           "line": 8,
@@ -275,7 +272,7 @@
       "refs": [
         {
           "line": 9,
-          "phrase": "the parsley"
+          "phrase": "parsley"
         },
         {
           "line": 10,
@@ -291,10 +288,10 @@
       "refs": [
         {
           "line": 13,
-          "phrase": "the oregano"
+          "phrase": "oregano"
         },
         {
-          "line": 15,
+          "line": 8,
           "phrase": "salt and pepper"
         }
       ]
