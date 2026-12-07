@@ -2,7 +2,7 @@
 dish: Porchetta
 slug: porchetta
 origin: Central Italy — Ariccia (Castelli Romani, Lazio), Umbria, Marche, Abruzzo
-status: researched
+status: graduated
 researched: 2026-12-04
 ---
 
@@ -123,6 +123,25 @@ frozen porchetta as panino filling, not as a roast.
 **Before this file:** Magnus has made the Not Another Cooking Show porchetta (all-belly, hot start)
 and was very happy with it. That makes it the known-good baseline. Test 1 starts from it and moves
 it toward the tradition rather than starting over.
+
+**2026-12-05 — test 1** (cooked as the main for the Northern Italian winter feast, 6 meat-eaters).
+NACS-based all-belly roll, 2 kg. What was different from the base recipe:
+
+- **Cut:** Danish *ribbensteg*, scored right down to the meat (no unscored belly to be had). It
+  was rolled so the scores ran around the roll, with the twine sitting in the grooves.
+- **Drying:** one night only (~17 h), plus salt on the skin and a hairdryer on cool before
+  roasting. No baking powder.
+- **Roast:** low first (160 °C fan, ~2½ h, to about 85 °C), then a 240 °C fan blast. That's the
+  majority order, not NACS's hot start. Magnus chose it as the better route to crisp skin.
+- **Seasoning:** 6 garlic cloves (NACS felt a bit too garlicky), thyme instead of rosemary,
+  dried sage, the NACS parsley and lemon zest plus chilli.
+- **Salt:** 1.3% inside + 0.2% on the skin as cooked.
+
+**Graduated 2026-12-07.** The published version keeps the low-then-hot roast and sets the salt
+at 1.2% inside + 0.2% skin (1.4% total). It goes back to rosemary (thyme as an alternative), drops
+the oregano, and uses a mortar for the filling. Magnus's notes from the cook: cooking time is
+forgiving, since the belly gets more tender rather than drier; one long piece of twine holds the
+roll better than single ties; and it's best warm.
 
 ---
 
