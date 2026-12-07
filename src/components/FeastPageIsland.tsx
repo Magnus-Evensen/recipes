@@ -19,6 +19,8 @@ export interface FeastDish {
   /** Flat string array; lines ending with ":" are section headers */
   ingredients: string[];
   steps: string[];
+  /** Section heading opening each step, index-aligned (null: none) */
+  headings: (string | null)[];
   note: string[];
 }
 
@@ -36,6 +38,8 @@ export interface FeastPageProps {
   dishes: FeastDish[];
   /** The day's plan: numbered steps from the feast body */
   plan: string[];
+  /** Section heading opening each plan step, index-aligned (null: none) */
+  planHeadings: (string | null)[];
   /** Closing note paragraphs after the plan (empty when none) */
   note: string[];
   basePath: string;
@@ -44,7 +48,7 @@ export interface FeastPageProps {
 // ── Page ──────────────────────────────────────────────────────────────────────
 
 export function FeastPageIsland({
-  title, slug, intro, cuisine, season, cooked, servings, image, tags, dishes, plan, note, basePath,
+  title, slug, intro, cuisine, season, cooked, servings, image, tags, dishes, plan, planHeadings, note, basePath,
 }: FeastPageProps) {
   const [planDone, togglePlan] = useCompleted();
   const courses = useMemo(() => groupByCourse(dishes), [dishes]);
@@ -123,6 +127,7 @@ export function FeastPageIsland({
             {/* Plain prose: the plan's "4 hours before…" are clock offsets, not timers */}
             <StepList
               steps={plan.map((text) => [{ type: 'text', text }])}
+              headings={planHeadings}
               completed={planDone}
               onNumberClick={togglePlan}
             />
@@ -182,7 +187,7 @@ function DishSection({ dish, timerKey, first }: { dish: FeastDish; timerKey: str
         <IngredientPlate ingredients={dish.ingredients} servings={servings} setServings={setServings} ratio={ratio} />
         <div>
           <p style={{ ...EYEBROW, marginBottom: 'var(--space-xl)' }}>Instructions</p>
-          <StepList steps={segments} completed={completed} onNumberClick={toggleStep} timers={timers} />
+          <StepList steps={segments} headings={dish.headings} completed={completed} onNumberClick={toggleStep} timers={timers} />
           <ClosingNote paragraphs={dish.note} />
         </div>
       </div>

@@ -24,8 +24,8 @@ const d = recipe.data;
 // Ingredients: the content schema already normalises string input to string[]
 const ingredients: string[] = d.ingredients ?? [];
 
-// Steps + closing note: parse numbered list items and trailing prose from the raw markdown body
-const { steps, note } = splitBody(recipe.body);
+// Steps (+ section headings) + closing note: parse numbered list items and trailing prose from the raw markdown body
+const { steps, headings, note } = splitBody(recipe.body);
 
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
 
@@ -56,6 +56,7 @@ const journalEntries =
     tags={d.tags ?? []}
     ingredients={ingredients}
     steps={steps}
+    stepHeadings={headings}
     note={note}
     nutrition={nutrition}
     enrichedSteps={enrichedSteps}

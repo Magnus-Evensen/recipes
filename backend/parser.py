@@ -8,12 +8,24 @@ from backend.models import Recipe
 
 _STEP_SPLIT = re.compile(r"\n(?=\d+\.)")
 _STEP_PREFIX = re.compile(r"^\d+\.\s*")
+# a lone, non-numbered "Heading:" line right before a numbered step (section header)
+_STEP_HEADING = re.compile(r"(?:^|\n\s*\n)\s*([^\s\d][^\n]*):\s*$")
 
 
 def parse_steps(body: str) -> List[str]:
-    """Numbered steps from a recipe body — MUST mirror the frontend split in
-    src/pages/recipes/[slug].astro exactly, or exported refs misalign."""
-    return [s for s in (_STEP_PREFIX.sub("", c).strip() for c in _STEP_SPLIT.split(body)) if s]
+    """Numbered steps from a recipe body, section headings dropped — MUST mirror
+    splitBody in src/lib/recipeBody.mjs exactly, or exported refs misalign."""
+    chunks = _STEP_SPLIT.split(body)
+    steps: List[str] = []
+    for i, chunk in enumerate(chunks):
+        # a heading trailing any chunk but the last opens the next step's section
+        m = _STEP_HEADING.search(chunk) if i < len(chunks) - 1 else None
+        if m:
+            chunk = chunk[: m.start()]
+        step = _STEP_PREFIX.sub("", chunk).strip()
+        if step:
+            steps.append(step)
+    return steps
 
 
 def _clean_ingredient_lines(raw) -> Tuple[List[str], List[Optional[str]]]:

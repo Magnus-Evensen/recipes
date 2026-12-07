@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 
 from backend.models import Recipe
-from backend.parser import load_all_recipes, parse_recipe
+from backend.parser import load_all_recipes, parse_recipe, parse_steps
 
 RECIPES_DIR = Path(__file__).parents[2] / "src" / "content" / "recipes"
 
@@ -204,3 +204,13 @@ def test_total_time_derived_from_prep_and_cook(tmp_path):
 def test_total_time_none_when_absent(tmp_path):
     path = write_recipe(tmp_path, "r", "title: T\ncuisine: c\n")
     assert parse_recipe(path).total_time_minutes is None
+
+
+def test_parse_steps_drops_section_headings():
+    # mirrors scripts/recipeBody.test.mjs — refs are index-aligned with the frontend
+    body = "Filling:\n\n1. Toast\n\n2. Grind\n\nPrepping the meat:\n\n3. Roll\n\nCooking (2 h):\n\n4. Roast\n\nServe warm.\n"
+    assert parse_steps(body) == ["Toast", "Grind", "Roll", "Roast\n\nServe warm."]
+
+
+def test_parse_steps_keeps_colon_ending_step():
+    assert parse_steps("1. Make the dressing:\n2. Toss\n") == ["Make the dressing:", "Toss"]

@@ -1,5 +1,5 @@
 // Shared pieces of the recipe format — used by the recipe page and the feast page.
-import { useState, useRef, useEffect } from 'react';
+import { Fragment, useState, useRef, useEffect } from 'react';
 import type { CSSProperties, Dispatch, ReactNode, Ref, SetStateAction } from 'react';
 import { ChefHat, ArrowLeft, Check, Minus, Plus } from 'lucide-react';
 import { scaleIngredient } from '../lib/quantity.mjs';
@@ -378,9 +378,11 @@ export interface StepSegment { type: string; text: string; minutes?: number }
 
 /** Numbered, check-off steps. Timer segments become tap-to-start countdowns
     when `timers` is passed; without it every segment renders as plain prose. */
-export function StepList({ steps, completed, onNumberClick, timers, armed = false, liRef, renderAfter }: {
+export function StepList({ steps, headings, completed, onNumberClick, timers, armed = false, liRef, renderAfter }: {
   /** Segments per step (plain steps: one text segment each) */
   steps: StepSegment[][];
+  /** Section heading opening each step, index-aligned (null: none) — see lib/recipeBody.mjs */
+  headings?: (string | null)[];
   completed: Set<number>;
   onNumberClick: (i: number) => void;
   timers?: ReturnType<typeof useStepTimers>;
@@ -394,11 +396,19 @@ export function StepList({ steps, completed, onNumberClick, timers, armed = fals
     <ol style={{ listStyle: 'none', padding: 0, margin: 0 }}>
       {steps.map((segments, i) => {
         const done = completed.has(i);
+        const heading = headings?.[i];
+        // Hairline between steps; a section opens with space + its heading instead
+        const ruled = i > 0 && !heading;
         return (
+          <Fragment key={i}>
+          {heading && (
+            <li role="presentation" style={{ marginTop: i === 0 ? 0 : 'var(--space-3xl)' }}>
+              <h3 style={{ ...EYEBROW, color: 'var(--color-ink-muted)', margin: 0 }}>{heading}</h3>
+            </li>
+          )}
           <li
-            key={i}
             ref={liRef && ((el) => { liRef(i, el); })}
-            style={{ display: 'flex', gap: 'var(--space-lg)', paddingTop: i === 0 ? 0 : 'var(--space-lg)', borderTop: i === 0 ? 'none' : '1px solid var(--color-hairline)', marginTop: i === 0 ? 0 : 'var(--space-lg)' }}
+            style={{ display: 'flex', gap: 'var(--space-lg)', paddingTop: ruled ? 'var(--space-lg)' : 0, borderTop: ruled ? '1px solid var(--color-hairline)' : 'none', marginTop: ruled ? 'var(--space-lg)' : heading ? 'var(--space-md)' : 0 }}
           >
             <button
               onClick={() => onNumberClick(i)}
@@ -466,6 +476,7 @@ export function StepList({ steps, completed, onNumberClick, timers, armed = fals
               {renderAfter?.(i)}
             </div>
           </li>
+          </Fragment>
         );
       })}
     </ol>

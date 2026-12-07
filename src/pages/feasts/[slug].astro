@@ -17,7 +17,7 @@ const d = feast.data;
 const paragraphs = (text = "") => text.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
 
 // The body is the day's plan (numbered) + a closing note, same shape as a recipe body
-const { steps: plan, note } = splitBody(feast.body);
+const { steps: plan, headings: planHeadings, note } = splitBody(feast.body);
 
 // Each dish is a small recipe: its steps parse like a recipe body too
 const dishes = d.dishes.map((dish) => {
@@ -31,6 +31,7 @@ const dishes = d.dishes.map((dish) => {
     marinadeTimeMinutes: dish.marinadeTimeMinutes ?? null,
     ingredients: dish.ingredients,
     steps: body.steps,
+    headings: body.headings,
     note: [...body.note, ...paragraphs(dish.note)],
   };
 });
@@ -52,6 +53,7 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
     tags={d.tags}
     dishes={dishes}
     plan={plan}
+    planHeadings={planHeadings}
     note={note}
     basePath={basePath}
     client:load

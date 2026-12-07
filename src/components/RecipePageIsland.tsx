@@ -39,6 +39,8 @@ export interface RecipePageProps {
   ingredients: string[];
   /** Plain-text steps, one per array entry */
   steps: string[];
+  /** Section heading opening each step, index-aligned (null: none) */
+  stepHeadings?: (string | null)[];
   /** Closing note paragraphs after the last step (empty when none) */
   note?: string[];
   /** Per-serving macros from the KG export; null when not in the graph */
@@ -57,7 +59,7 @@ export interface RecipePageProps {
 export function RecipePageIsland({
   title, slug, intro, cuisine, totalTimeMinutes, prepTimeMinutes, cookTimeMinutes, marinadeTimeMinutes,
   servings: defaultServings,
-  image, foodType, tags, ingredients, steps, note = [], nutrition, enrichedSteps, enrichedIngredients, journal, basePath,
+  image, foodType, tags, ingredients, steps, stepHeadings, note = [], nutrition, enrichedSteps, enrichedIngredients, journal, basePath,
 }: RecipePageProps) {
   const [servings, setServings] = useState(defaultServings);
 
@@ -368,6 +370,7 @@ export function RecipePageIsland({
 
             <StepList
               steps={stepSegments}
+              headings={stepHeadings}
               completed={completed}
               onNumberClick={(i) => {
                 if (annotate.mode === 'arm') setAnnotate({ mode: 'compose', anchor: { type: 'step', n: i + 1 } });
