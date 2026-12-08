@@ -214,3 +214,8 @@ def test_parse_steps_drops_section_headings():
 
 def test_parse_steps_keeps_colon_ending_step():
     assert parse_steps("1. Make the dressing:\n2. Toss\n") == ["Make the dressing:", "Toss"]
+
+
+def test_parse_steps_keeps_line_breaks():
+    body = "1. Make the filling.\nFor the mortar: smash.\n\n2. Roll\n"
+    assert parse_steps(body) == ["Make the filling.\nFor the mortar: smash.", "Roll"]

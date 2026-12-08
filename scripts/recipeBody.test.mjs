@@ -42,3 +42,8 @@ test('a step ending in a colon keeps its text when no blank line precedes it', (
   assert.deepEqual(r.steps, ['Make the dressing:', 'Toss']);
   assert.deepEqual(r.headings, [null, null]);
 });
+
+test('line breaks inside a step are kept', () => {
+  const r = splitBody('1. Make the filling.\nFor the mortar: smash.\nFor a knife: chop.\n\n2. Roll\n');
+  assert.deepEqual(r.steps, ['Make the filling.\nFor the mortar: smash.\nFor a knife: chop.', 'Roll']);
+});

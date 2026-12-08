@@ -32,7 +32,8 @@ def link_steps(
     if not steps:
         return []
     user = "INGREDIENTS:\n" + "\n".join(f"{i}: {ing}" for i, ing in enumerate(ingredients))
-    user += "\n\nSTEPS:\n" + "\n".join(f"{i}: {s}" for i, s in enumerate(steps))
+    # one line per step: line breaks inside a step would blur the numbering
+    user += "\n\nSTEPS:\n" + "\n".join(f"{i}: {' '.join(s.split())}" for i, s in enumerate(steps))
     response = client.chat.completions.create(
         model=get_model(),
         messages=[

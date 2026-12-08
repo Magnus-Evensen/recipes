@@ -432,6 +432,7 @@ export function StepList({ steps, headings, completed, onNumberClick, timers, ar
             <div style={{ flex: 1, minWidth: 0 }}>
               <p style={{
                 margin: 0, lineHeight: 1.7,
+                whiteSpace: 'pre-line', /* keep the line breaks written inside a step */
                 fontFamily: SERIF,
                 fontSize: 'var(--text-body)',
                 color: done ? 'var(--color-ink-muted)' : 'var(--color-ink)',
