@@ -34,7 +34,13 @@ Filling:
 
 1. Toast the peppercorns and fennel seeds in a dry pan until fragrant, then grind them in a mortar
 
-2. The filling can be made in a mortar or a food processor (chopping with a knife also works, but takes longer). We prefer a mortar, as we think it brings out more flavour. For the mortar: smash the garlic first with the salt and ground spices, then add the herbs and lemon zest, and smash until it comes together, the leaves are broken up and no large pieces of anything remain. For a food processor: throw everything in and blitz until it is a coarse, dry paste. For a knife: roughly chop everything, then go over it all combined with the knife so it mixes well
+2. The filling can be made in a mortar or a food processor (chopping with a knife also works, but takes longer). We prefer a mortar, as we think it brings out more flavour. 
+
+For the mortar: smash the garlic first with the salt and ground spices, then add the herbs and lemon zest, and smash until it comes together, the leaves are broken up and no large pieces of anything remain. 
+
+For a food processor: throw everything in and blitz until it is a coarse, dry paste. 
+
+For a knife: roughly chop everything, then go over it all combined with the knife so it mixes well
 
 Prepping the meat:
 
