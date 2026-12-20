@@ -1,0 +1,24 @@
+/* Only the unselected alternatives live in the review frame. */
+astro-dev-toolbar { display: none; }
+html:root[data-nav=links] { --header-h: 77px; }
+[data-nav=links] .header-inner .menu-toggle { display: none; }
+[data-nav=links] .header-inner .nav { display: flex; position: static; padding: 0; border: none; }
+[data-nav=links] .header-inner .brand { height: 34px; margin: auto; padding-top: 6px; }
+.rp-cooking { scroll-margin-top: var(--header-h); }
+[data-recipe=stacked] .rp-cooking .rp-tabs { display: none; }
+[data-recipe=stacked] .rp-cooking .rp-columns :is(.rp-plate,.rp-steps,.rp-nutrition) { display: block !important; }
+[data-home=compact] .hm-cover-hero { min-height: 0; padding-block: 30px 18px; }
+[data-home=compact] .hm-cover-content { display: grid; grid-template-columns: 1fr 25%; text-align: left; align-items: center; }
+[data-home=compact] .hm-cover-content > .hm-eyebrow { margin-bottom: 8px !important; }
+[data-home=compact] .hm-cover-content h1 { font-size: clamp(24px,6.9vw,34px); }
+[data-home=compact] .hm-original-pot { width: 100%; margin: 0; grid-column: 2; grid-row: 1 / 3; }
+[data-home=compact] .hm-turn-page { display: none; }
+[data-home=compact] .hm-cover-season { grid-column: 1/-1; max-width: none; margin: 18px 0 0 !important; font-size: 15px; }
+[data-home=compact] .hm-cover-season > span { display: inline; margin-right: 9px; color: #606742; }
+html[data-cards]:not([data-cards=grid]) :is(.cpi-grid,.recipe-grid) { grid-template-columns: minmax(0,1fr); }
+[data-cards=large] .recipe-card h3 { font-size: var(--text-card) !important; }
+[data-cards=large] .recipe-card > :first-child > * { aspect-ratio: 1.5; }
+[data-cards=list] .recipe-card { display: grid !important; grid-template-columns: 27% minmax(0,1fr); gap: 16px; align-items: center; }
+[data-cards=list] .recipe-card > :last-child { padding-top: 0 !important; }
+[data-cards=list] .recipe-card > :first-child > * { aspect-ratio: 1; }
+[data-planner=stacked] .mp-week .mp-day { flex-direction: column; gap: 4px !important; }

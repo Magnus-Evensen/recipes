@@ -1,3 +1,4 @@
+import { useMobileLayout } from './useMobileLayout';
 import { ArrowRight, ArrowDown } from 'lucide-react';
 import { useEffect, useId, useRef, useState, type MouseEvent } from 'react';
 import { seasonalFor } from '../data/seasonal';
@@ -17,6 +18,7 @@ function OriginalPot({svg}:{svg:string}) {
 function duration(n:number|null) {return n==null?'Time varies':n<60?`${n} min`:`${Math.floor(n/60)} hr${n%60?` ${n%60} min`:''}`;}
 
 export function HomePage({recipes,cuisines,countries,regions,basePath,potSvg,initialCalendar}:Props) {
+  const mobile = useMobileLayout();
   const [ready,setReady]=useState(false);
   const [calendar,setCalendar]=useState(initialCalendar);
   const [query,setQuery]=useState('');
@@ -64,7 +66,7 @@ export function HomePage({recipes,cuisines,countries,regions,basePath,potSvg,ini
         <p className="hm-cover-season"><span>In season</span>{seasonal.join(' · ')}</p>
         <a className="hm-turn-page" href="#recipe-search" onClick={turnPage}>Turn the page <span aria-hidden="true"><ArrowDown className="site-arrow" size={16}/></span></a>
       </div></section>
-      <section className="hm-search-section hm-wrap" id="recipe-search"><div className="hm-search-line"><label htmlFor="hm-search"><span aria-hidden="true">⌕</span><input id="hm-search" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search for a recipe, ingredient or cuisine..." aria-controls="hm-search-results"/></label><span className="hm-book-count">{recipes.length} recipes</span></div>{query.trim()&&<div className="hm-search-results" id="hm-search-results"><p role="status">{searchResults.length} recipes for “{query}” <button className="hm-text-button" onClick={()=>setQuery('')}>Clear search</button></p>{searchResults.length?searchResults.map(r=>recipeRow(r)):<p>Nothing matches this search yet</p>}</div>}</section>
+      <section className="hm-search-section hm-wrap" id="recipe-search"><div className="hm-search-line"><label htmlFor="hm-search"><span aria-hidden="true">⌕</span><input id="hm-search" type="search" value={query} onChange={e=>setQuery(e.target.value)} aria-label="Search recipes" placeholder={mobile ? 'Recipe, ingredient or cuisine…' : 'Search for a recipe, ingredient or cuisine...'} aria-controls="hm-search-results"/></label><span className="hm-book-count">{recipes.length} recipes</span></div>{query.trim()&&<div className="hm-search-results" id="hm-search-results"><p role="status">{searchResults.length} recipes for “{query}” <button className="hm-text-button" onClick={()=>setQuery('')}>Clear search</button></p>{searchResults.length?searchResults.map(r=>recipeRow(r)):<p>Nothing matches this search yet</p>}</div>}</section>
         <div className="hm-wrap hm-lower-grid" id="recent-recipes"><section className="hm-recent hm-section"><div className="hm-section-top"><div><p className="hm-eyebrow">new recipes</p><h2>Recently added</h2></div></div>{recipes.slice(0,3).map((r,i)=>recipeRow(r,i))}<a className="hm-link" href={`${basePath}/recipes`}>all recipes <ArrowRight className="site-arrow" size={13} aria-hidden="true"/></a></section>
           <section className="hm-editorial hm-section" data-testid="recommendations" data-kind={recommendations.kind}><div className="hm-section-top"><p className="hm-eyebrow">{['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][calendar.weekday]} · {recommendations.season}</p></div><h2>{recommendations.title}</h2><p>{recommendations.description}</p><div className="hm-day-recipes">{recommendations.recipes.map((r:Recipe)=><a href={href(r)} key={r.id} onClick={e=>pick(e,r)}><span>{r.title}<small>{duration(r.minutes)}{r.marinade?` + ${duration(r.marinade)} marinating`:''}</small></span><span aria-hidden="true"><ArrowRight className="site-arrow" size={16}/></span></a>)}</div>{!recommendations.recipes.length&&<p>No recipes fit this selection yet. <a className="hm-link" href={`${basePath}/recipes`}>Browse the cookbook <ArrowRight className="site-arrow" size={13} aria-hidden="true"/></a></p>}</section></div>
 

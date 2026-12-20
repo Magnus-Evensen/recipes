@@ -35,3 +35,14 @@ export function jumpToTop() {
   window.scrollTo(0, 0);
   startSmoothScroll();
 }
+
+// A recipe panel swap changes the scroll range. Cancel any wheel glide and
+// restore the new panel's reading position before the next paint.
+export function jumpToPosition(top: number) {
+  if (!lenis) {
+    window.scrollTo({ top, behavior: 'instant' });
+    return;
+  }
+  lenis.resize();
+  lenis.scrollTo(top, { immediate: true, force: true });
+}

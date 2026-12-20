@@ -1,3 +1,4 @@
+import { RecipeSections } from './RecipeSections';
 import { useState, useRef, useLayoutEffect, useMemo } from 'react';
 import { Pencil } from 'lucide-react';
 import { workBack, formatClock } from '../lib/recipeTime.mjs';
@@ -179,7 +180,7 @@ export function RecipePageIsland({
   );
 
   return (
-    <div style={{ minHeight: '100vh', backgroundColor: 'var(--color-paper)', paddingTop: '60px' }}>
+    <div className="rp-page" style={{ minHeight: '100vh', backgroundColor: 'var(--color-paper)', paddingTop: '60px' }}>
       <style>{`${STEP_CSS}
         /* Kitchen-journal marginalia: right-gutter rail on wide screens, tucked inline below */
         .rp-margin { display: none; }
@@ -265,10 +266,11 @@ export function RecipePageIsland({
 
         {annotate.mode === 'compose' && annotate.anchor.type === 'top' && composeForm}
 
-        <div ref={contentRef} style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: 'var(--space-3xl)', alignItems: 'start', position: 'relative' }}>
+        <RecipeSections>
+        <div className="rp-columns" ref={contentRef} style={{ display: 'grid', gridTemplateColumns: '1fr 2fr', gap: 'var(--space-3xl)', alignItems: 'start', position: 'relative' }}>
 
           {/* Left column: ingredients + nutrition */}
-          <div>
+          <div className="rp-sides">
             {/* Ingredients — the printed plate (servings stepper lives on it) */}
             <IngredientPlate
               ingredients={ingredients}
@@ -285,7 +287,7 @@ export function RecipePageIsland({
 
             {/* Nutrition — per-serving macros from the KG export (estimated).
                 Per-serving values don't change with the servings stepper. */}
-            <div>
+            <div className="rp-nutrition">
               <p style={{ ...EYEBROW, marginBottom: 'var(--space-sm)' }}>Nutrition</p>
               <hr style={HAIRLINE} />
               {(nutrition
@@ -319,7 +321,7 @@ export function RecipePageIsland({
           </div>
 
           {/* Steps */}
-          <div>
+          <div className="rp-steps">
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 'var(--space-xl)' }}>
               <p style={{ ...EYEBROW, margin: 0 }}>Instructions</p>
 
@@ -421,6 +423,7 @@ export function RecipePageIsland({
             </div>
           )}
         </div>
+        </RecipeSections>
       </div>
     </div>
   );

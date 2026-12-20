@@ -62,6 +62,7 @@ const FACET_NUM: React.CSSProperties = {
 export function CollectionPlannerIsland({ recipes, basePath, previewLimit, viewAllHref, facets, nlpApiUrl }: Props) {
   const [collectionQuery, setCollectionQuery] = useState('');
   const [cuisineFilter, setCuisineFilter] = useState<string | null>(null);
+  const [showFilters, setShowFilters] = useState(false);
   const [filterOpen, setFilterOpen] = useState(false);
   const [armedDay, setArmedDay] = useState<string | null>(null);
 
@@ -241,7 +242,7 @@ export function CollectionPlannerIsland({ recipes, basePath, previewLimit, viewA
           )}
 
           {/* Search + cuisine filter */}
-          <div style={{ display: 'flex', gap: 'var(--space-xs)', marginBottom: 'var(--space-xs)', alignItems: 'stretch' }}>
+          <div className="cpi-search" style={{ display: 'flex', gap: 'var(--space-xs)', marginBottom: 'var(--space-xs)', alignItems: 'stretch' }}>
             <div style={{ position: 'relative', flex: 1 }}>
               <Search
                 size={13}
@@ -312,7 +313,13 @@ export function CollectionPlannerIsland({ recipes, basePath, previewLimit, viewA
 
           {/* Facet controls — dietary toggles + numeric bounds */}
           {facets && (
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-md)', alignItems: 'baseline', margin: '0 0 var(--space-sm)' }}>
+            <button type="button" className="cpi-toggle" aria-expanded={showFilters}
+              aria-controls="collection-filters" onClick={() => setShowFilters(open => !open)}>
+              {showFilters ? '− Hide filters' : '+ Filters'}
+            </button>
+          )}
+          {facets && (
+            <div id="collection-filters" className="cpi-filters" style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-md)', alignItems: 'baseline', margin: '0 0 var(--space-sm)' }}>
               <div style={{ display: 'flex', gap: 'var(--space-sm)', alignItems: 'baseline' }}>
                 {([['', 'All'], ['vegetarian', 'Vegetarian'], ['vegan', 'Vegan']] as [string, string][]).map(([val, label]) => (
                   <button
@@ -368,7 +375,7 @@ export function CollectionPlannerIsland({ recipes, basePath, previewLimit, viewA
             {collectionRecipes.length} recipe{collectionRecipes.length !== 1 ? 's' : ''}
             {armedDay
               ? <> · <span style={{ color: 'var(--color-oxblood)' }}>click a recipe to add to {armedDay}</span></>
-              : ' · click to open · drag to plan'
+              : <span className="cpi-drag-hint"> · click to open · drag to plan</span>
             }
             {previewLimit && !searchActive && collectionRecipes.length > previewLimit && (
               <> · showing {previewLimit} of {collectionRecipes.length}</>

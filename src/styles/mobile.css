@@ -1,0 +1,139 @@
+/* Loaded at the planner drawer breakpoint by BaseLayout. */
+html:root {
+  --gutter: clamp(16px, 5vw, 24px);
+  --header-h: 53px;
+  --space-lg: var(--gutter);
+  --space-2xl: 32px;
+  --space-3xl: 40px;
+  --space-4xl: 56px;
+}
+main { overflow-wrap: anywhere; }
+main input, main textarea { min-width: 0; max-width: 100%; font-size: 16px !important; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+body .site-header { background: var(--color-paper); }
+.site-header .header-inner { flex-wrap: wrap; padding: 0 var(--gutter); gap: 0; }
+.header-inner .brand { display: flex; align-items: center; height: 52px; font-size: clamp(14px,4.3vw,18px); }
+.header-inner .menu-toggle[aria-expanded] { display: block; color: var(--color-oxblood); height: 48px; font-size: 16px; word-spacing: 3px; }
+.header-inner .nav { width: 100%; gap: 6px; justify-content: space-between; }
+.header-inner .nav a { display: grid; align-items: center; min-height: 42px; font-size: clamp(14px,4vw,16px); color: #51563f; }
+.header-inner .nav a[aria-current], .header-inner .nav a:hover { color: var(--color-oxblood); text-decoration: underline; text-underline-offset: 6px; }
+.menu-toggle[aria-expanded] + .nav { position: absolute; inset: 100% 0 auto; background: var(--color-paper); padding: 0 var(--gutter) 6px; border-bottom: 1px solid var(--color-hairline); }
+.menu-toggle[aria-expanded=false] + .nav { display: none; }
+.footer-links > :first-child { width: 100%; }
+.footer-links > :nth-child(2) { display: none; }
+.footer .footer-links { gap: 4px 14px; font-size: 15px; }
+main > div:has(> .section-tick) { padding-top: 32px !important; }
+
+/* Recipe and feast openers */
+.rp-page, .fp-page { padding-top: 0 !important; }
+.rp-page .rp-hero { min-height: 0 !important; }
+.rp-hero > :first-child { padding-block: 20px 16px !important; }
+.rp-hero > :first-child a { margin-bottom: 12px !important; }
+.rp-hero h1 { font-size: clamp(30px,8.8vw,40px) !important; text-wrap: balance; }
+/* Feasts keep the full first-screen opener. The image takes all the
+   space between the title and metadata, including when it's a placeholder. */
+.fp-page .rp-hero { min-height: calc(100svh - var(--header-h)) !important; }
+.fp-page .rp-photo { min-height: 160px !important; }
+.rp-page .rp-photo { flex: none !important; height: clamp(145px, min(68vw, 33svh), 300px); }
+.rp-page .rp-photo:not(:has(img)) { height: 90px; }
+.rp-meta { display: grid !important; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px 6px !important; padding-block: 16px !important; align-items: start !important; }
+.rp-meta:has(> div:nth-child(5)),
+.rp-meta:not(:has(> div:nth-child(4))) { grid-template-columns: repeat(3,minmax(0,1fr)); }
+@media (max-width: 360px) {
+  .rp-meta:has(> div:nth-child(4)):not(:has(> div:nth-child(5))) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+.rp-meta > div > p:first-child { font-size: 11px !important; letter-spacing: .13em !important; margin: 0 !important; }
+.rp-meta > div > p:last-child { font-size: 17px !important; line-height: 1.35; }
+.rp-meta > p { grid-column: 1/-1; margin: 0 !important; font-size: 11px !important; letter-spacing: .13em !important; }
+.rp-meta > p:empty { display: none; }
+.rp-hero + div { padding-top: 18px !important; }
+.rp-hero + div > p { margin-bottom: 18px !important; }
+.rp-hero + div > p:has(input) { gap: 2px 6px !important; font-size: 17px !important; }
+.rp-hero + div > p:has(input) > span:first-of-type { display: none; }
+.rp-hero + div > p:has(input) label { width: 100%; }
+.rp-columns, .fp-columns { grid-template-columns: minmax(0,1fr) !important; gap: 28px !important; }
+.rp-sides { display: contents; }
+.rp-nutrition { order: 3; }
+.rp-plate { padding: 20px !important; margin-bottom: 0 !important; }
+.rp-plate li, .rp-plate > div span { font-size: 16px !important; }
+.rp-plate li span:first-child { font-size: 8px !important; }
+.rp-plate button { padding: 13px !important; }
+.rp-steps > div:first-child { flex-wrap: wrap; row-gap: 8px; margin-bottom: 18px !important; }
+.rp-hero + div ol > li { gap: 12px !important; }
+.rp-hero + div ol > li > button { width: 34px !important; height: 34px !important; margin-top: 0 !important; }
+
+/* Keep the document as the only scroll container, even for short tabs. */
+.rp-cooking[data-section] { min-height: calc(100dvh - var(--header-h)); touch-action: pan-y pinch-zoom; }
+.rp-cooking .rp-tabs {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 calc(-1 * var(--gutter)) 16px;
+  padding-inline: var(--gutter);
+  border-bottom: 1px solid var(--color-hairline);
+  background: var(--color-paper);
+}
+.rp-tabs button { min-height: 46px; font-size: 17px; color: var(--color-oxblood); border-bottom: 2px solid transparent; }
+.rp-tabs button[aria-selected=true] { border-color: currentColor; }
+.rp-cooking:is([data-section=steps],[data-section=nutrition]) .rp-sides > :not(.rp-nutrition),
+.rp-cooking:is([data-section=ingredients],[data-section=nutrition]) .rp-steps,
+.rp-cooking:is([data-section=ingredients],[data-section=steps]) .rp-nutrition { display: none; }
+
+/* Home */
+.hm .hm-wrap { padding-inline: var(--gutter); }
+.hm .hm-cover-hero { padding: 22px var(--gutter); }
+.hm .hm-cover-content h1 { font-size: clamp(30px,9.1vw,43px); }
+.hm .hm-original-pot { width: clamp(105px,21svh,178px); }
+.hm .hm-turn-page { margin-bottom: 0; }
+.hm .hm-search-section { padding-block: 0; }
+.hm .hm-search-line { padding-block: 5px; }
+.hm .hm-search-line input { flex: 1; }
+.hm .hm-section-top { margin-bottom: 16px; }
+.hm .hm-recent { padding-top: 24px; }
+.hm .hm-recipe-row { gap: 10px; padding-block: 14px; }
+.hm .hm-recipe-row strong { font-size: 21px; }
+.hm .hm-pantry-grid, .hm .hm-secondary-recipes { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.hm .ha:not(:fullscreen) { height: auto; min-height: 0; }
+.hm .ha-heading { flex-wrap: wrap; }
+.hm .ha-mode { gap: 18px; font-size: 16px; }
+.hm .ha:not(:fullscreen) .ha-map-cover { flex: none; height: calc(100vw + 135px); }
+.hm .ha-controls { inset: auto 0 0; justify-content: space-between; }
+.hm .ha-caption { top: 0; }
+.hm .ha-caption p { display: none; }
+.hm .ha-pan button { width: 36px; height: 40px; }
+
+/* Browse */
+main .cpi-collection { padding-top: 26px; }
+.cpi-search > :first-child { min-width: 0; }
+.cpi-search > :last-child button { letter-spacing: .1em !important; padding: 10px !important; }
+.cpi-search input { height: 44px; }
+.cpi-drag-hint, .cpi-toggle[aria-expanded=false] + .cpi-filters { display: none !important; }
+.cpi-collection .cpi-toggle { display: block; color: var(--color-oxblood); font-size: 17px; min-height: 40px; }
+.cpi-filters { gap: 12px !important; }
+.cpi-filters > div { flex-wrap: wrap; }
+.cpi-filters input { min-height: 36px; }
+.cpi-collection > :first-child { margin-bottom: 12px !important; }
+.cpi-collection > :first-child > p:last-child { font-size: 15px !important; }
+.cpi-collection > :last-child { padding-top: 8px !important; }
+.cpi-collection .cpi-grid, main .cuisine-frame .recipe-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 14px; }
+main .recipe-card { padding-block: 0 !important; min-width: 0; }
+main .recipe-card h3 { display: block !important; overflow: visible !important; font-size: 20px !important; }
+main .recipe-card > :first-child > * { height: auto !important; aspect-ratio: 1.15; }
+main .recipe-card p:not(.onum) { letter-spacing: .14em !important; font-size: 11px !important; }
+
+/* Planner */
+.mp-week > :first-child { margin-bottom: 20px !important; }
+.mp-week .mp-day { padding-block: 8px !important; align-items: baseline !important; }
+.mp-day > div > button { min-height: 44px; font-size: 16px !important; }
+.mp-day:has([role=button]) { flex-direction: column; gap: 4px !important; }
+.mp-day > div { width: 100%; }
+.mp-day [role=button] { gap: 5px !important; line-height: 1.3; }
+.mp-day [role=button] button { padding: 10px !important; opacity: 1 !important; }
+.mp-day [role=button] span:has(> button) { gap: 0 !important; }
+.mp-picker > button { aspect-ratio: auto !important; min-height: 96px; display: grid; align-items: end; }
+.mp-picker > button > img, .mp-picker > button > div:first-child { position: absolute; inset: 0; }
+.mp-picker > button > div:last-child { position: relative !important; background: linear-gradient(transparent,#171b11db 50%); padding-top: 20px !important; }
+.mp-picker p { font-size: 14px !important; }

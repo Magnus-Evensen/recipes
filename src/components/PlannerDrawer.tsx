@@ -47,13 +47,6 @@ export function PlannerDrawer({ recipes, basePath, currentRecipe = null }: Props
     noteTimer.current = setTimeout(() => setDayNote(null), 2500);
   }
 
-  // Push page content when drawer opens; mobile never pushes
-  useEffect(() => {
-    if (window.innerWidth >= 768) {
-      document.body.style.paddingRight = drawerOpen ? 'var(--planner-w)' : '0px';
-    }
-  }, [drawerOpen]);
-
   // Broadcast armed day so collection grids can show crosshair + click target
   useEffect(() => {
     window.dispatchEvent(new CustomEvent('planner:arm', { detail: { day: armedDay } }));

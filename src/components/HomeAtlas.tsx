@@ -128,7 +128,7 @@ export function HomeAtlas({ hero=false, heroTitle, finish='shaded', view, onView
         if(Array.isArray(saved.camera?.coordinates) && saved.camera.coordinates.length===2 && saved.camera.coordinates.every(Number.isFinite) && Number.isFinite(saved.camera.zoom))setCamera({coordinates:saved.camera.coordinates,zoom:Math.max(1,Math.min(6,saved.camera.zoom))});
       }
     } catch {}
-    const mobile=matchMedia('(max-width:760px)');
+    const mobile=matchMedia('(max-width:768px)');
     const updateViewport=()=>{setIsMobile(mobile.matches);if(mobile.matches)setPanelSlug(null);};
     updateViewport();mobile.addEventListener('change',updateViewport);
     const preference=matchMedia('(prefers-reduced-motion: reduce)');
@@ -231,7 +231,7 @@ export function HomeAtlas({ hero=false, heroTitle, finish='shaded', view, onView
       else {
         globeFrame.current=0;
         // Let the destination settle visibly before the phone's chapter morph.
-        if(matchMedia('(max-width:760px)').matches)spinLandingTimer.current=setTimeout(land,300);
+        if(matchMedia('(max-width:768px)').matches)spinLandingTimer.current=setTimeout(land,300);
         else land();
       }
     };
@@ -288,7 +288,7 @@ export function HomeAtlas({ hero=false, heroTitle, finish='shaded', view, onView
     });
   }
   function open(slug:string,element?:SVGPathElement,trigger?:HTMLElement,feature?:any) {
-    const sidePanel=globe&&!matchMedia('(max-width:760px)').matches;
+    const sidePanel=globe&&!matchMedia('(max-width:768px)').matches;
     setSelected(slug);
     if(globe){stopRotation();cancelGlobeMotion();}
     try { sessionStorage.setItem(CAMERA_KEY,JSON.stringify({mode:modeRef.current,selected:slug,camera:cameraRef.current,globe:globeRef.current,interrupted:interruptedRef.current,panelSlug:sidePanel?slug:null})); } catch {}

@@ -63,7 +63,7 @@ export function FeastPageIsland({
   }
 
   return (
-    <div style={{ minHeight: '100vh', backgroundColor: 'var(--color-paper)', paddingTop: '60px' }}>
+    <div className="fp-page" style={{ minHeight: '100vh', backgroundColor: 'var(--color-paper)', paddingTop: '60px' }}>
       <style>{`${STEP_CSS}
         /* Recipe columns: narrow left (menu / plate), wide right (steps); stacked on phones */
         .fp-columns { display: grid; grid-template-columns: 1fr 2fr; gap: var(--space-3xl); align-items: start; }

@@ -169,7 +169,7 @@
   .ha { padding-inline:28px; }
   .hm-notebook { grid-template-columns:100px minmax(0,1fr); }
 }
-@media (max-width:760px) {
+@media (max-width:768px) {
   .hm-wrap { padding-inline:22px; }
   .hm-cover-hero { min-height:calc(100svh - var(--hm-header-height)); padding:32px 22px 25px; }
   .hm h1 { font-size:43px; }
@@ -275,7 +275,7 @@
   .ha-hero-title h1 { font-size:clamp(21px,9cqh,32px); }
   .ha-hero-title br { display:none; }
 }
-@media (max-width:760px) {
+@media (max-width:768px) {
 
   .ha-hero .ha-surface { margin-inline:-22px; }
   .ha-hero .ha-caption { left:16px; top:auto; bottom:calc(48px + var(--ha-index-height,0px)); max-width:90%; }
@@ -287,7 +287,7 @@
   .ha-hero .ha-heading { justify-content:space-between; }
   .ha-hero .ha-foot { gap:8px; }
 }
-@media (max-height:600px) and (min-width:761px) {
+@media (max-height:600px) and (min-width:769px) {
 }
 
 /* Browse a cuisine beside the globe, with room to keep exploring. */
@@ -346,7 +346,7 @@
 .hm-pantry-results { padding-top:22px; }
 .hm-pantry-results > p { font-size:16px; color:var(--hm-muted); }
 .hm-pantry-results .hm-pantry-empty { margin-top:15px; font-size:18px; }
-@media (max-width:760px) {
+@media (max-width:768px) {
   .ha-workspace { margin-inline:-12px; }
   .ha-hero .ha-workspace { margin-inline:-22px; }
   .ha-globe-scene { transform:none!important; transition:none; }

@@ -205,7 +205,7 @@ export function RecipeHero({ backHref, backLabel, title, titleStyle, onTitleClic
   children: ReactNode;
 }) {
   return (
-    <div style={{ minHeight: 'calc(100svh - var(--header-h) - 60px)', display: 'flex', flexDirection: 'column' }}>
+    <div className="rp-hero" style={{ minHeight: 'calc(100svh - var(--header-h) - 60px)', display: 'flex', flexDirection: 'column' }}>
 
       {/* Back + title */}
       <div style={{ maxWidth: '900px', margin: '0 auto', padding: 'var(--space-xl) var(--space-lg) var(--space-lg)', width: '100%', flexShrink: 0 }}>
@@ -229,7 +229,7 @@ export function RecipeHero({ backHref, backLabel, title, titleStyle, onTitleClic
       </div>
 
       {/* Hero image */}
-      <div style={{ flex: 1, overflow: 'hidden', minHeight: 0, position: 'relative' }}>
+      <div className="rp-photo" style={{ flex: 1, overflow: 'hidden', minHeight: 0, position: 'relative' }}>
         {image ? (
           <img
             src={image}
@@ -245,7 +245,7 @@ export function RecipeHero({ backHref, backLabel, title, titleStyle, onTitleClic
 
       {/* Metadata bar */}
       <div style={{ flexShrink: 0, borderBottom: '1px solid var(--color-hairline)', backgroundColor: 'var(--color-paper)' }}>
-        <div style={{ maxWidth: '900px', margin: '0 auto', padding: 'var(--space-lg) var(--space-lg)', display: 'flex', flexWrap: 'wrap', gap: 'var(--space-xl)', alignItems: 'center' }}>
+        <div className="rp-meta" style={{ maxWidth: '900px', margin: '0 auto', padding: 'var(--space-lg) var(--space-lg)', display: 'flex', flexWrap: 'wrap', gap: 'var(--space-xl)', alignItems: 'center' }}>
           {children}
 
           {/* Tags — quiet muted text, never pills (olive is hover/seasonal-only) */}
@@ -306,7 +306,7 @@ export function IngredientPlate({ ingredients, servings, setServings, ratio, pla
   const stepperButton: CSSProperties = { background: 'none', border: 'none', cursor: 'pointer', color: 'var(--color-plate-text)', padding: '2px', display: 'flex', lineHeight: 1 };
 
   return (
-    <div ref={plateRef} style={{ backgroundColor: 'var(--color-oxblood)', padding: 'var(--space-xl) var(--space-lg)', ...style }}>
+    <div className="rp-plate" ref={plateRef} style={{ backgroundColor: 'var(--color-oxblood)', padding: 'var(--space-xl) var(--space-lg)', ...style }}>
       <p
         onClick={onEyebrowClick}
         style={{ ...EYEBROW, color: 'var(--color-plate-text)', marginBottom: 'var(--space-sm)', ...eyebrowStyle }}

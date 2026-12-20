@@ -4,6 +4,7 @@ import { getCollection } from "astro:content";
 import { ClientRouter } from "astro:transitions";
 import "lenis/dist/lenis.css";
 import "../styles/global.css";
+import mobileStyles from "../styles/mobile.css?url";
 import { PlannerDrawer } from "../components/PlannerDrawer";
 import { deriveTotalTime } from "../lib/recipeTime.mjs";
 
@@ -43,6 +44,14 @@ const allRecipes = recipes.map((r) => ({
 }));
 
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+const currentPath = Astro.url.pathname.replace(/\/$/, '');
+const navLinks = [
+  ['Home', '/'], ['Collection', '/recipes'], ['Feasts', '/feasts'], ['Meal Planner', '/meal-planner'],
+].map(([label, path]) => {
+  const href = withBase(path);
+  const active = currentPath === href.replace(/\/$/, '') || (path !== '/' && currentPath.startsWith(href + '/'));
+  return { label, href, active };
+});
 ---
 
 <!doctype html>
@@ -76,20 +85,45 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
+    <link rel="stylesheet" id="mobile-layout" href={mobileStyles} media="(max-width: 768px)" />
     <ClientRouter />
   </head>
   <body>
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href={withBase("/")}>Magnus & Tessern's Recipes</a>
-        <nav class="nav">
-          <a href={withBase("/")}>Home</a>
-          <a href={withBase("/recipes")}>Collection</a>
-          <a href={withBase("/feasts")}>Feasts</a>
-          <a href={withBase("/meal-planner")}>Meal Planner</a>
+        <button type="button" class="menu-toggle" aria-controls="main-nav">Menu ☰</button>
+        <nav class="nav" id="main-nav" aria-label="Main">
+          {navLinks.map(({ label, href, active }) => (
+            <a href={href} aria-current={active ? 'page' : undefined}>{label}</a>
+          ))}
         </nav>
       </div>
     </header>
+
+    <script>
+      // Leave the links visible until the disclosure is interactive.
+      function setMenu(open: boolean) {
+        const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
+        if (!toggle) return;
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.textContent = open ? 'Close ×' : 'Menu ☰';
+      }
+      document.addEventListener('astro:page-load', () => setMenu(false));
+      document.addEventListener('click', event => {
+        const toggle = (event.target as Element).closest('.menu-toggle');
+        if (toggle) setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+        else if (document.querySelector('.menu-toggle[aria-expanded=true]')) setMenu(false);
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key !== 'Escape') return;
+        const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle[aria-expanded=true]');
+        if (toggle) {
+          setMenu(false);
+          toggle.focus();
+        }
+      });
+    </script>
 
     <main><slot /></main>
 

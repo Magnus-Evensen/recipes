@@ -168,13 +168,17 @@ export function MealPlannerIsland({ recipes, basePath }: Props) {
 
   function handleGenerateList() {
     generateList();
-    setTimeout(() => shoppingRef.current && smoothScrollTo(shoppingRef.current), 100);
+    setTimeout(() => {
+      if (!shoppingRef.current) return;
+      const header = document.querySelector('.site-header')?.getBoundingClientRect().height ?? 0;
+      smoothScrollTo(shoppingRef.current.getBoundingClientRect().top + window.scrollY - header - 16);
+    }, 100);
   }
 
   return (
     // Tap anywhere outside a chip/day target disarms tap-to-move
     <div style={{ backgroundColor: 'var(--color-paper)', minHeight: '60vh' }} onClick={() => setArmedMeal(null)}>
-      <div style={{ maxWidth: '680px', margin: '0 auto', padding: 'var(--space-2xl) var(--space-lg)' }}>
+      <div className="mp-week" style={{ maxWidth: '680px', margin: '0 auto', padding: 'var(--space-2xl) var(--space-lg)' }}>
 
         {/* Page header */}
         <div style={{ marginBottom: 'var(--space-2xl)' }}>
@@ -199,7 +203,7 @@ export function MealPlannerIsland({ recipes, basePath }: Props) {
             return (
               <div key={day} style={{ borderTop: '1px solid var(--color-hairline)' }}>
                 {/* Row: up to 4 meal chips + add; drop / tap-move target */}
-                <div
+                <div className="mp-day"
                   onDragOver={(e) => handleDayDragOver(e, day)}
                   onDragLeave={handleDayDragLeave}
                   onDrop={(e) => handleDayDrop(e, day)}
@@ -354,7 +358,7 @@ export function MealPlannerIsland({ recipes, basePath }: Props) {
 
                     {/* Recipe grid */}
                     {filtered.length > 0 ? (
-                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(120px, 1fr))', gap: 'var(--space-xs)', marginBottom: 'var(--space-lg)' }}>
+                      <div className="mp-picker" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(120px, 1fr))', gap: 'var(--space-xs)', marginBottom: 'var(--space-lg)' }}>
                         {filtered.map((r) => (
                           <button
                             key={r.id}

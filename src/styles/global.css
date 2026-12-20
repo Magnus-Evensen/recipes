@@ -131,6 +131,7 @@ body {
 .brand:hover { opacity: 0.7; }
 
 .nav { display: flex; align-items: center; gap: var(--space-lg); }
+.menu-toggle, .cpi-toggle, .rp-tabs { display: none; }
 
 .nav a {
   text-decoration: none;
@@ -168,6 +169,7 @@ body {
   transform-origin: top;
 }
 @media (min-width: 769px) {
+  body:has(.pd-drawer.open) { padding-right: var(--planner-w); }
   body:has(.pd-drawer) .scroll-rail { right: calc(var(--planner-tab-w) - 2px); }
   body:has(.pd-drawer.open) .scroll-rail { right: calc(var(--planner-w) - 2px); }
 }
