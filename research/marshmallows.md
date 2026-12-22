@@ -2,7 +2,7 @@
 dish: Marshmallows (plain vanilla, and an orange version)
 slug: marshmallows
 origin: Modern gelatin confection (US home style, no egg white)
-status: researched
+status: graduated
 researched: 2026-12-22
 ---
 
@@ -10,6 +10,8 @@ researched: 2026-12-22
 > recipe we already know works. The orange sources are English-language home recipes plus two
 > professional ones (Greweling via Saveur, Neil Robertson's lemon version). They agree on where
 > the zest goes and disagree on the juice. The gelatin and acid facts come from a patent.
+
+> **Published as two recipes:** `marshmallows` (full batch) and `orange-marshmallows` (half batch).
 
 ## Canonical definition
 
@@ -69,9 +71,21 @@ Method as plain. The zest and Cointreau go in for the last 15–20 seconds of wh
 **Known-good baseline.** Weissman's recipe, made many times and liked. An orange version made at
 Christmas 2025 also turned out great: zest for certain, probably some juice, amounts not recorded.
 
+**Orange version as published (2026-12-22).** Changed from the base recipe above before cooking, as
+we were away from home with 2 oranges, some mandarins and no Cointreau:
+
+- **No Cointreau.** The zest is rubbed with 1 tbsp icing sugar, and the juice goes back up to 60 ml.
+- **Peel-infused syrup.** Peel of 2-3 mandarins rubbed into the 165 g sugar overnight, steeped 15
+  minutes in the syrup water, then removed before boiling. Last year's version may have used
+  infused peels too, but that's an uncertain memory.
+- **Lemon juice** (1 tsp) only if the foam tastes flat.
+
 ## Test log
 
-None yet.
+- **Plain:** made many times before this file existed.
+- **Orange:** graduated on 2026-12-22 before this version was cooked, at Magnus's call. The amounts
+  are worked out from the sources and are not last year's. First cook planned for 2026-12-23. Pull or
+  adjust `orange-marshmallows` if it doesn't work.
 
 ## Open questions
 
@@ -101,5 +115,8 @@ None yet.
   Lemon juice gives a less fluffy result.
 - [Barbecue Bible, Homemade Marshmallows](https://barbecuebible.com/recipe/homemade-marshmallows/)
   (English). Cointreau at the end.
+- [Saveur, Oleo Saccharum](https://www.saveur.com/how-to-make-oleo-saccharum) and
+  [Feast and West](https://feastandwest.com/oleo-saccharum/) (English). Sugar draws the oil out of
+  citrus peel over 12-24 hours.
 - [US patent 5348756](https://patentimages.storage.googleapis.com/bc/a5/30/c256301c2fbc72/US5348756.pdf)
   (English). Gelatin strength below pH 4.
